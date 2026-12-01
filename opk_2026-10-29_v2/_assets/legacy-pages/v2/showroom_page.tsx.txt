@@ -1,0 +1,51 @@
+import type { Metadata } from "next";
+import { showroom } from "@/content/site";
+import { WdHero, WdCta, WdDisplay, WdLabels, WdMedia, WdOverlay, WdRows, WdSplit, WdTimeline } from "@/components/site/wide";
+import WdIndex from "@/components/site/WdIndex";
+import ScrollFx from "@/components/site/ScrollFx";
+
+export const metadata: Metadata = { title: "파주 쇼룸 | OPK" };
+
+/**
+ * 쇼룸 — 와이드 레이아웃(wide.tsx), 구성은 일광 THE S 벤치마킹(폰트 제외):
+ * 큰 제목 → 꽉 찬 영상 → PREMIUM식 비대칭 장면 → HISTORY식 볼 것 목록(사진 띠) → OVERVIEW식 신청 흐름 → CONTACT식 위치 카드 → 큰 CTA.
+ * 예전 페이지: _assets/legacy-pages
+ */
+const SEE_EN = ["Real Doors", "Soft Motion", "Samples"];
+
+export default function ShowroomPage() {
+  return (
+    <div className="wd">
+      <ScrollFx />
+      <WdHero img="/media/home/space.jpg" small="OPK · Paju" en="Showroom" lines={["가격표 대신,", "실물로 고르는 곳"]} strong="OPK 파주 직영 쇼룸" left="OPK 직영 · 예약제" right={showroom.status} />
+
+      <WdSplit img="/media/doors/stage-perfect-sliding.jpg" en="Visit" kicker="01 · 직접 열어 보는 곳" title={<>직접 열어 보고,<br />내 공간에 맞는 문을 함께 정합니다.</>}>
+        <p>천장 {showroom.ceiling} 공간에서 문을 실제 크기로 봅니다. 세게 밀어도 끝에서 천천히 멈추는 움직임을 손으로 느껴 보세요.</p>
+        <p>방문은 예약제로 운영합니다. 신청하시면 담당자가 일정을 확인해 연락드립니다.</p>
+      </WdSplit>
+
+      <WdIndex label="What you'll see" items={showroom.see.map((s, i) => ({ en: SEE_EN[i] ?? s.title, ko: `${s.title} — ${s.desc}`, img: s.photo }))} />
+
+      <WdTimeline
+        img="/media/doors/stage-two-panel-sliding.jpg"
+        label="How it works · 신청부터 설치까지"
+        steps={showroom.flow.map((s, i) => ({ title: s.title, en: ["Apply", "Call", "Consult", "Install"][i], desc: s.desc }))}
+      />
+
+      <WdOverlay img="/media/doors/stage-pocket.jpg" label="Location" title="Where to find us?">
+        <WdRows
+          title={showroom.name}
+          rows={[
+            { name: showroom.name, value: showroom.status },
+            { name: showroom.address, value: "주소 · 확인 중" },
+            { name: "운영", value: showroom.hours },
+            { name: "주차", value: "확인 중" },
+            { name: "지도에서 보기", value: "NAVER MAP →", href: showroom.map },
+          ]}
+        />
+      </WdOverlay>
+
+      <WdCta eyebrow="Book a visit" title={<>방문 날짜만<br />남겨 주세요</>} desc="나머지는 담당자가 연락드려 함께 정합니다." cta="방문 · 상담 신청" img="/media/home/space.jpg" href="/showroom/consult" secondary={{ label: "도어 먼저 보기", href: "/doors" }} />
+    </div>
+  );
+}

@@ -1,0 +1,131 @@
+import Link from "next/link";
+import { brandFacts, cardImage, liveMethods, showroom, smoothStory } from "@/content/site";
+import Btn from "@/components/r/Btn";
+import { MFall, MRollers } from "@/components/m/MLines";
+import "./home-m.css";
+
+/**
+ * 홈 v2 (2026-10-28) — Mars Branding(marsbranding.com, /expertise/branding) 컨셉
+ * 큰 글자 위로 떨어져 쌓이는 롤러 선 그림 → 검정 띠 안에서 도는 롤러 → 큰 두 줄 + 소개 → 「왜 부드럽지」 열고 닫는 목록
+ * → 1px 상자 줄 문 방식 카드 + 검정 「전체 보기」 줄 → 쇼룸(Mars 고객 후기 자리) → 푸터 검정 「상담 신청」 · 초록 판
+ * 10-28 홈: _assets/legacy-pages/home-1028.page.tsx.txt (부품 components/r 그대로)
+ */
+const PICK = ["perfect-sliding", "pocket", "hidden-hanger", "pivot"];
+
+export default function Home() {
+  const rows = PICK.map((s) => liveMethods.find((m) => m.slug === s)!).filter(Boolean);
+  return (
+    <div className="mh">
+      <section className="mh-hero" aria-label="OPK">
+        <h1 className="mh-title">
+          <span>한 번 달면,</span>
+          <span>더는 신경 쓰지</span>
+          <span>않는 문</span>
+        </h1>
+        <MFall />
+        <p className="mh-lead">
+          하이엔드 중문을, 우리 집에.
+          <br />
+          1996년부터 문을 움직이는 부품을 만든 회사가 이제 한국에서 문을 만듭니다.
+        </p>
+      </section>
+
+      <header className="mh-head">
+        <h2 className="mh-word">OPK Korea</h2>
+        <ul className="mh-sub">
+          <li><a href="#why">왜 부드러운가</a></li>
+          <li><a href="#doors">여는 방식</a></li>
+          <li><a href="#showroom">파주 쇼룸</a></li>
+          <li><Link href="/brand/company">회사</Link></li>
+          <li><Link href="/brand/care">끝까지 책임</Link></li>
+          <li><Link href="/enterprise">엔터프라이즈</Link></li>
+        </ul>
+      </header>
+
+      <div className="mh-band">
+        <MRollers />
+      </div>
+
+      <section className="mh-intro">
+        <div className="mh-intro-top">
+          <h2 className="mh-h2">
+            부딪히지 않게,
+            <br />
+            소리 나지 않게
+          </h2>
+          <Btn href="/showroom/consult">상담 신청</Btn>
+        </div>
+        <p className="mh-p">
+          OPK는 {brandFacts[0].value}년 {brandFacts[0].note}했습니다. {brandFacts[1].note}을 {brandFacts[1].value} 동안 한곳에서 직접 해 온 회사가, 이제 그 부품으로 한국의 집에
+          맞는 중문을 만듭니다. 여는 방식부터 유리 · 프레임 · 손잡이까지 공간에 맞춰 고르고, {showroom.name}에서 직접 밀어 본 뒤 정합니다.
+        </p>
+      </section>
+
+      <section id="why" className="mh-acc">
+        <p className="mh-label">왜 이렇게 부드럽지?</p>
+        {smoothStory.map((s, i) => (
+          <details key={s.q} open={i === 0}>
+            <summary>
+              {s.q}
+              <svg viewBox="0 0 32 18" aria-hidden="true">
+                <path d="M1 1l15 15L31 1" />
+              </svg>
+            </summary>
+            <p>{s.a}</p>
+          </details>
+        ))}
+        <div className="mh-acc-more">
+          <Btn href="/brand">OPK 이야기</Btn>
+        </div>
+      </section>
+
+      <section id="doors" className="mh-works">
+        <h2 className="mh-label mh-label-lg">여는 방식으로 고르는 문</h2>
+        <ul>
+          {rows.map((m) => (
+            <li key={m.slug} className="mh-row">
+              <Link href={`/doors/${m.slug}`} className="mh-row-img" tabIndex={-1} aria-hidden="true">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={cardImage[m.slug]} alt="" loading="lazy" />
+              </Link>
+              <div className="mh-row-txt">
+                <h3>{m.name}</h3>
+                <p className="mh-tag">{m.en}</p>
+                <p className="mh-how">{m.how}</p>
+                <Btn href={`/doors/${m.slug}`}>자세히 보기</Btn>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <Link href="/doors" className="mh-all">
+          문 방식 {liveMethods.length}가지 전체 보기
+        </Link>
+      </section>
+
+      <section id="showroom" className="mh-quote">
+        <p className="mh-label">가격표 대신, 실물로</p>
+        <div className="mh-quote-in">
+          <h2 aria-label="파주 쇼룸">
+            Paju
+            <br />
+            Showroom
+          </h2>
+          <div>
+            <p className="mh-caps">
+              {showroom.name}
+              <br />
+              {showroom.status} · {showroom.hours}
+            </p>
+            <p className="mh-q">
+              열고 닫는 느낌은 직접 밀어 봐야 압니다. 방식별 문을 나란히 열어 보고, 유리 · 프레임 · 손잡이를 손으로 만져 본 뒤 고르세요.
+            </p>
+            <div className="mh-quote-btns">
+              <Btn href="/showroom" look="fill">쇼룸 둘러보기</Btn>
+              <Btn href={showroom.map} external>{showroom.address}</Btn>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}

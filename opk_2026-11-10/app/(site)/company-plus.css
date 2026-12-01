@@ -1,0 +1,100 @@
+/* 11-18 dasom-v2 이식: 회사 「우리 집에 달리기까지」(CompanyConsumer CoFlow) — gak brand-pages.css 해당 블록. 제목은 다솜 브랜드 제목 규칙(40 · 400) */
+.cc-sec { --fs-14: clamp(14px, 0.972vw, 15px); --fs-16: clamp(16px, 1.111vw, 17px); --fs-18: clamp(18px, 1.25vw, 19px); --fs-22: clamp(19px, 1.528vw, 24px); --fs-48: clamp(32px, 3.333vw, 52px); }
+.cc-sec, .cc-facts { --gx: max(clamp(24px, 5vw, 96px), calc((100vw - 1600px) / 2)); position: relative; z-index: 2; padding: clamp(96px, 13vh, 150px) var(--gx); background: #fff; }
+.cc-head { margin-bottom: clamp(36px, 5vh, 56px); }
+.cc-k { margin: 0; font-size: var(--fs-14); font-weight: 600; letter-spacing: 0; color: var(--opk-color-palette-green-700); }
+.cc-head h2 { margin: 14px 0 0; font-size: var(--fs-48); line-height: 1.18; letter-spacing: -0.05em; color: var(--opk-color-fg-neutral); }
+.cc-head h2 span { display: block; font-weight: 400; }
+.cc-head h2 b { display: block; font-weight: 600; }
+.cc-lead { margin: 18px 0 0; max-width: 520px; font-size: var(--fs-18); line-height: 1.75; color: var(--opk-color-fg-neutral-muted); word-break: keep-all; }
+.cc-flow { background: #f5f5f5; }
+.cc-flow ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(12px, 1.4vw, 24px); }
+.cc-flow li { position: relative; }
+.cc-flow figure { position: relative; margin: 0; aspect-ratio: 4 / 5; background: var(--opk-color-bg-neutral-weak); }
+.cc-flow figure > div { position: absolute; inset: 0; overflow: hidden; }
+.cc-flow figure img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
+.cc-flow li:hover figure img { transform: scale(1.04); }
+.cc-step { position: absolute; z-index: 2; left: 12px; top: 12px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #fff; font-size: 13px; font-weight: 600; color: var(--opk-color-fg-neutral); }
+.cc-flow li:last-child .cc-step { background: #6eb92b; color: #fff; }
+.cc-flow li:not(:last-child) figure::after { content: "\2192"; position: absolute; right: 0; top: 50%; z-index: 3; display: grid; place-items: center; width: 30px; height: 30px; margin-top: -15px; transform: translateX(calc(50% + clamp(6px, .7vw, 12px))); border-radius: 50%; background: var(--opk-color-bg-neutral-inverted); color: #fff; font-size: 14px; }
+.cc-en { margin: 18px 0 0; font-size: 12px; font-weight: 600; letter-spacing: 0; color: var(--opk-color-palette-green-700); }
+.cc-flow b { display: block; margin-top: 8px; font-size: var(--fs-18); font-weight: 600; letter-spacing: -0.03em; color: var(--opk-color-fg-neutral); word-break: keep-all; }
+.cc-flow b em { display: block; margin-bottom: 4px; font-style: normal; font-size: var(--fs-14); font-weight: 500; color: var(--opk-color-fg-neutral-muted); }
+.cc-d { margin: 8px 0 0; font-size: var(--fs-14); line-height: 1.7; color: var(--opk-color-fg-neutral-muted); word-break: keep-all; }
+@media (max-width: 1100px) { .cc-flow ol { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 36px; } .cc-flow li:nth-child(3) figure::after { display: none; } }
+@media (max-width: 900px) {
+  .cc-flow ol { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 calc(-1 * var(--gx)); padding: 0 var(--gx); scroll-padding-inline: var(--gx); scrollbar-width: none; gap: 14px; }
+  .cc-flow ol::-webkit-scrollbar { display: none; }
+  .cc-flow li { flex: 0 0 66vw; scroll-snap-align: start; }
+  .cc-flow li figure::after { display: none; }
+}
+/* 11-18: 제목은 gak 그대로 — 첫 줄 얇게 · 둘째 줄 굵게 (gak brand-story.css 브랜드 3쪽 글자 통일) */
+html body .bs .cc-head h2 { font-size: var(--fs-36, clamp(26px, 2.5vw, 39px)) !important; line-height: 1.22 !important; letter-spacing: -0.05em !important; }
+html body .bs :is(.cc-head h2 span, .cc-head h2 b) { font-size: inherit !important; line-height: inherit !important; }
+@media (max-width: 900px) { html body .bs .cc-head h2 { font-size: 26px !important; } }
+/* 11-18: gak 5단계 그대로 — 넓은 화면 5칸 */
+
+@media (max-width: 900px) { .cc-flow li:not(:last-child) figure::after { display: none; } }
+
+/* 11-18: 「그래서」 숫자 띠(CoFacts) — gak brand-pages.css 해당 블록 · 숫자 띠 다솜 EntStats 대신 */
+.cc-facts { --fs-16: clamp(16px, 1.111vw, 17px); --fs-18: clamp(18px, 1.25vw, 19px); --fs-64: clamp(40px, 4.444vw, 69px); }
+.cc-facts { background: #6eb92b; color: #fff; padding-top: clamp(64px, 9vh, 104px); padding-bottom: clamp(56px, 8vh, 88px); }
+.cc-facts ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.cc-facts li { padding: 0 clamp(16px, 2vw, 36px); border-left: 1px solid rgba(255, 255, 255, .35); }
+.cc-facts li:first-child { padding-left: 0; border-left: 0; }
+.cc-fv { margin: 0; font-size: var(--fs-64); font-weight: 400; line-height: 1; letter-spacing: -0.05em; white-space: nowrap; }
+.cc-facts b { display: block; margin-top: 14px; font-size: var(--fs-18); font-weight: 600; letter-spacing: -0.03em; }
+.cc-so { margin: 14px 0 0; font-size: var(--fs-16); line-height: 1.65; color: var(--opk-color-fg-neutral-inverted); word-break: keep-all; }
+.cc-so em { display: inline-block; margin-right: 8px; padding: 2px 8px; border-radius: 999px; background: rgba(255, 255, 255, .2); font-style: normal; font-size: 12px; font-weight: 600; vertical-align: 2px; }
+.cc-fnote { margin: clamp(28px, 4vh, 40px) 0 0; font-size: 13px; color: var(--opk-color-fg-neutral-inverted-muted); }
+@media (max-width: 900px) {
+  .cc-facts ul { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; }
+  .cc-facts li { padding: 0 12px; }
+  .cc-facts li:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .cc-fv { font-size: 36px; }
+}
+.cc-so em { font-size: 12px; }
+
+/* 11-18: 「한국에서, 직접 책임지는 회사입니다」(CoKorea) — gak brand-pages.css 해당 블록 */
+.cc-korea { --fs-14: clamp(14px, 0.972vw, 15px); --fs-16: clamp(16px, 1.111vw, 17px); }
+.cc-ico { width: 22px; height: 22px; flex: none; fill: none; stroke: var(--opk-color-stroke-neutral-contrast); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.cc-ico .g { stroke: #5aa31f; }
+.cc-korea-in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5vw, 96px); align-items: start; }
+.cc-korea .cc-head { margin: 0; }
+.cc-info { margin: 0; border-top: 1.5px solid var(--opk-color-stroke-neutral-contrast); }
+.cc-info > div { display: grid; grid-template-columns: clamp(130px, 12vw, 180px) minmax(0, 1fr); gap: 16px; align-items: center; padding: clamp(18px, 2.4vh, 24px) 0; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+.cc-info dt { display: flex; align-items: center; gap: 10px; font-size: var(--fs-16); font-weight: 600; color: var(--opk-color-fg-neutral); }
+.cc-info dd { margin: 0; font-size: var(--fs-16); line-height: 1.6; color: var(--opk-color-fg-neutral-muted); word-break: keep-all; }
+.cc-info dd small { color: var(--opk-color-fg-neutral-muted); font-size: var(--fs-14); }
+.cc-tbd { display: inline-block; padding: 2px 8px; border: 1px dashed var(--opk-color-stroke-neutral-weak); font-size: 12px; font-weight: 600; color: var(--opk-color-fg-neutral-muted); vertical-align: 1px; }
+@media (max-width: 900px) {
+  .cc-korea-in { grid-template-columns: 1fr; }
+  .cc-korea .cc-head { margin-bottom: 28px; }
+  .cc-info > div { grid-template-columns: 1fr; gap: 6px; }
+}
+
+/* 11-18: 「지금, 이렇게 시작할 수 있어요」(CoNow) — gak brand-pages.css 해당 블록 */
+.cc-now { --fs-14: clamp(14px, 0.972vw, 15px); --fs-16: clamp(16px, 1.111vw, 17px); --fs-22: clamp(19px, 1.528vw, 24px); }
+/* 지금 할 수 있는 것 — 카드 3장 */
+.cc-now { background: #f5f5f5; }
+.cc-now ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 1.4vw, 24px); }
+.cc-now a { display: flex; flex-direction: column; height: 100%; box-sizing: border-box; padding: clamp(26px, 2.6vw, 40px); background: #fff; color: inherit; border: 1px solid transparent; transition: border-color .3s, transform .4s cubic-bezier(.2, .7, .2, 1), box-shadow .4s; }
+.cc-now a:hover { border-color: #6eb92b; transform: translateY(-4px); box-shadow: 0 18px 40px rgba(21, 23, 21, .08); }
+.cc-now em { font-style: normal; font-size: var(--fs-14); font-weight: 600; color: #6eb92b; }
+.cc-now b { margin-top: clamp(28px, 5vh, 56px); font-size: var(--fs-22); font-weight: 600; letter-spacing: -0.03em; color: var(--opk-color-fg-neutral); }
+.cc-now p { margin: 10px 0 0; flex: 1; font-size: var(--fs-16); line-height: 1.7; color: var(--opk-color-fg-neutral-muted); word-break: keep-all; }
+.cc-go { margin-top: 24px; font-size: var(--fs-16); font-weight: 600; color: var(--opk-color-fg-neutral); }
+.cc-go i { font-style: normal; display: inline-block; transition: transform .3s; }
+.cc-now a:hover .cc-go i { transform: translateX(4px); }
+@media (max-width: 900px) {   .cc-now ul { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .cc-now ul { grid-template-columns: 1fr; } }
+html body .cc-now .cc-head h2 b { margin-top: 0 !important; font-weight: 600 !important; }
+/* 11-17: 시작 카드 실사 — 카드 위 3:2 사진, 글은 아래 (번호 · 제목 간격 줄임) */
+html body .cc-now a { padding: 0; overflow: hidden; }
+html body .cc-now-ph { position: relative; margin: 0; aspect-ratio: 3 / 2; overflow: hidden; background: var(--opk-color-bg-neutral-weak); }
+html body .cc-now-ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
+html body .cc-now a:hover .cc-now-ph img { transform: scale(1.05); }
+html body .cc-now a > em, html body .cc-now a > b, html body .cc-now a > p, html body .cc-now a > .cc-go { margin-left: clamp(22px, 2.2vw, 34px); margin-right: clamp(22px, 2.2vw, 34px); }
+html body .cc-now a > em { margin-top: clamp(22px, 2.6vh, 30px); }
+html body .cc-now a > b { margin-top: 10px !important; }
+html body .cc-now a > .cc-go { margin-bottom: clamp(24px, 3vh, 32px); }

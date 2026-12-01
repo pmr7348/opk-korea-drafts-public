@@ -1,0 +1,40 @@
+import type { Metadata } from "next";
+import { methods, SPACES } from "@/content/site";
+import DoorsBrowser from "@/components/site/DoorsBrowser";
+import WdIndex from "@/components/site/WdIndex";
+import { WdCta } from "@/components/site/wide";
+import ScrollFx from "@/components/site/ScrollFx";
+
+export const metadata: Metadata = { title: "도어 · 문 방식 | OPK" };
+
+/** 공간별 영문 이름 · 대표 사진 (AI 연출) */
+const SPACE_EN: Record<string, { en: string; img: string }> = {
+  거실: { en: "Living Room", img: "/media/doors/perfect-sliding-1.jpg" },
+  "방 사이": { en: "Between Rooms", img: "/media/doors/two-panel-sliding-1.jpg" },
+  드레스룸: { en: "Dress Room", img: "/media/doors/hidden-hanger-4.jpg" },
+  욕실: { en: "Bathroom", img: "/media/doors/space-bath.jpg" },
+  현관: { en: "Entrance", img: "/media/doors/swing-2.jpg" },
+  주방: { en: "Kitchen", img: "/media/home/space.jpg" },
+};
+
+/** 도어 — 방식 카드 넘김(DoorsBrowser) → 공간으로 찾아보기(가운데 큰 공간 이름 + 열리는 사진 띠 + 어울리는 방식 링크) → CTA. 예전 페이지: _assets/legacy-pages */
+export default function DoorsPage() {
+  return (
+    <>
+      <DoorsBrowser methods={methods} />
+      <div className="wd">
+        <ScrollFx />
+        <WdIndex
+          label="By space · 공간으로 찾아보기"
+          items={SPACES.map((s) => ({
+            en: SPACE_EN[s]?.en ?? s,
+            ko: s,
+            img: SPACE_EN[s]?.img,
+            links: methods.filter((m) => m.fits.includes(s)).map((m) => ({ label: m.name, href: `/doors/${m.slug}` })),
+          }))}
+        />
+        <WdCta eyebrow="Showroom" title={<>실물로 열어 보면<br />차이를 압니다</>} desc="파주 쇼룸에서 방식별 문을 직접 열고 닫아 보세요." cta="쇼룸 방문 · 상담 신청" img="/media/doors/bi-parting-sliding-1.jpg" href="/showroom/consult" secondary={{ label: "왜 이렇게 부드럽지?", href: "/brand#system" }} />
+      </div>
+    </>
+  );
+}

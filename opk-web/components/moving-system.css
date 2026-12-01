@@ -1,0 +1,77 @@
+/* OPK 무빙 시스템 — 홈 중간 3D 스크롤 연출. 모든 규칙은 .opk-ms 아래로 한정 */
+.opk-ms{
+  --ms-paper:#f4f5f6; --ms-ink:#16181b; --ms-ink-soft:#5d636b; --ms-night:#0e1013; --ms-night-ink:#eef0f2;
+  --ms-signal:#7ab648; --ms-line:#d5d8dc; --ms-ghost:#e3e5e8;
+  --ms-display:"Pretendard Variable",Pretendard,system-ui,sans-serif;
+  --ms-body:"Pretendard Variable",Pretendard,system-ui,sans-serif;
+  font-family:var(--ms-body); color:var(--ms-ink); letter-spacing:normal;
+}
+.opk-ms *{box-sizing:border-box}
+.opk-ms .track{position:relative;height:1250vh}
+.opk-ms .stage{position:sticky;top:0;height:100vh;height:100svh;background:var(--ms-paper)}
+.opk-ms .stage-in{position:absolute;inset:0;overflow:hidden}
+/* 다음 섹션: 스테이지 위에 겹쳐 두고 문 개구부 모양으로 잘라 보여 줌 */
+.opk-ms .next{position:absolute;left:0;right:0;top:0;min-height:100%;z-index:5;background:var(--color-paper,#ffffff);color:var(--color-ink,#0e0f10);font-family:var(--font-sans);letter-spacing:-0.01em;clip-path:inset(0 0 100% 0);opacity:0;visibility:hidden;pointer-events:none;will-change:clip-path}
+.opk-ms.ms-fail .track{height:auto}
+.opk-ms.ms-fail .stage{position:relative;height:auto}
+.opk-ms.ms-fail .stage-in{display:none}
+.opk-ms.ms-fail .next{position:relative;clip-path:none;opacity:1;visibility:visible;pointer-events:auto}
+.opk-ms .gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.opk-ms .glow{position:absolute;inset:0;opacity:0;pointer-events:none}
+.opk-ms .glow.blue{background:radial-gradient(55% 65% at 92% 0%,rgba(110,150,205,.40),rgba(0,0,0,0) 70%)}
+.opk-ms .glow.green{background:radial-gradient(120% 70% at 10% 106%,rgba(98,180,52,.50),rgba(98,180,52,0) 60%)}
+
+.opk-ms .logo{--lw:min(76vw,620px);position:absolute;left:50%;top:50%;width:var(--lw);aspect-ratio:1420/1000;transform:translate(-50%,-58%);pointer-events:none}
+.opk-ms .logo svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible}
+.opk-ms .logo .o{position:absolute;left:5.63%;top:38.25%;width:27.46%;aspect-ratio:1}
+.opk-ms .pk,.opk-ms .oRing{transform-box:fill-box;transform-origin:center;will-change:transform,opacity}
+.opk-ms .hero-sub{position:absolute;left:0;right:0;top:calc(50% + min(76vw,620px)*0.34);text-align:center;font-size:clamp(16px,1.6vw,20px);color:var(--ms-ink-soft);font-weight:500;padding-inline:16px}
+
+.opk-ms .copy{position:absolute;left:0;right:0;top:calc(72px + clamp(24px,7vh,80px));text-align:center;pointer-events:none;padding-inline:16px}
+.opk-ms .scene{position:absolute;left:0;right:0;opacity:0;transform:translateY(24px);will-change:opacity,transform;padding-inline:16px}
+.opk-ms .scene .eyebrow{display:inline-flex;gap:.5em;align-items:center;font-family:var(--ms-body);font-size:15px;font-weight:500;letter-spacing:.12em;color:#8b95a1;margin-bottom:18px}
+.opk-ms .scene .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--ms-signal);display:inline-block}
+.opk-ms .scene h2{margin:0;font-size:clamp(30px,4.6vw,58px);line-height:1.22;font-weight:700;letter-spacing:-.03em;text-wrap:balance;color:var(--ms-ink)}
+.opk-ms .scene p{margin:14px auto 0;max-width:34em;font-size:clamp(17px,1.4vw,19px);line-height:1.65;color:var(--ms-ink-soft)}
+.opk-ms .stage.dark .scene h2{color:var(--ms-night-ink)}
+.opk-ms .scene h2 .ch{color:var(--ms-ghost);transition:color .12s}
+.opk-ms .scene h2 .ch.on{color:inherit}
+.opk-ms .stage.dark .scene h2 .ch:not(.on){color:#2a2e34}
+.opk-ms .caret{display:inline-block;width:.07em;height:.92em;margin:0 .03em 0 .01em;vertical-align:-.1em;background:var(--ms-signal);border-radius:1px;animation:ms-blink 1s steps(1) infinite}
+.opk-ms .caret[hidden]{display:none!important}
+@keyframes ms-blink{50%{opacity:0}}
+.opk-ms .hero-copy{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.opk-ms .hero-copy .scene{position:relative;left:auto;right:auto;text-align:center}
+.opk-ms .hero-copy .scene h2{font-size:clamp(40px,7.4vw,108px);line-height:1.16;letter-spacing:-.04em}
+.opk-ms .stage.dark .scene h2,.opk-ms .stage.dark .scene p{text-shadow:0 2px 28px rgba(0,0,0,.55)}
+.opk-ms .stage.dark .scene p,.opk-ms .stage.dark .scene .eyebrow{color:#a6adb6}
+
+.opk-ms .cta{margin-top:26px;display:inline-flex;flex-wrap:wrap;justify-content:center;gap:10px;pointer-events:auto}
+.opk-ms .cta a{font:700 17px/1 var(--ms-body);padding:17px 26px;border-radius:14px;text-decoration:none}
+.opk-ms .cta .primary{background:var(--ms-signal);color:#0b1a08}
+.opk-ms .cta .ghost{background:rgba(255,255,255,.1);color:var(--ms-night-ink)}
+.opk-ms .cta a:focus-visible,.opk-ms .skip:focus-visible{outline:2px solid var(--ms-signal);outline-offset:3px}
+
+.opk-ms .ticks{position:absolute;left:20px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:9px}
+.opk-ms .ticks span{display:block;width:12px;height:2px;background:var(--ms-line);transition:width .3s,background .3s}
+.opk-ms .ticks span.on{width:22px;background:var(--ms-ink)}
+.opk-ms .stage.dark .ticks span{background:#30353b}
+.opk-ms .stage.dark .ticks span.on{background:var(--ms-night-ink)}
+
+.opk-ms .skip{position:absolute;right:16px;bottom:18px;font:500 14px/1 var(--ms-body);color:var(--ms-ink-soft);background:rgba(255,255,255,.7);border:1px solid var(--ms-line);border-radius:999px;padding:10px 14px;cursor:pointer;backdrop-filter:blur(6px)}
+.opk-ms .stage.dark .skip{background:rgba(20,22,26,.7);border-color:#2a2e34;color:#a6adb6}
+.opk-ms .status{position:absolute;left:0;right:0;bottom:22%;text-align:center;font-size:14px;color:var(--ms-ink-soft)}
+.opk-ms .hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:12px;letter-spacing:.12em;color:var(--ms-ink-soft);display:flex;flex-direction:column;align-items:center;gap:8px}
+.opk-ms .hint::after{content:"";width:1px;height:28px;background:linear-gradient(var(--ms-ink-soft),transparent);animation:ms-drip 1.8s ease-in-out infinite}
+@keyframes ms-drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* 마무리 문구: 화면 가운데 */
+.opk-ms .copy .scene.final{top:calc(50vh - 72px - clamp(24px,7vh,80px));translate:0 -50%}
+/* 제품 장면: 넓은 화면에서는 문구를 왼쪽 칸에, 3D는 오른쪽 */
+@media (min-width:900px) and (min-aspect-ratio:6/5){
+  .opk-ms .copy .scene.side{left:clamp(64px,7vw,128px);right:auto;width:min(36vw,520px);top:calc(50vh - 72px - clamp(24px,7vh,80px));translate:0 -50%;text-align:left;padding:0}
+  .opk-ms .copy .scene.side h2{font-size:clamp(30px,3.5vw,52px)}
+  .opk-ms .copy .scene.side p{margin-left:0}
+}
+@media (max-width:640px){.opk-ms .ticks{display:none}.opk-ms .scene .eyebrow{margin-bottom:10px}.opk-ms .skip{bottom:90px}.opk-ms .hint{bottom:92px}}
+@media (prefers-reduced-motion:reduce){.opk-ms .hint::after,.opk-ms .caret{animation:none}}

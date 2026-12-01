@@ -1,0 +1,50 @@
+import GReveal from "@/components/g/GReveal";
+import GParallax from "@/components/g/GParallax";
+import RevealImgs from "@/components/c/RevealImgs";
+import SketchTilt from "@/components/c/SketchTilt";
+import LHeader from "@/components/l/LHeader";
+import LFooter from "@/components/l/LFooter";
+import LCursor from "@/components/l/LCursor";
+import LDust from "@/components/l/LDust";
+import LReveal from "@/components/l/LReveal";
+import LCube from "@/components/l/LCube";
+import "./c.css";
+import "./pencil.css";
+import "./r-base.css";
+import "./m.css";
+import "./sub-m.css";
+import "./g.css";
+import "./sub-g.css";
+import "./e.css";
+import "./sub-e.css";
+import "./l.css";
+import "./l2.css";
+import "./fp.css";
+
+/**
+ * 10-29 v2: 첫 방문 로딩 화면(LLoader) 뺌 → 페이지가 은은하게 페이드인 (l2.css .site-main 의 site-in)
+ * 10-29 오후: 「모든 걸 선과 점으로」 — 원본 로고 헤더(LHeader) · 선 위 정거장 푸터(LFooter) · 선 로딩(LLoader), 모양 l2.css. 오전판 레이아웃: _assets/legacy-pages/v5/layout-1029a.tsx.txt
+ * 10-29: 선 · 모션 결(seunghyuk.com) — 종이색 바탕 + 낟알(.l-grain) + 좌표 커서(LCursor), 모양은 l.css
+ * v4 (thinkthingthank.com 참고, 2026-10-28) — 잡지 편집 디자인 결. 흰 바탕 + 작은 글자 헤더(EHeader) · 본문 · 「Let's talk」 푸터(EFooter).
+ * 글꼴은 e.css: 산세리프 Satoshi(--font) + 세리프 Instrument Serif(--serif, 루트 레이아웃 next/font). 섞어 쓰기는 components/e/Mix.
+ * 서브페이지 블록은 아직 v3 격자 부품(sub-g.css)을 쓰되 글꼴 · 머리 모양만 e.css에서 맞춘다. 세로 격자선(.g-lines)은 뺌.
+ * v3 레이아웃: _assets/legacy-pages/v4/layout-v3.tsx.txt
+ */
+export default function SiteLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <>
+      <LHeader />
+      <main className="site-main c-main">{children}</main>
+      <LFooter />
+      <GReveal />
+      <GParallax />
+      <RevealImgs />
+      <SketchTilt />
+      <LCursor />
+      <LDust />
+      <LReveal />
+      <LCube />
+      <div className="l-grain" aria-hidden="true" />
+    </>
+  );
+}

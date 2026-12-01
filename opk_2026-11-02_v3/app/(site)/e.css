@@ -1,0 +1,23 @@
+/* ─────────────────────────────────────────────────────────────
+ * 편집 디자인 틀 (2026-10-28) — 세리프 · 산세리프 섞어 쓰기. sub-g.css 뒤에 불러와 격자 틀을 덮어쓴다.
+ * 글꼴: 산세리프 Satoshi(--font) + 세리프 Instrument Serif(--serif, 이탤릭은 .ser). 한글은 Pretendard로 이어진다.
+ * 흰 바탕 · 검정 글자 · 1px 선. 꼬리표는 괄호 + 작은 대문자 「(01) — About」. 초록은 쓰지 않는다(로고 이미지 안에만).
+ * ───────────────────────────────────────────────────────────── */
+:root {
+  --serif: var(--f-is), "Instrument Serif", "Times New Roman", "Noto Serif KR", serif;
+  --em: clamp(16px, 1.6vw, 28px); /* 화면 양옆 여백 */
+  --hh: 56px;
+  --gm: var(--em); /* v3 격자 부품(서브페이지)도 같은 여백으로 */
+  --sx: var(--em);
+  --ink: #0e0e0e;
+  --mute: #77777a;
+  --ln: rgba(14, 14, 14, .16);
+  --e-ease: cubic-bezier(.2, .7, .2, 1);
+  --paper: #d9d9d7; /* 거친 연회색 종이 바탕 */
+}
+html body .sub { --sx: var(--em); }
+body { background: var(--paper); color: var(--ink); font-family: var(--font); }
+.c-main { padding-top: var(--hh); background: var(--paper); }
+
+/* ── 서브페이지: v3 격자 부품은 그대로, 글꼴 · 머리 모양만 편집 디자인 결로 ── */
+html body .sub :is(h1, h2, h3) { font-weight: 500; letter-spacing: -0.035em; }

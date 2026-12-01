@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "draft-a-2",
+  "account_id": "<account_id 비공개>", // 11-26: 지훈님(Designoneon) Cloudflare 계정으로 배포
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-10-20",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    { "binding": "WORKER_SELF_REFERENCE", "service": "draft-a-2" }
+  ],
+  "observability": { "enabled": true }
+}

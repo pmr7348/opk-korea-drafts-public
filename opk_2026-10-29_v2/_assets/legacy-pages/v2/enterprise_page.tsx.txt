@@ -1,0 +1,90 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { liveMethods, partnerBrands, partnerWays, resources, sampleBoxes, systemParts } from "@/content/site";
+import { Ga } from "@/components/site/ui";
+import { PartIcon } from "@/components/site/PartIcon";
+import { WdHero, WdCta, WdDisplay, WdLabels, WdMedia, WdRows, WdSplit, WdStatement } from "@/components/site/wide";
+import WdIndex from "@/components/site/WdIndex";
+import ScrollFx from "@/components/site/ScrollFx";
+
+export const metadata: Metadata = { title: "엔터프라이즈 | OPK" };
+
+/**
+ * 엔터프라이즈 — 와이드 레이아웃(wide.tsx). 큰 제목 → 꽉 찬 영상 → 01 함께하는 방식 → 02 시스템 구성 · 규격 → 03 하드웨어
+ * → 자료실 · 샘플 박스 목록 → 04 OPK 마스터 → 큰 CTA. 예전 페이지: _assets/legacy-pages/enterprise.page.tsx.txt
+ */
+export default function EnterprisePage() {
+  return (
+    <div className="wd">
+      <ScrollFx />
+      <WdHero img="/media/doors/hidden-hanger-1.jpg" small="OPK Korea · B2B" en="Enterprise" lines={["같은 품질로 만들고,", "같은 품질로 답니다"]} strong="공장 · 협력업체 · 시공 기사를 위한 공간" left={<Link href="/enterprise/contact">파트너 문의 →</Link>} right={<Link href="/enterprise/resources">자료실 →</Link>} />
+
+      {/* 01 파트너 */}
+      <WdSplit img="/media/doors/stage-hidden-hanger.jpg" en="Partners" kicker="01 · 함께하는 방식" title={<>같은 품질로 만들고,<br />같은 품질로 답니다.</>}>
+        <p>OPK 코리아는 파트너의 고객과 가격을 지키는 것을 원칙으로 합니다.</p>
+      </WdSplit>
+      <WdIndex
+        label="함께하는 네 가지 길"
+        items={partnerWays.map((w, i) => ({ en: ["Brands", "Factories", "Builders", "Hardware"][i] ?? w.title, ko: `${w.title} — ${w.desc}`, img: ["/media/doors/perfect-sliding-2.jpg", "/media/factory-3.jpg", "/media/doors/bi-parting-sliding-3.jpg", "/media/card-hardware.jpg"][i] }))}
+      />
+      <section className="wd-block">
+        <WdLabels left={<>OPK를 쓰는 브랜드 <Ga /></>} right="로고는 동의 확인 후 게재" />
+        <ul className="wd-logos">
+          {partnerBrands.map((p) => (
+            <li key={p.name}>{p.name}</li>
+          ))}
+        </ul>
+      </section>
+
+      {/* 02 시스템 */}
+      <section id="system">
+        <WdStatement n="02" title="네 부품을 하나의 규격으로." kicker="System">
+          <p>골조 · 유리 · 하드웨어 · 손잡이를 따로 맞추지 않고, 처음부터 하나의 「OPK 시스템」으로 설계합니다.</p>
+        </WdStatement>
+        <ul className="wd-parts">
+          {systemParts.map((p, i) => (
+            <li key={p.key}>
+              <span className="wd-row-n">{String(i + 1).padStart(2, "0")}</span>
+              <PartIcon kind={p.key} />
+              <h4>{p.name}</h4>
+              <p>{p.desc}</p>
+            </li>
+          ))}
+        </ul>
+        <WdRows
+          title="방식별 규격"
+          rows={liveMethods.map((m) => ({ name: m.name, value: m.specs.map(([k, v]) => `${k} ${v}`).join(" · "), href: `/doors/${m.slug}` }))}
+        />
+        <p className="wd-note">출처: OPK 2025 카탈로그. 레일 · 문짝 조합 표는 자료실의 규격표로 제공합니다(준비 중).</p>
+      </section>
+
+      {/* 03 하드웨어 */}
+      <section id="hardware">
+        <WdSplit img="/media/de/perfect-europe-hw.jpg" en="Hardware" kicker="03 · OPK 하드웨어 · OPK DE" title={<>문의 움직임을 만드는<br />OPK 하드웨어</>}>
+          <p>레일 · 롤러 · 댐퍼 · 연동 장치까지, 문의 움직임을 만드는 OPK 하드웨어를 공급합니다.</p>
+          <p>
+            OPK DE는 OPK 코리아를 통해서만 받을 수 있는 제품입니다. <Ga />
+          </p>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/media/de/opk-de.png" alt="OPK DE" className="wd-mark" />
+        </WdSplit>
+        <WdMedia src="/media/de/hardware-poster.jpg" alt="OPK 하드웨어" />
+      </section>
+
+      {/* 자료실 · 샘플 박스 */}
+      <div className="wd-gap" />
+      <WdRows title={<>자료실<br /><Link href="/enterprise/resources" className="wd-cta-sub">전체 자료 →</Link></>} rows={resources.slice(0, 5).map((r) => ({ name: r.title, value: `${r.cat} · ${r.format} · 준비 중`, href: "/enterprise/resources" }))} />
+      <WdRows title={<>샘플 박스<br /><Link href="/enterprise/contact" className="wd-cta-sub">샘플 신청 →</Link></>} rows={sampleBoxes.map((b) => ({ name: b.name, value: b.desc }))} />
+
+      {/* 04 OPK 마스터 */}
+      <section id="master">
+        <WdStatement n="04" title="OPK 마스터 — 교육받은 기사가 책임 시공합니다." kicker="OPK Master">
+          <p>교육 과정 · 자격 · 신청 방법은 정리되는 대로 이곳에 안내합니다.</p>
+          <p>먼저 관심을 남기시려면 파트너 문의에서 「시공 기사」를 골라 주세요.</p>
+        </WdStatement>
+      </section>
+
+      <WdCta eyebrow="Partner inquiry" title={<>같은 품질로,<br />함께 만들어요</>} desc="업체 유형과 연락처, 명함 · 도면을 남겨 주시면 담당자가 연락드립니다." cta="파트너 문의하기" img="/media/doors/hidden-hanger-2.jpg" href="/enterprise/contact" secondary={{ label: "자료실 보기", href: "/enterprise/resources" }} />
+    </div>
+  );
+}

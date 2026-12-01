@@ -1,0 +1,1 @@
+const sharp=require('sharp');const fs=require('fs');(async()=>{let ps=fs.readdirSync('public/media/doors').filter(p=>p.endsWith('.jpg'));let a=[]; for(let i=0;i<ps.length;i++){let p=ps[i],m=await sharp('public/media/doors/'+p).metadata();a.push({name:p,w:m.width,h:m.height});}console.log(JSON.stringify(a));})();

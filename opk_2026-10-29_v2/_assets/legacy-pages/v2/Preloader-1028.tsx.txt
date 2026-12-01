@@ -1,0 +1,72 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { LOGO_D } from "./logoPath";
+
+/**
+ * 첫 방문 프리로더 — OPK 로고를 연필선으로 그린 뒤 검게 채우고, 아래 선이 0 → 100으로 차면 흰 막이 위로 걷힌다.
+ * 걷히면 홈 첫 화면(액자 속 사진)이 바로 이어진다. 페이지를 새로 불러올 때(첫 접속 · 새로고침)마다 — 레이아웃에 있어서 사이트 안 이동 때는 다시 나오지 않는다.
+ * 최소 2.4초는 보여 주고, 페이지가 늦어도 최대 6초면 걷힌다.
+ */
+const MIN = 2400;
+const MAX = 6000;
+
+export default function Preloader() {
+  const ref = useRef<HTMLDivElement>(null);
+  const [state, setState] = useState<"run" | "out" | "gone">("run");
+  useEffect(() => {
+    const html = document.documentElement;
+    html.classList.add("pl-lock");
+    const t0 = performance.now();
+    let done = false;
+    let raf = 0;
+    // 숫자 · 선 — 시간과 페이지 불러오기 중 늦은 쪽을 따라간다
+    const tick = () => {
+      const loaded = document.readyState === "complete";
+      const t = performance.now() - t0;
+      const p = Math.min(1, loaded ? t / MIN : Math.min(0.9, t / MAX));
+      ref.current?.style.setProperty("--pl", p.toFixed(3));
+      const n = ref.current?.querySelector(".pl-n");
+      if (n) n.textContent = String(Math.round(p * 100)).padStart(3, "0");
+      if (p >= 1 || t > MAX) return finish();
+      raf = requestAnimationFrame(tick);
+    };
+    const finish = () => {
+      if (done) return;
+      done = true;
+      setState("out");
+      html.classList.remove("pl-lock");
+      window.scrollTo(0, 0);
+      setTimeout(() => setState("gone"), 1300);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => {
+      cancelAnimationFrame(raf);
+      html.classList.remove("pl-lock");
+    };
+  }, []);
+
+  if (state === "gone") return null;
+  return (
+    <>
+      <div ref={ref} className={`pl${state === "out" ? " out" : ""}`} aria-hidden="true">
+        <svg className="pl-logo" viewBox="-6 -6 365 207">
+          <defs>
+            {/* 연필선처럼 살짝 떨리게 */}
+            <filter id="pl-pencil" x="-5%" y="-5%" width="110%" height="110%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" />
+              <feDisplacementMap in="SourceGraphic" scale="2.2" />
+            </filter>
+          </defs>
+          <path className="pl-fill" d={LOGO_D} fillRule="evenodd" />
+          <path className="pl-line" d={LOGO_D} pathLength={1} filter="url(#pl-pencil)" />
+        </svg>
+        <div className="pl-bar">
+          <span>OPK KOREA · SINCE 1996</span>
+          <i />
+          <b className="pl-n">000</b>
+        </div>
+      </div>
+    </>
+  );
+}

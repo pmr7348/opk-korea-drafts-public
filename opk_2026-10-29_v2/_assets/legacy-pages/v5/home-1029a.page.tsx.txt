@@ -1,0 +1,277 @@
+import Link from "next/link";
+import { bannerImage, contact, liveMethods, manufacturing, showroom } from "@/content/site";
+import GCount from "@/components/g/GCount";
+import { ETitle, mix } from "@/components/e/Mix";
+import EIndex, { type IndexRow } from "@/components/e/EIndex";
+import LRadial from "@/components/l/LRadial";
+import LTrack from "@/components/l/LTrack";
+import LConstellation from "@/components/l/LConstellation";
+import LDraw from "@/components/l/LDraw";
+import "./home-e.css";
+
+/**
+ * 10-29: 첫 화면 · 영상 판을 선 · 모션 그래픽(components/l, seunghyuk.com 결)으로 바꿈 — 네모와 뻗는 선(LRadial) → 검은 레일(LTrack) → 연결망(LConstellation),
+ *   방식 차례 뒤에 스크롤로 그려지는 선 도면(LDraw). 10-28 v4 홈: _assets/legacy-pages/v4/home-v4.page.tsx.txt
+ * 홈 v4 (2026-10-28) — thinkthingthank.com 참고, 실험적인 잡지 편집 디자인. 영문 위주.
+ * 큰 글줄 사이에 사진 · 영상을 글자처럼 끼운다(mix "[[경로|모양]]", 지금 사진은 자리 잡기용 → 나중에 경로만 교체).
+ * 한글은 들여 쓴 검정 문단(.e-ko, 띵띵땡 About 문단 결)으로.
+ * 첫 화면(글줄 + 끼운 사진 3줄, 오른쪽 세로 글씨) → 꽉 찬 영상 → (01) 소개 → 계단처럼 내려가는 숫자 → 사진 낀 흐르는 띠
+ * → (02) 문 방식 차례 → (03) Q&A → (04) 흩어 놓은 Fig. 사진 → (05) 쇼룸 → 푸터 「Let's talk」
+ * v3(NICE 격자) 홈: _assets/legacy-pages/v4/home-v3.page.tsx.txt
+ */
+
+/** 문 방식 영문 이름 · 한 줄 설명 (영문 위주 시안용, 한글 이름은 오른쪽 작은 글자로) */
+const METHOD_EN: Record<string, { name: string; desc: string }> = {
+  "perfect-sliding": { name: "Perfect *Sliding*", desc: "Panels glide on hidden rollers and stop softly at the end." },
+  "two-panel-sliding": { name: "Two-panel *Sliding*", desc: "Push one panel and the other follows, in sync." },
+  "bi-parting-sliding": { name: "Bi-parting *Sliding*", desc: "Opens from the centre, both sides at once." },
+  pocket: { name: "Pocket *Door*", desc: "Slides into the wall and disappears completely." },
+  "hidden-hanger": { name: "Hidden *Hanger*", desc: "Hung from the ceiling. Nothing on the floor." },
+  folding: { name: "Folding *Door*", desc: "Folds away to open a whole wall." },
+  pivot: { name: "Pivot *Door*", desc: "Turns on a single axis, heavy glass made light." },
+  swing: { name: "Swing *Door*", desc: "The classic hinge, with a slow, quiet close." },
+};
+
+const WHY = [
+  { q: "It never *slams*.", a: "A hidden damper slows the door before it reaches the end.", ko: "세게 밀어도 쾅 닫히지 않아요. 문이 끝에 닿기 전, 숨어 있는 댐퍼가 속도를 줄여 천천히 멈추게 합니다." },
+  { q: "Push one, *all* follow.", a: "A linking system ties the panels together.", ko: "한 짝만 밀었는데 다 열려요. 연동 장치가 문짝을 서로 이어, 한 짝을 밀면 나머지가 함께 따라옵니다." },
+  { q: "No rail on the *floor*.", a: "Tracks and rollers live inside the ceiling — 18mm is enough.", ko: "바닥에 레일이 없어요. 레일과 롤러를 천장 안에 숨겨, 바닥은 문턱 없이 이어집니다." },
+  { q: "Heavy glass, *light* hand.", a: "Rollers carry the weight, so your hand barely feels it.", ko: "무거운 유리문인데 가벼워요. 롤러가 문의 무게를 받아 레일 위를 구르기 때문입니다." },
+];
+
+const MAKE_EN = ["Research & *Design*", "In-house *Tooling*", "Precision *Machining*", "Assembly & *Inspection*"];
+/** 흩어 놓은 Fig. 칸마다 스크롤 속도 차이 (GParallax) */
+const MAKE_SPEED = [0.05, -0.12, 0.14, -0.06];
+
+const MARQUEE = [
+  "Sliding [[/media/generated/roller-sculpture-v1.png|object]]",
+  "*Pocket* [[/media/doors/pocket-2.jpg|pill]]",
+  "Hanger [[/media/doors/hidden-hanger-2.jpg|rect]]",
+  "*Pivot* [[/media/doors/pivot-1.jpg|tall]]",
+  "Folding [[/media/generated/folding-wide.webp|wide]]",
+  "*Swing* [[/media/doors/swing-1.jpg|circle]]",
+];
+
+export default function Home() {
+  const rows: IndexRow[] = liveMethods.map((m) => ({
+    href: `/doors/${m.slug}`,
+    name: METHOD_EN[m.slug]?.name ?? m.name,
+    desc: METHOD_EN[m.slug]?.desc ?? m.lead,
+    tag: m.name,
+    img: bannerImage[m.slug] ?? `/media/doors/${m.slug}-1.jpg`,
+  }));
+
+  return (
+    <div className="he">
+      {/* 10-29 선 · 모션 — 네모와 뻗는 선 → 검은 레일 → 검은 연결망(끝에서 종이색으로) */}
+      <LRadial />
+      <LTrack />
+      <LConstellation />
+
+      {/* (01) 소개 — 큰 문단 안에도 사진을 끼우고, 한글 문단은 들여서 */}
+      <section className="he-sec he-intro">
+        <p className="e-label">(03) — About</p>
+        <ETitle
+          className="he-lead"
+          lines={[
+            "For thirty years [[/media/generated/design-studio.webp|pill]] we have",
+            "engineered *the way doors move* —",
+            "rollers, dampers, [[/media/generated/roller-exploded-v1.png|object-wide]] hidden tracks.",
+            "Now we build *the door itself.*",
+          ]}
+        />
+        <div className="he-intro-ko" data-rv>
+          <p className="e-ko">
+            연구 · 금형 · 가공 · 조립을 30년 동안 한곳에서 해 온 부품 회사가,
+            <br />
+            여는 방식부터 유리 · 프레임 · 손잡이까지 공간에 맞춰 고르는 문을 만듭니다.
+            <br />
+            파주 쇼룸에서 직접 밀어 보고 정하세요.
+          </p>
+          <Link href="/brand" className="e-link">
+            Our story <span aria-hidden="true">→</span>
+          </Link>
+        </div>
+      </section>
+
+      {/* 숫자 — 칸마다 한 계단씩 내려간다 */}
+      <section className="he-figs" aria-label="OPK in numbers">
+        {[
+          { k: "Founded", v: <GCount to={1996} ms={1800} />, d: "as a door-hardware maker" },
+          { k: "Years", v: <GCount to={30} />, d: "of making it ourselves" },
+          { k: "Methods", v: <GCount to={liveMethods.length} />, d: "ways for a door to open" },
+          { k: "Showroom", v: "Paju", d: `${showroom.status} · 직영` },
+        ].map((f, i) => (
+          <div key={f.k} data-rv style={{ ["--k" as string]: i, ["--d" as string]: `${i * 0.08}s` }}>
+            <p className="e-cap">
+              ({String(i + 1).padStart(2, "0")}) {f.k}
+            </p>
+            <strong className="ser">{f.v}</strong>
+            <p>{f.d}</p>
+          </div>
+        ))}
+      </section>
+
+      {/* 흐르는 띠 — 단어 사이 사진 */}
+      <div className="he-marq" aria-hidden="true">
+        {[0, 1].map((k) => (
+          <p key={k}>
+            {MARQUEE.map((w, i) => (
+              <span key={i}>{mix(w)}</span>
+            ))}
+          </p>
+        ))}
+      </div>
+
+      {/* (02) 문 방식 차례 */}
+      <section className="he-sec he-methods" id="methods">
+        <div className="he-head">
+          <p className="e-label">(04) — Methods</p>
+          <ETitle className="he-h2" lines={["Choose [[/media/doors/bi-parting-sliding-2.jpg|pill]] how", "your door *opens.*"]} />
+          <Link href="/doors" className="e-link">
+            All doors <span aria-hidden="true">→</span>
+          </Link>
+        </div>
+        <EIndex rows={rows} />
+      </section>
+
+      {/* 10-29 선 도면 — 스크롤하면 천장 · 레일 · 롤러 · 문이 차례로 그려지고, 문이 열려 댐퍼 앞에서 멈춘다 */}
+      <section className="he-draw" data-draw-pin>
+        <div className="he-draw-in">
+        <div className="he-draw-l">
+          <LDraw />
+        </div>
+        <div className="he-draw-r">
+          <p className="e-label">(05) — How it moves</p>
+          <ETitle className="he-h2" lines={["Hung from *above.*", "Nothing on the *floor.*"]} />
+          <p className="e-ko" data-rv>
+            레일과 롤러는 천장 홈 18mm 안에 숨고,
+            <br />
+            문은 그 아래에 매달려 미끄러집니다.
+            <br />
+            끝에 닿기 전에 댐퍼가 받아 천천히 멈춥니다.
+          </p>
+        </div>
+        </div>
+      </section>
+
+      {/* (03) 왜 부드러운가 — 왼쪽 따라 내려오는 사진, 오른쪽 Q&A */}
+      <section className="he-sec he-why" id="why">
+        <div className="he-why-l">
+          <p className="e-label">(06) — Why so smooth</p>
+          <figure data-rv>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className="he-hardware-object" src="/media/generated/soft-close-sculpture-v1.png" alt="롤러와 댐퍼, 레일을 표현한 3D 콘셉트 이미지" loading="lazy" />
+            <figcaption className="e-cap">Fig. 01 — Roller &amp; damper · Concept illustration</figcaption>
+          </figure>
+        </div>
+        <div className="he-why-r">
+          <ETitle className="he-h2" lines={["Why does it", "feel [[/media/generated/sliding-wide.webp|wide]] *so soft?*"]} />
+          <ol>
+            {WHY.map((w, i) => (
+              <li key={w.q} data-rv>
+                <span className="e-cap">Q.{String(i + 1).padStart(2, "0")}</span>
+                <h3>{mix(w.q)}</h3>
+                <p>{w.a}</p>
+                <p className="e-ko">{w.ko}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* (04) 만드는 과정 — 크기 · 자리 · 스크롤 속도가 다른 Fig. 4장을 흩어 놓는다 */}
+      <section className="he-sec he-make">
+        <p className="e-label">(07) — Made in one place</p>
+        <ETitle
+          className="he-make-t"
+          lines={["FROM THE [[/media/generated/roller-sculpture-v1.png|object]] SMALLEST", "*part* [[/media/generated/history-origin.webp|wide]] *to the door*"]}
+          label="From the smallest part to the door"
+        />
+        <ul className="he-make-list">
+          {manufacturing.map((m, i) => (
+            <li key={m.title} data-rv style={{ ["--d" as string]: `${i * 0.1}s` }}>
+              <div data-speed={MAKE_SPEED[i % MAKE_SPEED.length]}>
+                <figure>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={m.photo} alt="" loading="lazy" />
+                </figure>
+                <p className="e-cap">
+                  Fig. {String(i + 2).padStart(2, "0")} — {m.title}
+                </p>
+                <h3>{mix(MAKE_EN[i] ?? m.title)}</h3>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <p className="e-ko he-make-ko" data-rv>
+          롤러 · 레일 · 댐퍼를 하나의 시스템으로 설계하고,
+          <br />
+          금형을 직접 만들어 부품을 깎고, 시스템 단위로 조립해 검수합니다.
+          <br />
+          부품부터 문까지, 처음부터 끝까지 한곳에서.
+        </p>
+      </section>
+
+      {/* (05) 쇼룸 — 사진 낀 아주 큰 이름 + 세로 사진 + 정보 표 */}
+      <section className="he-sec he-show" id="showroom">
+        <p className="e-label">(08) — Showroom</p>
+        <ETitle
+          className="he-show-t"
+          lines={["VISIT [[/media/showroom.jpg|tall]] *Paju*,", "open [[/media/doors/two-panel-sliding-2.jpg|pill]] every door."]}
+          label="Visit Paju, open every door."
+        />
+        {/* 반원 아치 세로 사진 + 겹친 작은 원 사진 + 그림 설명 */}
+        <figure className="he-show-ph" data-rv>
+          <div className="he-show-arch" data-speed="0.05">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/media/showroom.jpg" alt="" loading="lazy" />
+          </div>
+          <div className="he-show-dot" data-speed="-0.22">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/media/generated/roller-sculpture-v1.png" alt="흰 배경의 슬라이딩 롤러 3D 콘셉트" loading="lazy" />
+          </div>
+          <figcaption className="e-cap">Fig. 06 — Paju showroom, preview</figcaption>
+        </figure>
+        <div className="he-show-r">
+          <p className="he-show-p" data-rv>
+            Slide, push and close every method side by side. Touch the glass, the frames, the handles — <em className="ser">then decide.</em>
+          </p>
+          <p className="e-ko" data-rv>
+            방식별 문을 나란히 열어 보고, 유리 · 프레임 · 손잡이를 손으로 만져 보세요.
+          </p>
+          <dl className="e-table" data-rv>
+            <div>
+              <dt>Address</dt>
+              <dd>
+                <a href={showroom.map} target="_blank" rel="noreferrer">
+                  {showroom.address} ↗
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>{showroom.status}</dd>
+            </div>
+            <div>
+              <dt>Hours</dt>
+              <dd>{showroom.hours}</dd>
+            </div>
+            <div>
+              <dt>Consult</dt>
+              <dd>{contact.hours}</dd>
+            </div>
+          </dl>
+          <div className="he-show-acts" data-rv>
+            <Link href="/showroom/consult" className="e-pill e-pill-fill">
+              Book a visit →
+            </Link>
+            <Link href="/showroom" className="e-pill">
+              About the showroom
+            </Link>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}

@@ -1,0 +1,13 @@
+/* 11-20 QA(2단계 D): 어두운 구간에서 헤더 바탕이 투명(흐림 없음)이라 본문 글이 로고 · GNB 와 겹치던 것
+   (/enterprise/master 첫 화면 · 「교육은 매월 첫째 주…」, /enterprise/partners 「HOW LEADS FLOW」, /enterprise/resources 「PARTNERS ONLY」, 1440 · 375)
+   원인: 밝은 구간 유리는 c.css `html:not(.hd-dark) .ch.scrolled::before` 로 켜지지만, 어두운 유리 규칙은 gk-doors.css 2418행
+   `html.hd-dark .gk:not(#g…) .ch.scrolled::before` 로만 있어서 헤더(.ch)가 .gk 밖에 있는 지금 구조에서는 어디서도 맞지 않았음
+   → 같은 어두운 유리(검정 42% + 흐림 18)를 .gk 없이 헤더에 직접. 홈 첫 슬라이드(html.ts-on) · 붙는 탭(mtabs-stuck) 의 끔(!important)은 그대로 이김 */
+html.hd-dark body .ch.scrolled:not(.dropping)::before {
+  opacity: 1;
+  background: rgba(21, 23, 21, .42);
+  -webkit-backdrop-filter: blur(18px) saturate(1.1);
+  backdrop-filter: blur(18px) saturate(1.1);
+  -webkit-mask-image: linear-gradient(#000 78%, transparent);
+  mask-image: linear-gradient(#000 78%, transparent);
+}

@@ -1,0 +1,95 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { cardImage, designsOf, getMethod, liveMethods, stageImage } from "@/content/site";
+import { Crumbs, Ga } from "@/components/site/ui";
+import { WdCta, WdLabels, WdRows, WdSplit, WdStatement } from "@/components/site/wide";
+import WdIndex from "@/components/site/WdIndex";
+import ScrollFx from "@/components/site/ScrollFx";
+import DesignGrid from "@/components/site/DesignGrid";
+import CompareDesigns from "@/components/site/CompareDesigns";
+import MethodMedia from "@/components/site/MethodMedia";
+import DoorScroll from "@/components/site/DoorScroll";
+
+export function generateStaticParams() {
+  return liveMethods.map((m) => ({ method: m.slug }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ method: string }> }): Promise<Metadata> {
+  const m = getMethod((await params).method);
+  return { title: m ? `${m.name} | OPK` : "OPK" };
+}
+
+export default async function MethodPage({ params }: { params: Promise<{ method: string }> }) {
+  const m = getMethod((await params).method);
+  if (!m) notFound();
+  const ds = designsOf(m.slug);
+  const others = liveMethods.filter((x) => x.slug !== m.slug);
+
+  return (
+    <>
+      {/* 1. 방식 소개 — 이름보다 움직임 먼저: 스크롤하면 문이 열린다 */}
+      <DoorScroll
+        kind={m.slug}
+        name={m.name}
+        alias={m.alias}
+        how={m.how}
+        lead={m.lead}
+        smooth={m.smooth}
+        image={(stageImage[m.slug] ?? ds[0].image).src}
+        imagePos={(stageImage[m.slug] ?? ds[0].image).pos}
+        frame={stageImage[m.slug]?.frame}
+        beyond={stageImage[m.slug]?.beyond}
+        crumbs={<Crumbs items={[{ label: "도어", href: "/doors" }, { label: m.name }]} />}
+      />
+
+      {/* 2~6. 와이드 레이아웃(wide.tsx) — 화면 끝까지, 어두운 바탕, 큰 글자. 예전 구성: _assets/legacy-pages/doors-method.page.tsx.txt */}
+      <div className="wd">
+        <ScrollFx />
+        <WdSplit img={ds[1]?.image.src ?? ds[0].image.src} en={m.en} kicker={`01 · ${m.alias}`} title={m.lead}>
+          <p>{m.smooth}</p>
+          <ul className="wd-points">
+            {m.nature.map((t) => (
+              <li key={t}>{t}</li>
+            ))}
+          </ul>
+          <p>
+            <Link href="/brand#system" className="wd-cta-sub" style={{ marginTop: 8 }}>
+              왜 이렇게 부드럽지? →
+            </Link>
+          </p>
+        </WdSplit>
+
+        <WdLabels left="실제 움직임" right={m.name} />
+        <div className="wd-media" style={{ aspectRatio: "21 / 9" }}>
+          <MethodMedia media={m.media!} autoPlay />
+        </div>
+
+        <WdRows
+          title="이 문의 사양"
+          rows={[
+            { name: "어울리는 공간", value: m.fits.join(" · ") },
+            { name: "맞춤 범위", value: "프레임 색 · 유리 · 손잡이 · 간살 · 스마트" },
+            { name: "유리 두께", value: "8~11mm" },
+            { name: "가격", value: "공간 · 사양에 따라 상담 후 안내" },
+          ]}
+        />
+
+        <WdStatement n="02" title={<>{m.name}, 우리 집에는 이렇게</>}>
+          <p>공간마다 소재 · 색 · 프레임을 달리한 디자인입니다. 마음에 드는 디자인을 눌러 내 취향으로 바꿔 보세요.</p>
+        </WdStatement>
+        <DesignGrid designs={ds} />
+
+        <WdStatement n="03" title={<>두 디자인을 나란히 <Ga /></>}>
+          <p>고민되는 두 디자인을 골라 한 화면에서 비교해 보세요.</p>
+        </WdStatement>
+        <CompareDesigns designs={ds} />
+
+        <div className="wd-gap" />
+        <WdIndex label="Other doors · 다른 방식도 보기" items={others.map((o) => ({ en: o.en, ko: `${o.name} — ${o.how}`, img: cardImage[o.slug], href: `/doors/${o.slug}` }))} />
+
+        <WdCta eyebrow="Showroom" title={<>{m.name},<br />직접 열어 보세요</>} desc="쇼룸에서 실물을 보고, 공간에 맞는 디자인을 함께 정합니다." cta="쇼룸 방문 · 상담 신청" img={stageImage[m.slug]?.src} href="/showroom/consult" secondary={{ label: "끝까지 책임지는 문", href: "/brand#care" }} />
+      </div>
+    </>
+  );
+}

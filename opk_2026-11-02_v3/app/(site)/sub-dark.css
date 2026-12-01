@@ -1,0 +1,14 @@
+/**
+ * 서브페이지(.sub.sm) 공통 값 — 바탕 · 글자색 · 선 · 여백 · 글꼴 · 움직임.
+ */
+.sub.sm {
+  --bg: #0a0a0b;
+  --fg: #ececec;
+  --dim: rgba(255, 255, 255, .5);
+  --line: rgba(255, 255, 255, .14);
+  --g: max(16px, 2.2vw);
+  --en: "Satoshi", "Pretendard Variable", sans-serif;
+  --kr: "Pretendard Variable", Pretendard, -apple-system, sans-serif;
+  --ease: cubic-bezier(.65, 0, .35, 1);
+}
+html body { background: #0a0a0b; }

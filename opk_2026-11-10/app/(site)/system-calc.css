@@ -1,0 +1,210 @@
+/* 11-18 dasom-v2 이식: 시스템 「치수 계산기 · 설치 전에 확인할 것」(SystemCalc.tsx) — gak system-plus.css 해당 블록. 머리 · 틀 · 버튼은 다솜(SubSecHead · px-sec · btn2) */
+.sub { --fs-14: clamp(14px, 0.972vw, 15px); --fs-16: clamp(16px, 1.111vw, 17px); --fs-18: clamp(18px, 1.25vw, 19px); --fs-22: clamp(19px, 1.528vw, 24px); --ink: var(--opk-color-palette-gray-1000); --tx: var(--opk-color-palette-gray-800); --tx2: var(--opk-color-fg-neutral-muted); --line: var(--opk-color-palette-gray-300); --g: var(--opk-color-palette-green-500); --gd: var(--opk-color-palette-green-700); --beige: var(--opk-color-palette-gray-100); }
+.sy-anchor { scroll-margin-top: calc(var(--hh) + 72px); }
+.sy-tba { display: inline-block; padding: 3px 9px; border-radius: 999px; background: var(--opk-color-bg-neutral-weak); font-size: 12px; font-weight: 600; color: var(--opk-color-fg-neutral-muted); white-space: nowrap; }
+.sy-na { color: var(--opk-color-fg-disabled); }
+/* ④ 치수 계산기 */
+.sy-calc { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); overflow: hidden; border-radius: 22px; background: #fff; box-shadow: 0 0 0 1px #e1e1e1, 0 30px 60px -44px rgba(21, 23, 21, .4); }
+.sy-calc-in { padding: clamp(26px, 2.6vw, 40px); border-right: 1px solid var(--opk-color-stroke-neutral-weak); }
+.sy-calc-l { margin: 0 0 10px; font-size: 12px; font-weight: 600; color: var(--opk-color-fg-neutral-muted); }
+.sy-seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.sy-seg button { height: 38px; padding: 0 14px; border: 0; border-radius: 999px; background: #f5f5f5; font: 600 13px var(--kr, sans-serif); color: var(--opk-color-fg-neutral-muted); cursor: pointer; transition: background .2s, color .2s; }
+.sy-seg button:hover { background: var(--opk-color-bg-neutral-weak); }
+.sy-seg button.on { background: var(--opk-color-bg-neutral-inverted); color: #fff; }
+.sy-fields { display: grid; grid-template-columns: 1fr 1fr 0.8fr; gap: 10px; margin-top: 22px; }
+.sy-fields label { position: relative; display: block; }
+.sy-fields label > span { display: block; margin-bottom: 6px; font-size: 12px; font-weight: 600; color: var(--opk-color-fg-neutral-muted); }
+.sy-fields input, .sy-fields select { width: 100%; height: 52px; padding: 0 40px 0 14px; border: 0; border-radius: 12px; background: #f5f5f5; box-shadow: inset 0 0 0 1px #e1e1e1; font: 700 18px var(--font, sans-serif); color: var(--opk-color-fg-neutral); letter-spacing: -.02em; -moz-appearance: textfield; appearance: none; }
+.sy-fields input::-webkit-inner-spin-button, .sy-fields input::-webkit-outer-spin-button { -webkit-appearance: none; }
+.sy-fields input:focus, .sy-fields select:focus { outline: 0; box-shadow: inset 0 0 0 2px #6eb92b; background: #fff; }
+.sy-fields em { position: absolute; right: 14px; bottom: 17px; font-size: 12px; font-style: normal; color: var(--opk-color-fg-neutral-muted); pointer-events: none; }
+.sy-range { width: 100%; margin: 22px 0 0; accent-color: #6eb92b; }
+.sy-assume { margin: 18px 0 0; padding-top: 14px; border-top: 1px dashed var(--opk-color-stroke-neutral-weak); font-size: 11.5px; line-height: 1.6; color: var(--opk-color-fg-neutral-muted); }
+.sy-calc-out { display: flex; flex-direction: column; padding: clamp(26px, 2.6vw, 40px); background: linear-gradient(180deg, #f5f5f5, #f5f5f5); }
+.sy-plan { width: 100%; height: auto; margin-bottom: 22px; overflow: visible; }
+.sy-plan .wall { fill: var(--opk-color-fg-neutral); }
+.sy-plan .dim { fill: none; stroke: #999999; stroke-width: 1; }
+.sy-plan .dimt { fill: var(--opk-color-fg-neutral-muted); font: 600 11px var(--font, sans-serif); text-anchor: middle; }
+.sy-plan .leaf { fill: #fff; stroke: var(--opk-color-stroke-neutral-contrast); stroke-width: 1.2; transition: all .45s cubic-bezier(.2, .75, .2, 1); }
+.sy-plan .leaf.g { fill: #eaf4e0; stroke: var(--opk-color-palette-green-700); }
+.sy-plan .rail { stroke: #6eb92b; stroke-width: 4; stroke-linecap: round; transition: d .45s; }
+.sy-plan .railt { fill: var(--opk-color-palette-green-700); font: 700 11px var(--kr, sans-serif); }
+.sy-res { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.sy-res li { padding: 16px 18px; border-radius: 14px; background: #fff; box-shadow: 0 0 0 1px #e1e1e1; }
+.sy-res small { display: block; font-size: 12px; font-weight: 600; color: var(--opk-color-fg-neutral-muted); }
+.sy-res b { display: block; margin-top: 6px; font-size: clamp(26px, 2.2vw, 34px); font-weight: 600; line-height: 1; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.sy-res b em { margin-left: 3px; font-size: .42em; font-style: normal; font-weight: 600; color: var(--opk-color-palette-green-700); }
+.sy-res span { display: block; margin-top: 8px; font-size: 12px; color: var(--opk-color-fg-neutral-muted); }
+.sy-res span.ok { color: var(--opk-color-palette-green-700); }
+.sy-res span.ok::before { content: "✓ "; font-weight: 600; }
+.sy-res span.warn { color: #c2581f; }
+.sy-res span.warn::before { content: "! "; font-weight: 600; }
+.sy-calc-cta { align-self: flex-start; margin-top: 18px; }
+
+/* ⑤ 설치 조건 */
+.sy-ins-top { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(32px, 5vw, 96px); align-items: end; margin-bottom: clamp(28px, 4vh, 44px); }
+.sy-ins-top .pp-head { margin: 0; }
+.sy-ins-ph { position: relative; margin: 0; aspect-ratio: 16 / 9.5; overflow: hidden; border-radius: 18px; }
+.sy-ins-ph img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%; }
+.sy-ins { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.2vw, 20px); margin: 0; padding: 0; list-style: none; }
+.sy-ins > li { overflow: hidden; border-radius: 18px; background: #fff; box-shadow: 0 0 0 1px #e1e1e1; }
+.sy-ins-art { padding: 18px 14px 6px; background: linear-gradient(180deg, #f5f5f5, #efefef); }
+.sy-ins-art svg { display: block; width: 100%; height: auto; fill: none; stroke: var(--opk-color-stroke-neutral-contrast); stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
+.sy-ins-art .slab { fill: #dddddd; stroke: none; }
+.sy-ins-art .slabp { fill: #dddddd; stroke: none; }
+.sy-ins-art .cut { fill: var(--opk-color-fg-neutral-inverted); stroke: #999999; stroke-dasharray: 2 2; }
+.sy-ins-art .wood { fill: #d8b98d; stroke: #8f6c42; }
+.sy-ins-art .grain { stroke: #b48f5f; stroke-width: .8; }
+.sy-ins-art .rail { fill: var(--opk-color-fg-neutral-muted); stroke: none; }
+.sy-ins-art .wheel { fill: #fff; stroke: var(--opk-color-stroke-neutral-contrast); }
+.sy-ins-art .leaf { fill: var(--opk-color-fg-neutral-inverted); stroke: var(--opk-color-stroke-neutral-contrast); }
+.sy-ins-art .guide { fill: #6eb92b; stroke: none; }
+.sy-ins-art .call { stroke: #999999; stroke-dasharray: 2 3; }
+.sy-ins-art .dim { stroke: var(--opk-color-palette-green-700); }
+.sy-ins-art .ok { stroke: #6eb92b; stroke-width: 2; }
+.sy-ins-art .t { fill: var(--opk-color-fg-neutral-muted); stroke: none; font: 600 10px var(--kr, sans-serif); text-anchor: middle; }
+.sy-ins-art .t.end { text-anchor: end; }
+.sy-ins-art .t.start { text-anchor: start; }
+.sy-ins-art .t.g { fill: var(--opk-color-palette-green-700); }
+.sy-ins-art .track { stroke: var(--opk-color-stroke-neutral-weak); stroke-width: 2; stroke-dasharray: 4 4; }
+.sy-ins-art .dot { fill: #fff; stroke: var(--opk-color-stroke-neutral-contrast); stroke-width: 1.6; }
+.sy-ins-art .dot.g { fill: #6eb92b; stroke: #6eb92b; }
+.sy-ins-art .n { fill: var(--opk-color-fg-neutral); stroke: none; font: 700 11px var(--font, sans-serif); text-anchor: middle; }
+.sy-ins-art .n.w { fill: #fff; }
+.sy-ins-tx { padding: 18px 20px 20px; }
+.sy-ins-tx p { display: flex; align-items: center; gap: 8px; margin: 0; }
+.sy-ins-tx em { font-size: 12px; font-style: normal; font-weight: 600; color: var(--opk-color-palette-green-700); }
+.sy-ins-tx b { font-size: var(--fs-18); font-weight: 600; letter-spacing: -.03em; }
+.sy-ins-tx p span { margin-left: auto; padding: 3px 9px; border-radius: 999px; background: var(--opk-color-bg-neutral-weak); font-size: 11px; font-weight: 600; color: var(--opk-color-fg-neutral-muted); }
+.sy-ins-tx p span.need { background: #eef5e7; color: var(--opk-color-palette-green-700); }
+.sy-ins-tx small { display: block; margin-top: 8px; font-size: 13.5px; line-height: 1.6; color: var(--opk-color-fg-neutral-muted); }
+
+@media (max-width: 1200px) { .sy-ins { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 900px) { .sy-ins-top, .sy-calc { grid-template-columns: 1fr; } .sy-calc-in { border-right: 0; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); } .sy-fields { grid-template-columns: 1fr 1fr; } .sy-ins { grid-template-columns: 1fr; } }
+/* ───────── 11-17 (4) 계산기 정면 축척 도면 ───────── */
+.sy-plan { display: none; }
+.sy-elev { display: block; width: 100%; height: auto; margin: -6px 0 6px; overflow: visible; }
+.sy-elev .el-line { stroke: #b9b4a8; stroke-width: 1; }
+.sy-elev .el-line.b { stroke: #8f8a7e; stroke-width: 1.4; }
+.sy-elev .el-wall, .sy-elev .el-ceil { opacity: .8; }
+.sy-elev .el-park { opacity: .55; stroke: #6eb92b; stroke-width: 1; stroke-dasharray: 4 3; }
+.sy-elev .el-rail { fill: #1d201c; }
+.sy-elev .el-screw { fill: var(--opk-color-fg-neutral-muted); }
+.sy-elev .el-leaf-g { transition: transform .9s cubic-bezier(.45, .05, .25, 1); }
+.sy-elev .el-leaf { stroke: var(--opk-color-stroke-neutral-contrast); stroke-width: 2.4; }
+.sy-elev .el-leaf.g { stroke: #3f7616; }
+.sy-elev .el-inner { fill: none; stroke: rgba(255, 255, 255, .7); stroke-width: .8; }
+.sy-elev .el-shine { stroke: rgba(255, 255, 255, .9); stroke-width: 2; stroke-linecap: round; }
+.sy-elev .el-handle { fill: var(--opk-color-fg-neutral); }
+.sy-elev .el-hanger { stroke: #666666; stroke-width: 1.2; }
+.sy-elev .el-dim path { fill: none; stroke: #999999; stroke-width: 1; }
+.sy-elev .el-dim path.in { stroke: var(--opk-color-palette-green-700); stroke-dasharray: 2 2; }
+.sy-elev .el-tagbg { fill: #fff; stroke: var(--opk-color-stroke-neutral-weak); }
+.sy-elev .el-tagbg.g { fill: #6eb92b; stroke: none; }
+.sy-elev .el-t { fill: var(--opk-color-fg-neutral-muted); font: 700 10.5px var(--font, sans-serif); text-anchor: middle; font-variant-numeric: tabular-nums; }
+.sy-elev .el-t.g { fill: #fff; }
+.sy-elev .el-t.s { fill: #3f7616; font-size: 10px; }
+.sy-elev .el-t.v { font-size: 10px; fill: var(--opk-color-fg-neutral-muted); }
+.sy-elev .el-t.note { text-anchor: end; font-size: 9.5px; font-weight: 500; fill: var(--opk-color-fg-neutral-muted); }
+.sy-plan-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 18px; }
+.sy-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 11.5px; color: var(--opk-color-fg-neutral-muted); }
+.sy-legend i { display: inline-block; width: 14px; height: 10px; margin-right: 2px; border-radius: 2px; vertical-align: -1px; }
+.sy-legend .lg-leaf { background: linear-gradient(135deg, #efefef, #e1e1e1); box-shadow: inset 0 0 0 1.5px #151715; }
+.sy-legend .lg-park { background: repeating-linear-gradient(-45deg, #cfe7b8 0 2px, transparent 2px 4px); box-shadow: inset 0 0 0 1px #6eb92b; }
+.sy-legend .lg-rail { height: 4px; background: var(--opk-color-bg-neutral-inverted); vertical-align: 2px; }
+.sy-oc { display: inline-flex; flex: none; align-items: center; gap: 8px; height: 36px; padding: 0 14px 0 10px; border: 0; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px #cccccc; font: 600 12.5px var(--kr, sans-serif); color: var(--opk-color-fg-neutral); cursor: pointer; transition: background .25s, color .25s; }
+.sy-oc i { position: relative; width: 22px; height: 14px; border-radius: 3px; box-shadow: inset 0 0 0 1.5px currentColor; }
+.sy-oc i::after { content: ""; position: absolute; left: 2px; top: 2px; width: 8px; height: 10px; border-radius: 1px; background: #6eb92b; transition: transform .4s cubic-bezier(.45, .05, .25, 1); }
+.sy-oc.on { background: var(--opk-color-bg-neutral-inverted); color: #fff; }
+.sy-oc.on i::after { transform: translateX(10px); }
+.sy-warn { margin: 12px 0 0; padding: 10px 12px; border-radius: 10px; background: #f5f5f5; font-size: 12px; color: #c2581f; }
+
+/* ───────── 11-17 (4) 설치 조건 단면도 ───────── */
+.sy-ins-art { padding: 16px 12px 8px; }
+.sy-ins-art svg { stroke-width: 1.1; }
+.sy-ins-art .sec { stroke: #8f8a7e; stroke-width: .9; }
+.sy-ins-art .board { fill: var(--opk-color-fg-neutral-inverted); stroke: #8f8a7e; stroke-width: .9; }
+.sy-ins-art .board-l { stroke: #8f8a7e; stroke-width: 1.4; }
+.sy-ins-art .lip { fill: none; stroke: #1d201c; stroke-width: 1.4; }
+.sy-ins-art .wheel { fill: #fff; stroke: var(--opk-color-stroke-neutral-contrast); stroke-width: 1.3; }
+.sy-ins-art .hub { fill: #6eb92b; stroke: none; }
+.sy-ins-art .leaf { stroke: var(--opk-color-stroke-neutral-contrast); stroke-width: 1.6; }
+.sy-ins-art .top { fill: #1d201c; stroke: none; }
+.sy-ins-art .screw path { stroke: #555555; stroke-width: 1.4; }
+.sy-ins-art .screw .hd { stroke: var(--opk-color-stroke-neutral-contrast); stroke-width: 2.2; }
+.sy-ins-art .call { stroke: #999999; stroke-dasharray: 2 3; stroke-width: 1; }
+.sy-ins-art .dot { fill: var(--opk-color-fg-neutral); stroke: none; }
+.sy-ins-art .dim { stroke: var(--opk-color-palette-green-700); stroke-width: 1.2; }
+.sy-ins-art .tagbg { fill: #6eb92b; stroke: none; }
+.sy-ins-art .floor { fill: #e9e4d8; stroke: none; }
+.sy-ins-art .guide { fill: #6eb92b; stroke: #3f7616; stroke-width: .9; }
+.sy-ins-art .slot { fill: none; stroke: var(--opk-color-stroke-neutral-contrast); stroke-width: 1.1; }
+.sy-ins-art .ok { stroke: #6eb92b; stroke-width: 1.8; fill: none; }
+.sy-ins-art .t { fill: var(--opk-color-fg-neutral-muted); stroke: none; font: 600 10px var(--kr, sans-serif); text-anchor: middle; }
+.sy-ins-art .t.b { font-weight: 600; fill: var(--opk-color-fg-neutral); font-size: 10.5px; }
+.sy-ins-art .t.s { font-weight: 500; fill: var(--opk-color-fg-neutral-muted); font-size: 9.5px; }
+.sy-ins-art .t.g { fill: var(--opk-color-palette-green-700); }
+.sy-ins-art .tagbg + .t.g { fill: #fff; }
+.sy-ins-art .t.end { text-anchor: end; } .sy-ins-art .t.start { text-anchor: start; }
+.sy-ins-art .track { stroke: var(--opk-color-stroke-neutral-weak); stroke-width: 3; }
+.sy-ins-art .track-g { stroke: #6eb92b; stroke-width: 3; stroke-dasharray: 200; stroke-dashoffset: 200; animation: ia-run 4s ease-in-out infinite; }
+@keyframes ia-run { 0% { stroke-dashoffset: 200; } 60%, 100% { stroke-dashoffset: 0; } }
+.sy-ins-art .dot2 { fill: #fff; stroke: var(--opk-color-stroke-neutral-contrast); stroke-width: 1.6; }
+.sy-ins-art .dot2.g { fill: #6eb92b; stroke: #6eb92b; }
+.sy-ins-art .n { fill: var(--opk-color-fg-neutral); stroke: none; font: 700 12px var(--font, sans-serif); text-anchor: middle; }
+.sy-ins-art .n.w { fill: #fff; }
+
+/* 11-17 (6) 정면도 문짝 디테일 */
+.sy-elev .el-far { stroke: #d6d1c5; stroke-width: 1; }
+.sy-elev .el-far.t { stroke: var(--opk-color-stroke-neutral-weak); stroke-width: 3; }
+.sy-elev .el-trim { fill: #fbfaf7; stroke: #a9a49a; stroke-width: .8; }
+.sy-elev .el-glass { fill-opacity: .78; }
+.sy-elev .el-leaf { fill: none; stroke: var(--opk-color-stroke-neutral-contrast); stroke-width: 1; }
+.sy-elev .el-leaf.g { stroke: var(--opk-color-palette-green-700); stroke-width: 1.6; }
+.sy-elev .el-shine { stroke: rgba(255, 255, 255, .85); stroke-width: 1.6; }
+.sy-elev .el-troll path { stroke: #555555; stroke-width: 1.1; }
+.sy-elev .el-troll circle { fill: #fff; stroke: var(--opk-color-stroke-neutral-contrast); stroke-width: 1; }
+.sy-elev .el-hand path { stroke: var(--opk-color-stroke-neutral-contrast); stroke-width: 1.2; }
+.sy-elev .el-hand rect { fill: var(--opk-color-fg-neutral); }
+.sy-elev .el-guide { fill: #6eb92b; }
+.sy-elev .el-dim .el-tagbg { fill: #fff; stroke: var(--opk-color-stroke-neutral-weak); }
+.sy-elev .el-dim .el-tagbg.g { fill: #6eb92b; stroke: none; }
+
+/* 11-17 (7) 설치 조건 3D 단면 */
+.sy-ins-3d { position: relative; margin: 0; aspect-ratio: 10 / 7; overflow: hidden; background: radial-gradient(ellipse at 50% 35%, #f5f5f5, #efefef 80%); }
+.sy-ins-3d img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s cubic-bezier(.2, .75, .2, 1); }
+.sy-ins > li:hover .sy-ins-3d img { transform: scale(1.04); }
+.sy-ins-lg { position: absolute; left: 10px; right: 10px; bottom: 10px; display: flex; flex-wrap: wrap; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.sy-ins-lg li { display: inline-flex; align-items: center; gap: 5px; padding: 4px 9px 4px 6px; border-radius: 999px; background: var(--opk-glass-card-bg); font-size: 11px; font-weight: 600; color: var(--opk-color-fg-neutral-muted); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.sy-ins-lg i { width: 9px; height: 9px; border-radius: 2px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .12); }
+.sy-ins > li:last-child .sy-ins-art { aspect-ratio: 10 / 7; display: grid; place-items: center; }
+
+/* 11-17 (8) 정면도 정리 — 레일 위 점 줄이기 · 롤러는 레일 아래 */
+.sy-elev .el-screw { fill: var(--opk-color-fg-neutral-muted); }
+.sy-elev .el-troll rect { fill: var(--opk-color-fg-neutral-muted); stroke: none; }
+.sy-elev .el-troll path { stroke: #999999; stroke-width: 1; }
+.sy-elev .el-hand rect { rx: 1.4; }
+
+/* 11-17 (9) 계산기 실시간 3D */
+.sy-view-tg { display: inline-flex; gap: 2px; margin: 0 0 12px; padding: 4px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px #e1e1e1; }
+.sy-view-tg button { height: 32px; padding: 0 16px; border: 0; border-radius: 999px; background: transparent; font: 700 12.5px var(--kr, sans-serif); color: var(--opk-color-fg-neutral-muted); cursor: pointer; transition: background .2s, color .2s; }
+.sy-view-tg button.on { background: var(--opk-color-bg-neutral-inverted); color: #fff; }
+.sy-3d-wrap { position: relative; margin-bottom: 14px; overflow: hidden; border-radius: 16px; background: radial-gradient(ellipse at 50% 30%, #ffffff, #efefef 80%); box-shadow: inset 0 0 0 1px #e1e1e1; }
+.sy-3d { position: relative; width: 100%; aspect-ratio: 16 / 10; cursor: grab; }
+.sy-3d:active { cursor: grabbing; }
+.sy-3d canvas { display: block; width: 100% !important; height: 100% !important; }
+.sy-3d-load { position: absolute; inset: 0; display: grid; place-items: center; font-size: 12.5px; color: var(--opk-color-fg-neutral-muted); }
+.sy-3d-hint { position: absolute; right: 12px; bottom: 12px; padding: 5px 10px; border-radius: 999px; background: rgba(255, 255, 255, .85); font-size: 11px; font-weight: 600; color: var(--opk-color-fg-neutral-muted); pointer-events: none; }
+.sy-3d-chip { position: absolute; left: 12px; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; pointer-events: none; font-variant-numeric: tabular-nums; }
+.sy-3d-chip.g { top: 12px; background: #6eb92b; color: #fff; }
+.sy-3d-chip.b { bottom: 12px; background: rgba(21, 23, 21, .82); color: #fff; font-weight: 600; }
+
+.sy-ins-ph .pp-note { position: absolute; right: 10px; bottom: 10px; padding: 3px 8px; background: rgba(255,255,255,.85); font-size: 12px; color: var(--opk-color-fg-neutral-muted); }
+@media (max-width: 760px) { .sy-xray figcaption, .sy-meter small, .sy-assume, .sy-ins-tx p span, .sy-pin, .sy-legend, .sy-ins-lg li { font-size: 12px !important; } }
+/* 사진 · 카드 · 상자는 직각 (둥근 건 버튼 · 칩 · 입력칸만) — gak system-plus.css 와 같은 기준 */
+.sy-calc, .sy-calc-out, .sy-view, .sy-3d-wrap, .sy-ins-ph, .sy-ins > li, .sy-ins > li figure, .sy-plan { border-radius: 0 !important; }
+@media (max-width: 760px) { .sy-3d-hint, .sy-res b em { font-size: 12px !important; } }
+/* 11-18: 다솜 기준 — PC 에서도 작은 글자 12px 이상 */
+.sy-assume, .sy-3d-hint, .sy-legend, .sy-ins-lg li, .sy-res b em { font-size: 12px !important; }
+/* 11-18: 태그(필수 · 매립형 · 순서)는 사이트 태그 크기 13px 로 통일 */
+.sy-ins-tx p span { font-size: 13px !important; }

@@ -1,0 +1,1 @@
+const fs=require('fs');let p='content/site.ts',s=fs.readFileSync(p,'utf8').replace('folding: "/media/doors/card-folding.jpg"','folding: "/media/generated/folding-wide.webp"');fs.writeFileSync(p,s);p='app/(site)/brand/company/page.tsx';s=fs.readFileSync(p,'utf8').replace('title="공장에서"','title="만드는 과정"');fs.writeFileSync(p,s);

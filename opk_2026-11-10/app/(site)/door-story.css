@@ -1,0 +1,84 @@
+/* 11-26 a-2: 도어 메인 잡지식 이야기(DoorStory, .dsy) — 레퍼런스 예림 「도어」 페이지 결.
+   글은 모든 이야기에서 왼쪽(사진을 보는 동안 따라 내려옴), 오른쪽에서만 사진 구성이 이야기마다 다름(duo · bleed · zigzag · wide).
+   움직임: 이야기가 들어오면 사진이 오른쪽에서 가려진 채 밀고 들어오며 한꺼번에 드러나고 글도 함께 */
+.dsy-wrap { --gx: var(--sx, clamp(20px, 5vw, 72px)); padding: clamp(96px, 11.111vw, 160px) 0 0; overflow-x: clip; }
+html body .dsy-wrap:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) { width: auto; margin-left: calc(-1 * var(--gx)) !important; margin-right: calc(-1 * var(--gx)) !important; }
+html body .dsy-wrap .dsy:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6) { padding-left: var(--gx) !important; padding-right: var(--gx) !important; }
+.dsy { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(16px, 2.222vw, 32px); row-gap: clamp(24px, 2.778vw, 40px); align-items: start; }
+.dsy + .dsy { margin-top: clamp(120px, 13.889vw, 200px); }
+
+/* 왼쪽 글 — 늘 같은 자리, 사진을 보는 동안 따라 내려옴 */
+.dsy-txt { grid-column: 1 / 6; grid-row: 1 / span 3; position: sticky; top: calc(var(--hh, 84px) + 64px); align-self: start; }
+.dsy-k { margin: 0; font-size: 14px; font-weight: 600; text-transform: uppercase; color: #478419; }
+.dsy h2 { margin: 12px 0 0; font-size: clamp(28px, 2.778vw, 40px); font-weight: 400; line-height: 1.4; letter-spacing: -0.02em; color: #151715; }
+.dsy h2 span, .dsy h2 b { display: block; }
+.dsy h2 b { font-weight: 600; }
+.dsy-d { margin: clamp(20px, 2.222vw, 32px) 0 0; max-width: 420px; font-size: 16px; line-height: 1.8; color: #555; word-break: keep-all; }
+.dsy-more { display: inline-flex; align-items: center; gap: 12px; margin-top: 28px; height: 48px; padding: 0 18px 0 20px; border: 1px solid #e1e1e1; color: #151715; font-size: 15px; font-weight: 500; text-decoration: none; transition: border-color .2s; }
+.dsy-more svg { width: 22px; height: 12px; transition: transform .25s ease; }
+.dsy-more:hover { border-color: #151715; }
+.dsy-more:hover svg { transform: translateX(4px); }
+
+/* 오른쪽 사진 */
+.dsy-pic { margin: 0; }
+.dsy-ph { overflow: hidden; background: #f5f5f5; width: 100%; }
+.dsy-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.dsy-pic figcaption { margin-top: 10px; font-size: 13px; color: #999; }
+
+/* ① duo — 세로 사진 위 · 가로 사진이 오른쪽 아래로 엇갈려 겹침 */
+.dsy-duo .dsy-pic-0 { grid-column: 7 / 11; grid-row: 1; }
+.dsy-duo .dsy-pic-0 .dsy-ph { aspect-ratio: 4 / 5; }
+.dsy-duo .dsy-pic-1 { grid-column: 9 / 13; grid-row: 2; margin-top: -10vw; position: relative; z-index: 1; }
+.dsy-duo .dsy-pic-1 .dsy-ph { aspect-ratio: 4 / 3; box-shadow: 0 0 0 8px #fff; }
+.dsy-duo .dsy-pic-1 figcaption { text-align: right; }
+
+/* ② bleed — 화면 오른쪽 끝까지 빠지는 세로로 긴 사진 한 장 */
+.dsy-bleed .dsy-pic-0 { grid-column: 7 / 13; grid-row: 1; margin-right: calc(-1 * var(--gx)); }
+.dsy-bleed .dsy-pic-0 .dsy-ph { height: min(84svh, 820px); }
+.dsy-bleed .dsy-pic-0 figcaption { padding-right: var(--gx); text-align: right; }
+
+/* ③ zigzag — 위 두 장 엇갈림 · 아래 가로 한 장 */
+.dsy-zigzag .dsy-pic-0 { grid-column: 7 / 10; grid-row: 1; }
+.dsy-zigzag .dsy-pic-1 { grid-column: 10 / 13; grid-row: 1; margin-top: 8vw; }
+.dsy-zigzag :is(.dsy-pic-0, .dsy-pic-1) .dsy-ph { aspect-ratio: 3 / 4; }
+.dsy-zigzag .dsy-pic-2 { grid-column: 7 / 12; grid-row: 2; }
+.dsy-zigzag .dsy-pic-2 .dsy-ph { aspect-ratio: 16 / 9; }
+
+/* ④ wide — 오른쪽 끝까지 빠지는 넓은 사진 · 왼쪽 아래로 작은 사진이 겹침 */
+.dsy-wide .dsy-pic-0 { grid-column: 7 / 13; grid-row: 1; margin-right: calc(-1 * var(--gx)); }
+.dsy-wide .dsy-pic-0 .dsy-ph { aspect-ratio: 4 / 3; }
+.dsy-wide .dsy-pic-0 figcaption { padding-right: var(--gx); text-align: right; }
+.dsy-wide .dsy-pic-1 { grid-column: 6 / 9; grid-row: 2; margin-top: -8vw; position: relative; z-index: 1; }
+.dsy-wide .dsy-pic-1 .dsy-ph { aspect-ratio: 1 / 1; box-shadow: 0 0 0 8px #fff; }
+
+/* 움직임 — 사진은 오른쪽에서 가려진 채 밀고 들어오며 드러남, 글 · 설명은 함께 */
+.dsy-ph { clip-path: inset(0 0 0 100%); transform: translateX(12%); transition: clip-path 1.2s cubic-bezier(.7, 0, .2, 1), transform 1.35s cubic-bezier(.2, .75, .2, 1); }
+.dsy-ph img { transform: scale(1.1); transition: transform 1.8s cubic-bezier(.2, .75, .2, 1); }
+.dsy-pic figcaption, .dsy-txt > * { opacity: 0; transition: opacity .9s ease .2s; }
+.dsy.in .dsy-ph { clip-path: inset(0); transform: none; }
+.dsy.in .dsy-ph img { transform: none; }
+.dsy.in .dsy-pic figcaption, .dsy.in .dsy-txt > * { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .dsy-ph, .dsy-ph img, .dsy-pic figcaption, .dsy-txt > * { clip-path: none !important; transform: none !important; opacity: 1 !important; transition: none !important; } }
+
+/* 폰 — 글 위 · 사진 아래로 쌓음(붙어 따라오지 않음) */
+@media (max-width: 900px) {
+  .dsy { display: flex; flex-direction: column; gap: 24px; }
+  .dsy + .dsy { margin-top: 96px; }
+  .dsy-txt { position: static; }
+  .dsy-duo .dsy-pic-0 { width: 78%; }
+  .dsy-duo .dsy-pic-1 { width: 70%; align-self: flex-end; margin-top: -24vw; }
+  .dsy-bleed .dsy-pic-0 .dsy-ph { height: 70svh; }
+  .dsy-zigzag .dsy-pic-0 { width: 62%; }
+  .dsy-zigzag .dsy-pic-1 { width: 62%; align-self: flex-end; margin-top: -20vw; }
+  .dsy-wide .dsy-pic-1 { width: 50%; margin-top: -18vw; }
+}
+/* 공통 규칙이 figure 바깥 여백을 0 으로 덮어 오른쪽 끝까지 못 빠지던 것 */
+html body .dsy-wrap :is(.dsy-bleed, .dsy-wide) .dsy-pic-0:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) { margin-right: calc(-1 * var(--gx)) !important; }
+
+/* 11-26: ① 왼쪽 글이 따라 내려오며(sticky) 다음 이야기 글과 맞부딪히던 것 → 따라오지 않고 그 이야기 사진의 세로 가운데에 고정
+   ② 회색 선 네모 버튼 → 사이트 글 안 링크(디자인 시스템 TextLink .ods-link)와 같은 밑줄 + 화살표 16 / 600 */
+html body .dsy-wrap .dsy-txt:not(#a1):not(#a2):not(#a3) { position: static; align-self: center; }
+html body .dsy-wrap .dsy-more:not(#a1):not(#a2):not(#a3) { position: relative; height: auto; gap: 6px; margin-top: 32px; padding: 0 0 2px; border: 0; border-bottom: 1px solid currentColor; font-size: 16px; font-weight: 600; color: #151715; }
+html body .dsy-wrap .dsy-more:not(#a1):not(#a2):not(#a3)::after { content: ""; position: absolute; inset: -12px -6px; }
+html body .dsy-wrap .dsy-more:not(#a1):not(#a2):not(#a3) svg { width: 16px; height: 10px; }
+html body .dsy-wrap .dsy-more:not(#a1):not(#a2):not(#a3):hover svg { transform: translateX(3px); }

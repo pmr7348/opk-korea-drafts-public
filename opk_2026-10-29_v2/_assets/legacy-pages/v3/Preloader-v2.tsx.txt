@@ -1,0 +1,59 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+
+/**
+ * 첫 방문 프리로더 (v2, Mars Branding 참고) — 위 로고 상자 자리에 1px 상자 하나: 왼쪽 칸이 검게 차오르고 오른쪽 칸에 00% → 100%.
+ * 다 차면 흰 막이 위로 걷히고 같은 자리에 진짜 로고 · 메뉴 상자가 남는다. 10-28 연필 로고 버전: _assets/legacy-pages/v2/Preloader-1028.tsx.txt
+ * 페이지를 새로 불러올 때(첫 접속 · 새로고침)마다. 최소 1.8초, 페이지가 늦어도 최대 6초면 걷힌다.
+ */
+const MIN = 1800;
+const MAX = 6000;
+
+export default function Preloader() {
+  const ref = useRef<HTMLDivElement>(null);
+  const [state, setState] = useState<"run" | "out" | "gone">("run");
+  useEffect(() => {
+    const html = document.documentElement;
+    html.classList.add("pl-lock");
+    const t0 = performance.now();
+    let done = false;
+    let raf = 0;
+    // 숫자 · 칸 — 시간과 페이지 불러오기 중 늦은 쪽을 따라간다
+    const tick = () => {
+      const loaded = document.readyState === "complete";
+      const t = performance.now() - t0;
+      const p = Math.min(1, loaded ? t / MIN : Math.min(0.9, t / MAX));
+      ref.current?.style.setProperty("--pl", p.toFixed(3));
+      const n = ref.current?.querySelector(".pl-n");
+      if (n) n.textContent = `${String(Math.round(p * 100)).padStart(2, "0")}%`;
+      if (p >= 1 || t > MAX) return finish();
+      raf = requestAnimationFrame(tick);
+    };
+    const finish = () => {
+      if (done) return;
+      done = true;
+      setTimeout(() => {
+        setState("out");
+        html.classList.remove("pl-lock");
+        window.scrollTo(0, 0);
+        setTimeout(() => setState("gone"), 1100);
+      }, 250);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => {
+      cancelAnimationFrame(raf);
+      html.classList.remove("pl-lock");
+    };
+  }, []);
+
+  if (state === "gone") return null;
+  return (
+    <div ref={ref} className={`pl${state === "out" ? " out" : ""}`} aria-hidden="true">
+      <div className="pl-box">
+        <i />
+        <b className="pl-n">00%</b>
+      </div>
+    </div>
+  );
+}

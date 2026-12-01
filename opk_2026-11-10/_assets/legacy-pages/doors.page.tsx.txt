@@ -1,0 +1,48 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { methods, SPACES } from "@/content/site";
+import { Closing } from "@/components/site/ui";
+import DoorsBrowser from "@/components/site/DoorsBrowser";
+
+export const metadata: Metadata = { title: "도어 · 문 방식 | OPK" };
+
+export default function DoorsPage() {
+  return (
+    <>
+      <DoorsBrowser methods={methods} />
+
+      <section className="sec-pad sec-grey">
+        <div className="wrap">
+          <div className="sh2">
+            <div>
+              <p className="eyebrow">By space</p>
+              <h2>공간으로 찾아보기</h2>
+              <p>어느 공간에 달 문인지 정했다면, 그 공간에 어울리는 방식부터 보세요.</p>
+            </div>
+          </div>
+          <ul className="grid g3">
+            {SPACES.map((s) => {
+              const fit = methods.filter((m) => m.fits.includes(s));
+              return (
+                <li key={s} style={{ background: "#fff", padding: "24px 24px 20px", borderRadius: 6 }}>
+                  <h3 style={{ fontSize: 22 }}>{s}</h3>
+                  <ul style={{ marginTop: 12, display: "grid", gap: 4 }}>
+                    {fit.map((m) => (
+                      <li key={m.slug}>
+                        <Link href={`/doors/${m.slug}`} className="link-arrow" style={{ borderBottom: 0, fontWeight: 500, color: "var(--ink-2)" }}>
+                          {m.name} →
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      </section>
+
+      <Closing title="실물로 열어 보면 차이를 압니다" desc="파주 쇼룸에서 방식별 문을 직접 열고 닫아 보세요." secondary={{ label: "왜 이렇게 부드럽지?", href: "/brand#system" }} />
+    </>
+  );
+}

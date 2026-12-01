@@ -1,0 +1,98 @@
+/* 11-26 a-2: 도어 이야기 가로 넘김(DoorStory, .dsh) — PC 는 화면 고정 + 세로 스크롤만큼 옆으로 넘어감, 넘어가는 동안 사진 묶음 · 글이 살짝 돌아감.
+   --n = 이야기 수, 각 장의 --d = 지금 자리에서 떨어진 정도(-1 왼쪽으로 나감 · 0 가운데 · 1 오른쪽에서 들어옴) */
+.dsh { --gx: var(--sx, clamp(20px, 5vw, 72px)); position: relative; height: calc(var(--n) * 100svh); margin-top: clamp(64px, 6.667vw, 96px); }
+html body .dsh:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) { margin-left: calc(-1 * var(--gx)) !important; margin-right: calc(-1 * var(--gx)) !important; }
+.dsh-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.dsh-track { display: flex; height: 100%; width: calc(var(--n) * 100vw); will-change: transform; }
+.dsh-slide { --d: 0; position: relative; flex: 0 0 100vw; height: 100%; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: clamp(32px, 4.444vw, 64px); padding: calc(var(--hh, 84px) + 24px) var(--gx) 48px; box-sizing: border-box; perspective: 1600px; }
+
+/* 왼쪽 글 — 넘어가는 동안 반대로 살짝 돌고 흐려짐 */
+.dsh-txt { transform: translateX(calc(var(--d) * 12vw)) rotateY(calc(var(--d) * 22deg)); opacity: calc(1 - min(1, max(var(--d), calc(var(--d) * -1))) * 2.6); /* 넘어가는 중간엔 두 장의 글이 거의 안 보이게(겹침 방지) */ transform-origin: 0 50%; }
+.dsh-no { margin: 0 0 28px; font-size: 14px; color: #999; }
+.dsh-no b { color: #151715; font-weight: 600; }
+.dsh-k { margin: 0; font-size: 14px; font-weight: 600; text-transform: uppercase; color: #478419; }
+.dsh h2 { margin: 12px 0 0; font-size: clamp(28px, 2.778vw, 40px); font-weight: 600; line-height: 1.35; letter-spacing: -0.02em; color: #151715; }
+.dsh h2 span, .dsh h2 b { display: block; font-weight: inherit; }
+.dsh-d { margin: clamp(20px, 2.222vw, 28px) 0 0; max-width: 420px; font-size: 16px; line-height: 1.8; color: #555; word-break: keep-all; }
+.dsh-more { position: relative; display: inline-flex; align-items: center; gap: 6px; margin-top: 32px; padding: 0 0 2px; border-bottom: 1px solid currentColor; font-size: 16px; font-weight: 600; color: #151715; text-decoration: none; }
+.dsh-more::after { content: ""; position: absolute; inset: -12px -6px; }
+.dsh-more svg { width: 16px; height: 10px; transition: transform .25s ease; }
+.dsh-more:hover svg { transform: translateX(3px); }
+
+/* 오른쪽 사진 묶음 — 카드 넘기듯 세로축으로 돌며 들어오고 나감 */
+.dsh-pics { position: relative; height: min(72svh, 700px); transform: rotateY(calc(var(--d) * -34deg)) translateZ(calc(min(1, max(var(--d), calc(var(--d) * -1))) * -160px)); transform-origin: 50% 50%; transform-style: preserve-3d; }
+.dsh-pic { position: absolute; margin: 0; overflow: hidden; background: #f5f5f5; }
+.dsh-pic img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(calc(1 + min(1, max(var(--d), calc(var(--d) * -1))) * .12)); }
+.dsh-pic figcaption { position: absolute; left: 12px; bottom: 12px; padding: 0 10px; height: 26px; display: inline-flex; align-items: center; border-radius: 999px; background: rgba(0, 0, 0, .35); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); font-size: 12px; color: #fff; }
+
+/* 사진 구성 — 이야기마다 다름 */
+.dsh-duo .dsh-pic-0 { left: 0; top: 0; width: 54%; height: 84%; }
+.dsh-duo .dsh-pic-1 { right: 0; bottom: 0; width: 52%; height: 48%; box-shadow: 0 0 0 8px #fff; }
+.dsh-bleed .dsh-pic-0 { left: 10%; top: 0; right: calc(-1 * var(--gx)); height: 100%; }
+.dsh-zigzag .dsh-pic-0 { left: 0; top: 0; width: 34%; height: 74%; }
+.dsh-zigzag .dsh-pic-1 { left: 37%; top: 24%; width: 34%; height: 74%; }
+.dsh-zigzag .dsh-pic-2 { right: 0; top: 4%; width: 26%; height: 40%; }
+.dsh-wide .dsh-pic-0 { left: 0; top: 4%; right: calc(-1 * var(--gx)); height: 70%; }
+.dsh-wide .dsh-pic-1 { left: -4%; bottom: 0; width: 30%; height: 38%; box-shadow: 0 0 0 8px #fff; }
+
+/* 아래 점 */
+.dsh-dots { position: absolute; left: 50%; bottom: 28px; display: flex; gap: 8px; margin: 0; padding: 0; list-style: none; transform: translateX(-50%); }
+.dsh-dots li { width: 24px; height: 2px; background: #e1e1e1; transition: background .3s, width .3s; }
+.dsh-dots li.on { width: 40px; background: #151715; }
+
+@media (prefers-reduced-motion: reduce) { .dsh-txt, .dsh-pics, .dsh-pic img { transform: none !important; opacity: 1 !important; } }
+
+/* 폰 · 태블릿 — 고정 없이 위아래로 쌓음 */
+@media (max-width: 900px) {
+  .dsh { height: auto; }
+  .dsh-stage { position: static; height: auto; overflow: visible; }
+  .dsh-track { display: block; width: auto; transform: none !important; }
+  .dsh-slide { display: flex; flex-direction: column; align-items: stretch; height: auto; padding: 0 var(--gx); gap: 24px; perspective: none; }
+  .dsh-slide + .dsh-slide { margin-top: 96px; }
+  .dsh-txt, .dsh-pics { transform: none !important; opacity: 1 !important; }
+  .dsh-pics { height: 120vw; }
+  .dsh-dots { display: none; }
+}
+
+/* 11-26 손질: ① 사진은 한 장씩 옆에서 미끄러져 들어옴(장마다 거리 다르게 → 차례로) · 묶음 회전은 조금 줄임(34 → 18°)
+   ② 들어와 멈췄을 때 양옆 여백 — 오른쪽 끝까지 빠지던 사진(bleed · wide)도 페이지 여백 안으로 */
+.dsh-pics { transform: rotateY(calc(var(--d) * -18deg)); }
+.dsh-pic { transform: translateX(calc(var(--d) * var(--slide, 40vw))); }
+.dsh-pic-0 { --slide: 34vw; }
+.dsh-pic-1 { --slide: 52vw; }
+.dsh-pic-2 { --slide: 70vw; }
+.dsh-bleed .dsh-pic-0 { right: 0; }
+.dsh-wide .dsh-pic-0 { right: 0; }
+.dsh-wide .dsh-pic-1 { left: 0; }
+@media (max-width: 900px) { .dsh-pic { transform: none !important; } }
+/* 한 장 폭은 보이는 폭(스크롤바 뺀)으로 · 안쪽 좌우 여백은 공통 규칙에 지워지지 않게 */
+html body .dsh .dsh-track:not(#a1):not(#a2) { width: calc(var(--n) * 100%); }
+html body .dsh .dsh-slide:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6) { flex: 0 0 calc(100% / var(--n)); padding-left: var(--gx) !important; padding-right: var(--gx) !important; }
+@media (max-width: 900px) { html body .dsh .dsh-track:not(#a1):not(#a2) { width: auto; } }
+
+/* 11-27 D-75: ① 사진을 화면 가득 크게(지금 배치 그대로 — 글 4 : 사진 8, 사진 높이 = 화면 높이 - 머리 - 위아래 여백)
+   ② 들어오는 방식: 흐려지며 나타남(디졸브) · 옆 미끄러짐 대신 — 세로로 긴 사진은 위나 아래에서 걷히며, 가로로 긴 사진은 왼쪽이나 오른쪽에서 밀려 나오며 생겨남.
+      장마다 순서를 두어(첫 장 먼저) 하나씩. --ad = 지금 자리에서 떨어진 정도(0 이면 다 보임) */
+@media (min-width: 901px) { html body .dsh .dsh-slide:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7) { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); padding-top: calc(var(--hh, 84px) + 16px); padding-bottom: 64px; } }
+html body .dsh .dsh-pics:not(#a1) { height: calc(100svh - var(--hh, 84px) - 16px - 64px); }
+.dsh-pic { --k: 1.3; --e: min(1, calc(var(--ad, 0) * var(--k))); transform: none; }
+.dsh-pic-1 { --k: 1.8; }
+.dsh-pic-2 { --k: 2.4; }
+.dsh-pic img { transform: none; will-change: transform, clip-path; }
+/* 세로로 긴 사진 — 짝수 번째는 아래에서 위로, 홀수 번째는 위에서 아래로 걷힘 + 사진이 같은 쪽에서 살짝 밀려 올라옴 */
+.dsh-pic.is-tall { clip-path: inset(calc(var(--e) * 100%) 0 0 0); }
+.dsh-pic.is-tall img { transform: translateY(calc(var(--e) * 18%)) scale(1.06); }
+.dsh-pic-1.is-tall { clip-path: inset(0 0 calc(var(--e) * 100%) 0); }
+.dsh-pic-1.is-tall img { transform: translateY(calc(var(--e) * -18%)) scale(1.06); }
+/* 가로로 긴 사진 — 들어올 땐 오른쪽에서, 첫 장 · 셋째 장은 왼쪽에서 밀려 나옴 */
+.dsh-pic.is-wide { clip-path: inset(0 0 0 calc(var(--e) * 100%)); }
+.dsh-pic.is-wide img { transform: translateX(calc(var(--e) * 22%)) scale(1.06); }
+.dsh-pic-0.is-wide, .dsh-pic-2.is-wide { clip-path: inset(0 calc(var(--e) * 100%) 0 0); }
+.dsh-pic-0.is-wide img, .dsh-pic-2.is-wide img { transform: translateX(calc(var(--e) * -22%)) scale(1.06); }
+.dsh-pic figcaption { opacity: calc(1 - var(--e) * 3); }
+@media (prefers-reduced-motion: reduce) { .dsh-pic { clip-path: none !important; } }
+@media (max-width: 900px) {
+  html body .dsh .dsh-pics:not(#a1) { height: 120vw; }
+  .dsh-pic, .dsh-pic img { clip-path: none !important; transform: none !important; }
+  .dsh-pic figcaption { opacity: 1; }
+}

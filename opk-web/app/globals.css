@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+/* 화면이 넓고 충분히 높을 때만 — 홈 '왜 OPK인가' 카드가 화면에 붙어 쌓이는 레이아웃 (WhyStack) */
+@custom-variant stack (@media (width >= 48rem) and (height >= 760px));
+
+@theme {
+  --color-paper: #ffffff;
+  --color-paper-2: #f5f6f7;
+  --color-paper-3: #ebedef;
+  --color-ink: #0e0f10;
+  --color-ink-2: #1c1d1f;
+  --color-graphite: #454649;
+  --color-stone: #7a7b7e;
+  --color-line: #e3e5e8;
+  --color-mist: #d8dfe1;
+  /* OPK DE logo colors */
+  --color-mountain: #00523c;
+  --color-mountain-deep: #003b2b;
+  --color-signal: #c4261d;
+  --color-signal-deep: #9f1e16;
+  --color-leaf: #4ca585;
+  --color-mint: #8dd4bd;
+
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-display: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+
+  --ease-door: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); font-size: 17px; letter-spacing: -0.01em; word-break: keep-all; }
+  /* 문구가 바뀌어도 마지막 줄에 한두 어절만 남지 않도록 */
+  p, li, dd, dt, figcaption, blockquote, td, th { text-wrap: pretty; }
+  ::selection { background: var(--color-mountain); color: var(--color-paper); }
+  :focus-visible { outline: 2px solid var(--color-mountain); outline-offset: 3px; }
+}
+
+@utility container-x {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: 20px;
+  @media (width >= 768px) { padding-inline: 40px; }
+  @media (width >= 1200px) { padding-inline: 64px; }
+}
+
+@utility eyebrow {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+@utility num {
+  font-family: var(--font-display);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+}
+
+@utility hairline {
+  border-color: var(--color-line);
+}
+
+@utility section-y {
+  padding-block: 96px;
+  @media (width >= 1024px) { padding-block: 160px; }
+}
+
+/* placeholder texture for media slots */
+@utility slot-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in oklab, currentColor 7%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, currentColor 7%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* 푸터 차오르기: 덮이는 동안 바로 위 섹션 글자를 흰색으로 */
+/* 푸터 배경이 파스텔 연녹색이라 글자는 어두운 색 그대로 유지, 버튼만 살짝 밝게 */
+.flood-invert .flood-btn { transition: background-color .45s ease; }
+.flood-invert[data-flooded] .flood-btn { background-color: rgba(255,255,255,.55) !important; backdrop-filter: blur(12px); }
+.flood-invert[data-flooded] .flood-btn:hover { background-color: rgba(255,255,255,.8) !important; }

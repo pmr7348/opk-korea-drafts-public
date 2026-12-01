@@ -1,0 +1,150 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { careSteps, designs, designsOf, getDesign, getMethod, stageImage } from "@/content/site";
+import { Crumbs, Img } from "@/components/site/ui";
+import { WdCta, WdSplit, WdTimeline } from "@/components/site/wide";
+import ScrollFx from "@/components/site/ScrollFx";
+import CustomizePanel, { OpenCustomize } from "@/components/site/CustomizePanel";
+import Reveal from "@/components/site/Reveal";
+
+type P = { params: Promise<{ method: string; design: string }> };
+
+export function generateStaticParams() {
+  return designs.map((d) => ({ method: d.method, design: d.slug }));
+}
+
+export async function generateMetadata({ params }: P): Promise<Metadata> {
+  const { method, design } = await params;
+  const d = getDesign(method, design);
+  const m = getMethod(method);
+  return { title: d && m ? `${d.name} · ${m.name} | OPK` : "OPK" };
+}
+
+/**
+ * 디자인 상세 — 제목 화면 → 꽉 찬 공간 사진 → 크기를 엇갈린 디테일 사진 → 구성 → 왜 부드럽지 → 책임 → 다음 디자인.
+ * 맞춤 옵션은 오른쪽 패널(CustomizePanel)에서 고른다.
+ */
+export default async function DesignPage({ params }: P) {
+  const { method, design } = await params;
+  const m = getMethod(method);
+  const d = getDesign(method, design);
+  if (!m || !d) notFound();
+  const list = designsOf(m.slug);
+  const idx = list.findIndex((x) => x.slug === d.slug);
+  const next = list[(idx + 1) % list.length];
+
+  // 디테일 사진: 같은 방식의 다른 디자인 사진과 방식 무대 사진 (예전: 제품 영상 장면 — 화질 문제로 교체)
+  const alt = list.filter((x) => x.slug !== d.slug);
+  const stage = stageImage[m.slug]?.src ?? d.image.src;
+  const pairs: { a: { src: string; pos?: string; cap: string; staged?: boolean }; b: { src: string; pos?: string; cap: string; staged?: boolean } }[] = [
+    {
+      a: { src: alt[0]?.image.src ?? stage, cap: `${alt[0]?.space ?? d.space} · ${alt[0]?.name ?? ""}`, staged: true },
+      b: { src: stage, cap: `${m.name} · 생활 속 모습`, staged: true },
+    },
+    {
+      a: { src: alt[1]?.image.src ?? stage, cap: `${alt[1]?.space ?? d.space} · ${alt[1]?.name ?? ""}`, staged: true },
+      b: { src: alt[2]?.image.src ?? d.image.src, cap: `${alt[2]?.space ?? d.space} · ${alt[2]?.name ?? ""}`, staged: true },
+    },
+  ];
+
+  return (
+    <>
+      {/* 1. 제목 화면 — 사진 없이 큰 이름 */}
+      <section className="dt-title">
+        <div className="wrap">
+          <Crumbs items={[{ label: "도어", href: "/doors" }, { label: m.name, href: `/doors/${m.slug}` }, { label: d.name }]} />
+          <div className="dt-row">
+            <h1 className="dt-en">{d.en}</h1>
+            <p className="dt-num">{String(idx + 1).padStart(2, "0")}</p>
+          </div>
+          <div className="dt-meta">
+            <div className="dt-ko">
+              <b>{d.name}</b>
+              <span>{d.mood}</span>
+            </div>
+            <dl>
+              <div><dt>방식</dt><dd>{m.name}</dd></div>
+              <div><dt>공간</dt><dd>{d.space}</dd></div>
+              <div><dt>가격</dt><dd>상담 후 안내</dd></div>
+            </dl>
+            <OpenCustomize className="dt-open">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
+                <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+              </svg>
+              맞춤 옵션
+            </OpenCustomize>
+          </div>
+        </div>
+      </section>
+
+      {/* 2. 꽉 찬 공간 사진 */}
+      <section className="wrap">
+        <Reveal>
+          <Img src={d.image.src} pos={d.image.pos} alt={`${d.space}에 단 ${d.name}`} staged className="dt-hero" />
+        </Reveal>
+      </section>
+
+      {/* 3. 크기를 엇갈린 디테일 사진 */}
+      <section className="wrap dt-gal">
+        {pairs.map((p, i) => (
+          <div key={i} className={`dt-pair${i % 2 ? " rev" : ""}`}>
+            <Reveal className="dt-sm">
+              <Img src={p.a.src} pos={p.a.pos} alt={p.a.cap} staged={p.a.staged} />
+              <p className="dt-cap">{p.a.cap}</p>
+            </Reveal>
+            <Reveal className="dt-lg" delay={120}>
+              <Img src={p.b.src} pos={p.b.pos} alt={p.b.cap} staged={p.b.staged} />
+              <p className="dt-cap">{p.b.cap}</p>
+            </Reveal>
+          </div>
+        ))}
+      </section>
+
+      {/* 4. 이 디자인의 구성 — 비대칭 장면 */}
+      <div className="wd">
+        <WdSplit img={alt[0]?.image.src ?? stage} en="Custom" kicker="This design · 이 디자인의 구성" title={<>모든 OPK 문은<br />맞춤입니다.</>}>
+          <dl className="dt-spec-list">
+            <div><dt>프레임</dt><dd>{d.base.frame}</dd></div>
+            <div><dt>유리</dt><dd>{d.base.glass}</dd></div>
+            <div><dt>손잡이</dt><dd>{d.base.handle}</dd></div>
+            <div><dt>간살</dt><dd>{d.base.pattern}</dd></div>
+          </dl>
+          <p>색 · 유리 · 손잡이 · 간살 · 스마트 기능을 바꿔 보세요.</p>
+          <p><OpenCustomize className="btn btn-dark">나만의 문으로 바꾸기</OpenCustomize></p>
+        </WdSplit>
+
+        {/* 5. 왜 이렇게 부드럽지 */}
+        <WdSplit img="/media/de/perfect-europe-hw.jpg" en="Smooth" kicker="Why so smooth" title="왜 이렇게 부드럽지?">
+          <p>{m.smooth}</p>
+          <p><Link href="/brand#system" className="wd-cta-sub">OPK 시스템 이야기 보기 →</Link></p>
+        </WdSplit>
+
+        {/* 6. 끝까지 책임 — 사진 위 세로선 단계 */}
+        <WdTimeline img={stage} label="Care · 달고 나서도, 끝까지 책임집니다" steps={careSteps.map((c, i) => ({ title: c.title, en: ["Showroom", "Master", "QR", "After service"][i], desc: c.desc }))} />
+      </div>
+
+      {/* 7. 다음 디자인 */}
+      <section className="dt-next">
+        <Link href={`/doors/${m.slug}/${next.slug}`} className="wrap dt-next-in">
+          <span className="eyebrow">Next design · {m.name}</span>
+          <span className="dt-next-en">{next.en}</span>
+          <span className="dt-next-ko">
+            {next.name} · {next.space} →
+          </span>
+          <span className="dt-next-img" aria-hidden="true">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={next.image.src} alt="" style={{ objectPosition: next.image.pos }} />
+          </span>
+        </Link>
+      </section>
+
+      <div className="wd">
+        <ScrollFx />
+        <WdCta eyebrow="Showroom" title={<>마음에 드는 디자인을<br />찾으셨나요?</>} desc="쇼룸에서 실물을 보고, 내 공간에 맞게 함께 정해 드립니다." cta="쇼룸 방문 · 상담 신청" img={d.image.src} href="/showroom/consult" secondary={{ label: `${m.name} 전체 보기`, href: `/doors/${m.slug}` }} />
+      </div>
+
+      <CustomizePanel design={d} methodName={m.name} />
+    </>
+  );
+}

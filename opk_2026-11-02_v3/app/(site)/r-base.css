@@ -1,0 +1,27 @@
+/* ── 연필 손그림 선 → 깔끔한 1px 선 (10-27 연필 변수를 그대로 쓰는 곳이 많아 변수만 바꾼다) ── */
+:root {
+  --pencil-h: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 8' preserveAspectRatio='none'%3E%3Cpath d='M0 4H10' stroke='%23e3e4e5' stroke-width='1' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");
+  --pencil-h-strong: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 8' preserveAspectRatio='none'%3E%3Cpath d='M0 4H10' stroke='%23151715' stroke-width='1' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");
+  --pencil-v: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 10' preserveAspectRatio='none'%3E%3Cpath d='M4 0V10' stroke='%23e3e4e5' stroke-width='1' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");
+}
+
+/* ── 버튼 · 칩: 연필 알약 조각 대신 1px 선 알약 (헤더 · 메뉴 · 푸터 · 폼 포함) ── */
+html body :is(.ch-cta, .cm-cta, .sbx-btn, .cf2-cta, .cf-submit .btn, .cf-done-acts .btn, .pth-btn, .sbx-more, .dac-more, .dl-chips button, .cf-chips span, .bd-cat) {
+  background-image: none !important; border: 1px solid #151715 !important; border-radius: 999px !important; background-color: transparent !important; color: #151715 !important; opacity: 1;
+  transition: background-color .35s, color .35s, border-color .35s;
+}
+html body :is(.ch-cta, .cm-cta, .sbx-btn:not(.line), .cf-submit .btn, .cf-done-acts .btn-dark) { background-color: #151715 !important; color: #fff !important; }
+html body :is(.ch-cta, .cm-cta, .sbx-btn:not(.line), .cf-submit .btn, .cf-done-acts .btn-dark):hover { background-color: #fff !important; color: #151715 !important; }
+html body :is(.sbx-btn.line, .sbx-more, .dac-more, .pth-btn, .cf-done-acts .btn-line):hover { background-color: #151715 !important; color: #fff !important; }
+html body :is(.dl-chips button, .cf-chips span, .bd-cat) { border-color: #d4d6d9 !important; color: #555a60 !important; }
+html body :is(.dl-chips button.on, .cf-chips input:checked + span) { background-color: #151715 !important; border-color: #151715 !important; color: #fff !important; }
+html body :is(.dl-chips button:not(.on), .cf-chips span):hover { border-color: #151715 !important; color: #151715 !important; }
+.sub .sbx-split-l h2 { font-size: clamp(26px, 2.3vw, 40px); line-height: 1.4; letter-spacing: -0.04em; }
+.sub .sbx-cards { background: none; border-top: 1px solid #e3e4e5; }
+.sub .sbx-cards figure, .sub .dl-grid figure { background: none; box-shadow: none; }
+.sub .sbx-cards h3, .sub .dl-grid h3 { font-size: 17px; letter-spacing: -0.03em; }
+html body .sbx-badge { height: 28px; padding: 0 12px; border-radius: 999px; background: #fff; filter: none; font-size: 12px; font-weight: 600; }
+
+/* 표 · 폼 · 안내 상자: 회색 바탕 정리 */
+.sub .bd-foot, .sub .sub-notice, .sub .cf-done { background-color: transparent; }
+.sub .dl-tabs button.on { background: none; border-bottom: 1px solid #151715; }

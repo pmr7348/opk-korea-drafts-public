@@ -1,0 +1,134 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { designsOf, getMethod, liveMethods, stageImage } from "@/content/site";
+import { Closing, Crumbs, Ga, SectionHead } from "@/components/site/ui";
+import DesignGrid from "@/components/site/DesignGrid";
+import CompareDesigns from "@/components/site/CompareDesigns";
+import MethodMedia from "@/components/site/MethodMedia";
+import DoorScroll from "@/components/site/DoorScroll";
+
+export function generateStaticParams() {
+  return liveMethods.map((m) => ({ method: m.slug }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ method: string }> }): Promise<Metadata> {
+  const m = getMethod((await params).method);
+  return { title: m ? `${m.name} | OPK` : "OPK" };
+}
+
+export default async function MethodPage({ params }: { params: Promise<{ method: string }> }) {
+  const m = getMethod((await params).method);
+  if (!m) notFound();
+  const ds = designsOf(m.slug);
+  const others = liveMethods.filter((x) => x.slug !== m.slug);
+
+  return (
+    <>
+      {/* 1. 방식 소개 — 이름보다 움직임 먼저: 스크롤하면 문이 열린다 */}
+      <DoorScroll
+        kind={m.slug}
+        name={m.name}
+        alias={m.alias}
+        how={m.how}
+        lead={m.lead}
+        smooth={m.smooth}
+        image={(stageImage[m.slug] ?? ds[0].image).src}
+        imagePos={(stageImage[m.slug] ?? ds[0].image).pos}
+        crumbs={<Crumbs items={[{ label: "도어", href: "/doors" }, { label: m.name }]} />}
+      />
+
+      {/* 2. 이 방식의 성질 · 품질 */}
+      <section className="sec-pad">
+        <div className="wrap nature">
+          <div>
+            <p className="eyebrow">About this door</p>
+            <h2>{m.lead}</h2>
+            <ul className="points">
+              {m.nature.map((t) => (
+                <li key={t}>{t}</li>
+              ))}
+            </ul>
+            <div className="smooth-line">
+              <b>왜 이렇게 부드럽지?</b>
+              {m.smooth}{" "}
+              <Link href="/brand#system" className="link-arrow" style={{ marginLeft: 4 }}>
+                이야기 보기
+              </Link>
+            </div>
+          </div>
+          <div style={{ display: "grid", gap: 28 }}>
+          <div>
+            <MethodMedia media={m.media!} autoPlay className="nature-video" />
+            <p style={{ fontSize: 13, color: "var(--muted)", marginTop: 8 }}>실제 움직임 영상</p>
+          </div>
+          <dl className="facts">
+            <div>
+              <dt>어울리는 공간</dt>
+              <dd>{m.fits.join(" · ")}</dd>
+            </div>
+            <div>
+              <dt>맞춤 범위</dt>
+              <dd>프레임 색 · 유리 · 손잡이 · 간살 · 스마트</dd>
+            </div>
+            <div>
+              <dt>유리 두께</dt>
+              <dd>8~11mm</dd>
+            </div>
+            <div>
+              <dt>가격</dt>
+              <dd>공간 · 사양에 따라 상담 후 안내</dd>
+            </div>
+          </dl>
+          </div>
+        </div>
+      </section>
+
+      {/* 3. 공간별 디자인 제안 */}
+      <section className="sec-pad sec-grey">
+        <div className="wrap">
+          <SectionHead eyebrow="Designs by space" title={<>{m.name}, 우리 집에는 이렇게</>} desc="공간마다 소재 · 색 · 프레임을 달리한 디자인입니다. 마음에 드는 디자인을 눌러 내 취향으로 바꿔 보세요." />
+          <DesignGrid designs={ds} />
+        </div>
+      </section>
+
+      {/* 4. 두 디자인 비교 (가) */}
+      <section className="sec-pad">
+        <div className="wrap">
+          <SectionHead
+            eyebrow="Compare"
+            title={
+              <>
+                두 디자인을 나란히 <Ga />
+              </>
+            }
+            desc="고민되는 두 디자인을 골라 한 화면에서 비교해 보세요."
+          />
+          <CompareDesigns designs={ds} />
+        </div>
+      </section>
+
+      {/* 5. 다른 방식 */}
+      <section className="sec-pad sec-grey">
+        <div className="wrap">
+          <SectionHead eyebrow="Other doors" title="다른 방식도 보기" right={<Link href="/doors" className="link-arrow">전체 방식</Link>} />
+          <ul className="rail">
+            {others.map((o) => (
+              <li key={o.slug}>
+                <Link href={`/doors/${o.slug}`} className="mcard">
+                  <MethodMedia media={o.media!} hoverPlay />
+                  <div>
+                    <h3 style={{ fontSize: 19 }}>{o.name}</h3>
+                    <p className="how" style={{ fontSize: 15 }}>{o.how}</p>
+                  </div>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <Closing title={<>{m.name}, 직접 열어 보세요</>} desc="쇼룸에서 실물을 보고, 공간에 맞는 디자인을 함께 정합니다." secondary={{ label: "끝까지 책임지는 문", href: "/brand#care" }} />
+    </>
+  );
+}

@@ -1,0 +1,4906 @@
+[
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) *",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) *",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) *",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) *",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "line-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "background-image"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-top-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-right-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-bottom-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-left-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-top-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-right-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-bottom-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-left-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-top-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-right-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-bottom-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-left-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-image-source"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-image-slice"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-image-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-image-outset"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button",
+  "border-image-repeat"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) h1, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) h2, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) h3",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) h1, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) h2, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) h3",
+  "line-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .subh-tabs a",
+  "height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .subh-tabs a",
+  "font-size"
+ ],
+ [
+  "html .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5), body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5), .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) button, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) input, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) select, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) textarea, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) optgroup, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) svg text",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .btn2",
+  "height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .btn2",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .btn2",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .btn2",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .btn2",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .btn2",
+  "border-top-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .btn2",
+  "border-top-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .btn2",
+  "border-bottom-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .btn2",
+  "border-bottom-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .btn2",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-tabs a, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-tabs a[aria-current], .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-tabs a:hover",
+  "height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-tabs a, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-tabs a[aria-current], .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-tabs a:hover",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-k",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df h2",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df h2",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df h2",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df h2",
+  "line-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-q em",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg",
+  "border-top-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg",
+  "border-top-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg",
+  "border-bottom-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg",
+  "border-bottom-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg button",
+  "min-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg button",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg button",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg button",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg button",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg button",
+  "line-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg button",
+  "border-top-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg button",
+  "border-top-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg button",
+  "border-bottom-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg button",
+  "border-bottom-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg button",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg button",
+  "color"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub :is(.df h2, .df-card h3)",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .ctg",
+  "height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .ctg",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .ctg",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .ctg",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .ctg",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .ctg",
+  "border-top-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .ctg",
+  "border-top-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .ctg",
+  "border-bottom-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .ctg",
+  "border-bottom-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .ctg",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .ctg",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-k",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg",
+  "border-top-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg",
+  "border-top-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg",
+  "border-bottom-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg",
+  "border-bottom-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "min-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-top-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-right-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-bottom-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-left-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-top-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-right-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-bottom-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-left-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-top-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-right-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-bottom-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-left-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-image-source"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-image-slice"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-image-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-image-outset"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-image-repeat"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-top-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-top-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-bottom-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "border-bottom-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "background-image"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "box-shadow"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub :is(h1, h2, h3)",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-title",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-word",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-word",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "font-family"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sub-rm .rm-cap h2",
+  "line-height"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sub-rm .rm-cap h2",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-head h2",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-head h2",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-head h2",
+  "line-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-head h2",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-head p",
+  "font-size"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .ctg:not(.inline)",
+  "height"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .ctg:not(.inline)",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .ctg:not(.inline)",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .ctg:not(.inline)",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .ctg:not(.inline)",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .ctg:not(.inline)",
+  "font-size"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg button",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rm-cap h2",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rm-cap h2",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-l h2",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-l h2",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-l p, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-r p:not(.rw-r-h)",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-big span + span",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-r-h",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-r-h",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-card h3",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-card h3",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-card h3",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-card dt",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-card dt",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-card dd",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-link",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-link",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rh-hero-intro, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rh-hero-mark, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .ri-mark b, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rm-word, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rs-row b, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rp-en, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rp-no span, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-big, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-card h3",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-big span + span",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-l h2, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-r-h",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-l h2, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-r-h",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-logo img",
+  "height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .subh",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-a",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rm-group",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .dl",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sub-rm + .dl, html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sub-rm ~ .dl",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-head",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl:has(.dl-mtabs) .dl-bar",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs ul",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs a, html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-cmp",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-cmp",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-badge",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-badge",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub figure .sbx-badge",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager ol",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-qs",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-empty",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-band",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-label",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-l, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-r",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-card",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-card dl div",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-acts",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-a",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rm-group",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .dl",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-head",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl:has(.dl-mtabs) .dl-bar",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs ul",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-cmp",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-cmp",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-badge",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-badge",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub figure .sbx-badge",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager ol",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-qs",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-empty",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-band",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-label",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-l, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-r",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-find",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-card",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub",
+  "padding-bottom"
+ ],
+ [
+  ".c-main .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-a",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rm-group",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .dl",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-head",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-head",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl:has(.dl-mtabs) .dl-bar",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs ul",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs a, html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-cmp",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-cmp",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-badge",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-badge",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub figure .sbx-badge",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager ol",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-qs",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-empty",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sub-rw .rw",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-label",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-l, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-r",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-card",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-a",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rm-group",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .dl",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-head",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl:has(.dl-mtabs) .dl-bar",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs ul",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-cmp",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-cmp",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-badge",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-badge",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub figure .sbx-badge",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager ol",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-qs",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .df-seg",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-empty",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-band",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-label",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-l, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-r",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-find",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-card",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "line-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .ctg",
+  "line-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "line-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button:hover, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button[aria-current]",
+  "color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button[aria-current=\"page\"]",
+  "color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "background-image"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "background-image"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "background-image"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button[aria-current=\"page\"]",
+  "background-image"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-top-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-top-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-top-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-right-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-right-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-right-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-bottom-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-bottom-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-bottom-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-left-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-left-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-left-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-top-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-top-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-top-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-right-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-right-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-right-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-bottom-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-bottom-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-bottom-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-left-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-left-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-left-style"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-top-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-top-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-top-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button[aria-current=\"page\"]",
+  "border-top-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-right-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-right-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-right-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button[aria-current=\"page\"]",
+  "border-right-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-bottom-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-bottom-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-bottom-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button[aria-current=\"page\"]",
+  "border-bottom-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-left-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-left-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-left-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button[aria-current=\"page\"]",
+  "border-left-color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-image-source"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-image-source"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-image-source"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-image-slice"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-image-slice"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-image-slice"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-image-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-image-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-image-width"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-image-outset"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-image-outset"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-image-outset"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .rsw button",
+  "border-image-repeat"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs button",
+  "border-image-repeat"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-pager button",
+  "border-image-repeat"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-title",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .dl-grid h3",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-cards h3, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-grid h3",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dl-grid h3",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-l h2",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-l h2, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-r-h",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-title",
+  "line-height"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .subh-a h1.subh-title",
+  "line-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-l h2, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-r-h",
+  "line-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-big",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-r-h",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rw-r-h",
+  "line-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-head h2",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-box h3",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-box h3",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-head h2",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .cp-k em",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .cp-k em",
+  "color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub :is(.fc, .mcmp, .cp, .df, .cb, .sr-hv, .eph, .ep, .ip, .msx, .mw, .rl, .ekr, .ems-side) .btn2",
+  "height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub :is(.fc, .mcmp, .cp, .df, .cb, .sr-hv, .eph, .ep, .ip, .msx, .mw, .rl, .ekr, .ems-side) .btn2",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub :is(.fc, .mcmp, .cp, .df, .cb, .sr-hv, .eph, .ep, .ip, .msx, .mw, .rl, .ekr, .ems-side) .btn2",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub :is(.fc, .mcmp, .cp, .df, .cb, .sr-hv, .eph, .ep, .ip, .msx, .mw, .rl, .ekr, .ems-side) .btn2",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub :is(.fc, .mcmp, .cp, .df, .cb, .sr-hv, .eph, .ep, .ip, .msx, .mw, .rl, .ekr, .ems-side) .btn2",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub :is(.fc, .mcmp, .cp, .df, .cb, .sr-hv, .eph, .ep, .ip, .msx, .mw, .rl, .ekr, .ems-side) .btn2",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .cp-k em, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-k em, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mfeel-k em",
+  "color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sx-title",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sx-title",
+  "line-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub :is(.sr-vs-k, .cp-k) em, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub :is(.sr-vs-k, .cp-k) > em",
+  "color"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-box summary h3",
+  "font-weight"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-box summary h3",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs a",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-box",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-box",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-box",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-box summary",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .ccr",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .ccr",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .ccr-track",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-cards",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .cp-cols",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-v2 .cp-ph figcaption",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub :is(.fc-ph, .cp-v2 .cp-ph, .dd-pair-ph) figcaption, html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-cap",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-icons",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-icons li",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-ph-measure b",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .cp-end",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs a",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-split",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-box",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-box",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-box",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-box summary",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-cards",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .ccr",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .ccr-track",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .px-sec",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .cp-cols",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .cp-cols > li",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-cols > li",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-v2 .cp-ph figcaption",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub :is(.fc-ph, .cp-v2 .cp-ph, .dd-pair-ph) figcaption, html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-cap",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-icons",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-icons li",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-ph-measure b",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-cols > li:last-child",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs a",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-box",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-box",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-box",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-box summary",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .ccr",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .ccr-track",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-cards",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .cp-cols",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-v2 .cp-ph figcaption",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub :is(.fc-ph, .cp-v2 .cp-ph, .dd-pair-ph) figcaption, html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-cap",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-icons",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-icons li",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-ph-measure b",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mtabs a",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-split",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-box",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-box",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-box",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-box summary",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-cards",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .ccr",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .ccr-track",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .px-sec",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .cp-cols",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .cp-cols > li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-cols > li",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-v2 .cp-ph figcaption",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub :is(.fc-ph, .cp-v2 .cp-ph, .dd-pair-ph) figcaption, html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-cap",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-icons",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-icons li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-cols > li + li",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-ph-measure b",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-split-t",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-head h2",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-head h2",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sx-title",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-cards h3",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-cards h3",
+  "letter-spacing"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-split-t",
+  "line-height"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-box-body",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .px-sec",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-box-body",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-box-body",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .px-sec",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .sbx-split.has-img .sbx-box-body",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-k em",
+  "font-family"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fc-rows h3",
+  "font-size"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fc-rows h3",
+  "font-weight"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fc-rows h3",
+  "line-height"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fc-rows h3",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-tog",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mfeel-k em",
+  "font-family"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mfeel-list h3",
+  "font-weight"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-ph figcaption i",
+  "font-family"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-box li em",
+  "font-family"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-dim text",
+  "font-family"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-cap",
+  "font-family"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-min-t",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mfeel-list",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in.has-img",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-ph figcaption",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in.has-img .mg-cons-txt",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-box",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-tag",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-box ol",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in .mg-cons-box li",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in ul",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-life",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in .mg-life li",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-nature",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-rows",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-rows > li",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fc-rows:has(.fc-ph) > li",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fc-ph figcaption",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-pill",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fc-pill",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-tog",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-box",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-time ol",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-time li",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-ups",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-ups li",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-steps",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-steps li",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mcmp-name em",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-faq summary",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mfeel-list",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-ph figcaption",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-box",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-tag",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-box ol",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in .mg-cons-box li",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in ul",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-life",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in .mg-life li",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-nature",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-rows",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-rows > li",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fc-ph figcaption",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-pill",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fc-pill",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-tog",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-box",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-time ol",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-time li",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-time li.fv-done",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-ups",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-ups li",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-steps",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-steps li",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mcmp-row",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mcmp-name em",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-faq summary",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mfeel-list",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-ph figcaption",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-box",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-tag",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-box ol",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in .mg-cons-box li",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in ul",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-life",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in .mg-life li",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-nature",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-rows",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-rows > li",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fc-ph figcaption",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-pill",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fc-pill",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-tog",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-box",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-time ol",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-ups",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-ups li",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-steps",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-steps li",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mcmp-name em",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-faq summary",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mfeel-list",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-ph figcaption",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-box",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-tag",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-box ol",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in li",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in .mg-cons-box li",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in ul",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-life",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in .mg-life li",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-nature",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-nature li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-rows",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-rows > li",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fc-ph figcaption",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-pill",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fc-pill",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-tog",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-box",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-time ol",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-ups",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fv-ups li",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-steps",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-steps li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mcmp-row",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mcmp-name em",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-faq summary",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-tog",
+  "font-size"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .fc-tog",
+  "font-size"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in .mg-cons-box h3",
+  "letter-spacing"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-cons-in .mg-cons-box h3",
+  "line-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-k em",
+  "color"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-share",
+  "font-family"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-custom-acts > .btn2, html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-custom-acts > .ctg.inline",
+  "min-height"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-custom-acts > .btn2, html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-custom-acts > .ctg.inline",
+  "line-height"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-cap",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-share",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-thumbs",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-thumbs button",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-thumbs span",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tiles",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-3d",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-custom",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-impact",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-impact li",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-pair-ph figcaption",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tones",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tones li",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tips",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tips li",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-faq-list summary",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-strip",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-strip ul",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-pager",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .czp-fixed",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .czm-head",
+  "padding-top"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-cap",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-share",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-thumbs",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-thumbs button",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-thumbs span",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tiles",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-3d",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-custom",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-impact",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-impact li",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-pair-ph figcaption",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tones",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tones li",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tips",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tips li",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-faq-list summary",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-strip",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-strip ul",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-pager",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .czp-fixed",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .czm-head",
+  "padding-right"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-cap",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-share",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-thumbs",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-thumbs button",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-thumbs span",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tiles",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-3d",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-custom",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-impact",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-impact li",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-pair-ph figcaption",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tones",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tones li",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tips",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tips li",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-faq-list summary",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-strip",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-strip ul",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-strip > a",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-pager",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .czp-fixed",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .czm-head",
+  "padding-bottom"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-cap",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-share",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-thumbs",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-thumbs button",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-thumbs span",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tiles",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-3d",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-custom",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-impact",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-impact li",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-pair-ph figcaption",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tones",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tones li",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tips",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-tips li",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .mg-faq-list summary",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-strip",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dd-strip ul",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sbx-pager",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .czp-fixed",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .czm-head",
+  "padding-left"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-share",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .czp-fixed",
+  "font-size"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .dg-share",
+  "line-height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .fc-tog",
+  "line-height"
+ ],
+ [
+  "html body .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .czm-head h2",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .cb-empty",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .cb-empty",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .cb-empty",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .cb-empty",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .tag-ga",
+  "display"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-badge",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-badge",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-badge",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-badge",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-go",
+  "height"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-go",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-go",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-go",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-go",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-go",
+  "border-top-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-go",
+  "border-top-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-go",
+  "border-bottom-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-go",
+  "border-bottom-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-go",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .vfv-list h3",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .vfv-list h3",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-card h3",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-card h3",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-bar button",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-pin",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-tag",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-card-in",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-card dl div",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-fit",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-btn",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-bar button",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-day-clock",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-day-list",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-day-list > li:not(.srx-calm)",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-calm",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-take-ph figcaption",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-take-in ol",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-take-in li",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-app",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-doors",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-live",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-3d",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-mat",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-glass, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-frame",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-pin",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-flat-note",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-bring-in ol",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-bring-in li",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .vfv-list",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .vfv-list li",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-name",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-rows > div",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .tag-ga",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-rows .sr-dr-apps",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-apps a",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-faq summary",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-faq details p",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-tag",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-card-in",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-card dl div",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-fit",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-btn",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-bar",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-bar button",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-day-clock",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-day-list",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-day-list > li:not(.srx-calm)",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-calm",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-take-ph figcaption",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-take-in ol",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-take-in li",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-app",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-doors",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-live",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-3d",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-glass, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-frame",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-pin",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-flat-note",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-bring-in ol",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-bring-in li",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .vfv-list",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .vfv-list li",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-name",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-rows > div",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .tag-ga",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-rows .sr-dr-apps",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-apps a",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-faq summary",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-faq details p",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-tag",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-card-in",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-card dl div",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-fit",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-btn",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-bar button",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-day-clock",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-day-list",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-day-list > li:not(.srx-calm)",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-calm",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-take-ph figcaption",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-take-in ol",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-take-in li",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-app",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-doors",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-live",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-3d",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-glass, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-frame",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-pin",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-flat-note",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-bring-in ol",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-bring-in li",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .vfv-list",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .vfv-list li",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-name",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-rows > div",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .tag-ga",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-rows .sr-dr-apps",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-apps a",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-faq summary",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-faq details p",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-tag",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-card-in",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-card dl div",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-fit",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-fit li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-btn",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-bar button",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-day-clock",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-day-list",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-day-list > li:not(.srx-calm)",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-calm",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-take-ph figcaption",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-take-in ol",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-take-in li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-app",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-doors",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-live",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-3d",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-glass, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-frame",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-pin",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-flat-note",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-bring-in ol",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-bring-in li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .vfv-list",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .vfv-list li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-name",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-rows > div",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .tag-ga",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-rows .sr-dr-apps",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sr-dr-apps a",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-faq summary",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-faq details p",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-card h3",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-day-list h3",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg.four",
+  "border-top-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg.four",
+  "border-top-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg.four",
+  "border-bottom-right-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .df-seg.four",
+  "border-bottom-left-radius"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rm-cap h2",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rm-cards",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rm-cards",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rm-cap",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rm-cards",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rm-cap",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rm-cards",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .rm-cap",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-cols > li, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-cols > li + li",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-cols > li:nth-child(2)",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-cols > li, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-cols > li + li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sub .cp-cols > li:last-child",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mcmp-card-h b",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mcmp-cards",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mcmp-cards > li > *",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mcmp-cards",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mcmp-cards > li > *",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mcmp-cards",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mcmp-cards > li > *",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mcmp-cards",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .mcmp-cards > li > *",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .srx-bar",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin-art .lbl",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-types",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-in",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp-link",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-blk",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-lb",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-in .pp-lb",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-in ul",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-in .pp-lb2",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-cta",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp th, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp td",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp thead th",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp td.tba span",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-kit",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-kit > li > div",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-policy",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-policy a",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-soon",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-flow",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-flow > li",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-flow > li.pp-flow-note",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin > li",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin-art",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin dl",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin dt",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin dd small",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-check figcaption",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-checks",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-checks li",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-checks em",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-btn",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-steps",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-steps dl",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-steps dl div",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-faq summary",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-faq details p",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-faq details p small",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-types",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-in",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp-link",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-blk",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-in .pp-lb",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-in ul",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-cta",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp th, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp td",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp thead th",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp td.tba span",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-kit",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-kit > li > div",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-policy",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-policy a",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-soon",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-flow",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-flow > li",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-flow > li.pp-flow-note",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin > li",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin-art",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin dd small",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-check figcaption",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-checks",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-checks li",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-checks em",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-btn",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-steps",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-steps dl",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-steps dl div",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-faq summary",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-faq details p",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-faq details p small",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-types",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-in",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp-link",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-blk",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-in .pp-lb",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-in ul",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-cta",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp th, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp td",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp thead th",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp td.tba span",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-kit",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-kit > li > div",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-policy",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-policy a",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-soon",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-flow",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-flow > li",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-flow > li.pp-flow-note",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin > li",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin-art",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin dd small",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-check figcaption",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-checks",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-checks li",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-checks em",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-btn",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-steps",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-steps dl",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-steps dl div",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-faq summary",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-faq details p",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-faq details p small",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-types",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-in",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp-link",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-blk",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-in .pp-lb",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-in ul",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-in ul li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-in ul.pp-get li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-type-cta",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp th, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp td",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp thead th",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-cmp td.tba span",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-kit",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-kit > li > div",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-policy",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-policy a",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-soon",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-flow",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-flow > li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-flow > li.pp-flow-note",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin > li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin-art",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-prin dd small",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-check figcaption",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-checks",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-checks li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-checks em",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-btn",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-steps",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-steps dl",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-steps dl div",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-faq summary",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-faq details p",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .pp-faq details p small",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) input, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) select, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) textarea",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .esp-tag",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .esp-cards h3",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .esp-cards h3",
+  "font-weight"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .esp-cards h3",
+  "letter-spacing"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .esp-lead",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .esp-cards dl div",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .esp-cards dl div",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .esp-cards dl div",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .esp-cards dl div",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .esp-cards dt",
+  "color"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .esp-apps",
+  "font-size"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-xray-tg button",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-seg button",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-fields input, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-fields select",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-art .t",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-art .n",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-pin",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-pin span",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-oc",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-view-tg button",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-nav ol",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-nav a",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-pin",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-pin span",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-xray-tg",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-xray-tg button",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-xray figcaption",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-parts-list",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-parts-list li",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-parts-list i",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-opt-blk",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-fin ul",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-glass",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-handle",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct thead th",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct td, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct tbody th",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-tba",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct tbody th small",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-motion-k",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-motion dl div",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-motion-go",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-calc-in",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-seg button",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-fields input, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-fields select",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-assume",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-calc-out",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-view-tg",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-view-tg button",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-3d-hint",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-3d-chip",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-oc",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-res",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-res li",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-lg",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-lg li",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-tx",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-tx p span",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-art",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .esp-cards",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-series ul",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-series li",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-series li p em",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-pdf",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw-tag",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw > li > div",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw ul",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-supply div",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-care-list",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-care-list li",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-care-list i",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-sample-how",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-sample-how ol",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-sample-fee",
+  "padding-top"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-nav ol",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-nav a",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-pin",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-pin span",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-xray-tg",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-xray-tg button",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-xray figcaption",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-parts-list",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-parts-list li",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-parts-list i",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-opt-blk",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-fin ul",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-glass",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-handle",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct thead th",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct td, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct tbody th",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-tba",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct tbody th small",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-motion-k",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-motion dl div",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-motion-go",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-calc-in",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-seg button",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-fields input, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-fields select",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-calc-out",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-view-tg",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-view-tg button",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-3d-hint",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-3d-chip",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-oc",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-res",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-res li",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-lg",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-lg li",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-tx",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-tx p span",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-art",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .esp-cards",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-series ul",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-series li",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-series li p em",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-pdf",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw-tag",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw > li > div",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw ul",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-supply div",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-care-list",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-care-list li",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-care-list i",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-sample-how",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-sample-how ol",
+  "padding-right"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-nav ol",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-nav a",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-pin",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-pin span",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-xray-tg",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-xray-tg button",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-xray figcaption",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-parts-list",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-parts-list li",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-parts-list i",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-opt-blk",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-opt-k",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-fin ul",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-glass",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-handle",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct thead th",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct td, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct tbody th",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-tba",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct tbody th small",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-motion-k",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-motion dl div",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-motion-go",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-calc-in",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-seg button",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-fields input, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-fields select",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-calc-out",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-view-tg",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-view-tg button",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-3d-hint",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-3d-chip",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-oc",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-res",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-res li",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-lg",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-lg li",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-tx",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-tx p span",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-art",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .esp-cards",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-series ul",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-series li",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-series li p em",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-pdf",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw-tag",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw > li > div",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw ul",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-supply div",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-care-list",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-care-list li",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-care-list i",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-sample-how",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-sample-how ol",
+  "padding-bottom"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-nav ol",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-nav a",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-pin",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-pin span",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-xray-tg",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-xray-tg button",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-xray figcaption",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-parts-list",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-parts-list li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-parts-list i",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-parts-list li:hover, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-parts-list li.on, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-parts-list li:focus-visible",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-opt-blk",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-fin ul",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-glass",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-handle",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct thead th",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct td, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct tbody th",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-tba",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ct tbody th small",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-motion-k",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-motion dl div",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-motion-go",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-calc-in",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-seg button",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-fields input, .gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-fields select",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-calc-out",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-view-tg",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-view-tg button",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-3d-hint",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-3d-chip",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-oc",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-res",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-res li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-lg",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-lg li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-tx",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-tx p span",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-ins-art",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .esp-cards",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-series ul",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-series li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-series li p em",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-pdf",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw-tag",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw > li > div",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw ul",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-hw ul li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-supply div",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-care-list",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-care-list li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-care-list i",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-sample-how",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-sample-how ol",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .sy-sample-how li",
+  "padding-left"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .lb-roles button",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .lb-search input",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .lb-tabs button",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .lb-chips button",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .lb-sort",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .lb-list button",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .lb-cart-x",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .lb-spec-t",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .lb-spec button",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .lb-alert input",
+  "font-family"
+ ],
+ [
+  ".gk:not(#g1):not(#g2):not(#g3):not(#g4):not(#g5) .lb-alert button",
+  "font-family"
+ ]
+]

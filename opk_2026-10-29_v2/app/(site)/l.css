@@ -1,0 +1,76 @@
+/* ─────────────────────────────────────────────────────────────
+ * 10-29 선 · 모션 그래픽 (seunghyuk.com 결) — components/l/*. e.css · sub-e.css 뒤에 불러온다.
+ * 바탕 = 거친 연회색 종이(--paper) + 화면 전체 낟알(.l-grain). 선은 1px 미만, 글자는 작은 대문자 · 넓은 자간.
+ * 첫 화면(LRadial) → 검은 레일(LTrack) → 검은 연결망(LConstellation, 끝에서 종이색으로 밝아짐) → 편집 디자인 구간들
+ * ───────────────────────────────────────────────────────────── */
+.l-grain { position: fixed; inset: -50%; z-index: 90; pointer-events: none; opacity: .5;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  animation: l-grain 1s steps(4) infinite; }
+@keyframes l-grain { 25% { transform: translate(-3%, 2%); } 50% { transform: translate(2%, -4%); } 75% { transform: translate(-2%, -1%); } }
+@media (prefers-reduced-motion: reduce) { .l-grain { animation: none; } }
+
+.l-cap, .lr-c, .lt-c, .lt-k, .lk-k, .lk-c { font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; }
+
+/* ── 커서 ── */
+.lc { position: fixed; z-index: 120; left: 0; top: 0; pointer-events: none; mix-blend-mode: difference; color: #fff; opacity: 0; transition: opacity .3s; }
+.lc.live { opacity: 1; }
+.lc i { position: absolute; left: -5px; top: -5px; width: 10px; height: 10px; border: 1px solid #fff; transition: transform .3s var(--e-ease), background .3s; }
+.lc i::before, .lc i::after { content: ""; position: absolute; background: #fff; }
+.lc i::before { left: 50%; top: -6px; bottom: -6px; width: 1px; transform: translateX(-.5px); }
+.lc i::after { top: 50%; left: -6px; right: -6px; height: 1px; transform: translateY(-.5px); }
+.lc.on-link i { transform: scale(2.4); background: rgba(255, 255, 255, .15); }
+.lc-n { position: absolute; left: 16px; top: 10px; font-size: 10px; letter-spacing: .12em; white-space: nowrap; font-variant-numeric: tabular-nums; opacity: .8; }
+
+/* ── 첫 화면: 네모 + 뻗는 선 ── */
+.lr { position: relative; height: 260svh; margin-top: calc(var(--hh) * -1); }
+.lr-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.lr-cv { position: absolute; inset: 0; width: 100%; height: 100%; }
+.lr-sq { position: absolute; left: 0; top: 0; width: 16px; height: 16px; background: #111; will-change: transform, width; }
+.lr-lab { position: absolute; left: 0; top: 0; white-space: nowrap; font-size: 11px; font-weight: 500; letter-spacing: .14em; color: rgba(17, 17, 17, .4); opacity: 0; will-change: transform; }
+.lr-lab.major { font-size: clamp(12px, .9vw, 15px); font-weight: 600; letter-spacing: .06em; color: #111; padding: 4px 2px; transition: color .25s, letter-spacing .4s var(--e-ease); }
+.lr-lab.major:hover { letter-spacing: .14em; }
+.lr-lab.major::after { content: " ↗"; opacity: 0; transition: opacity .25s; }
+.lr-lab.major:hover::after { opacity: 1; }
+.lr-h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.lr-c { position: absolute; color: #111; opacity: calc(1 - var(--p, 0) * 4); }
+.lr-c-l { left: var(--em); bottom: var(--em); }
+.lr-c-b { left: 50%; bottom: var(--em); transform: translateX(-50%); animation: l-blink 2.4s ease-in-out infinite; }
+.lr-c-r { right: var(--em); bottom: var(--em); }
+@keyframes l-blink { 50% { opacity: .35; } }
+@media (max-width: 900px) { .lr-lab:not(.major) { display: none; } .lr-lab.major { font-size: 11px; } }
+
+/* ── 검은 레일 ── */
+.lt { position: relative; height: 230svh; background: #111; color: #fff; }
+.lt-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; place-items: center; text-align: center; }
+.lt-cv { position: absolute; inset: 0; width: 100%; height: 100%; }
+.lt-k { position: absolute; left: var(--em); top: calc(var(--hh) + 16px); color: rgba(255, 255, 255, .7); }
+.lt-t { position: relative; z-index: 2; font-size: clamp(48px, 8.4vw, 170px); font-weight: 500; line-height: .95; letter-spacing: -0.055em; mix-blend-mode: difference; }
+.lt-t span { display: block; opacity: clamp(0, calc((var(--p, 0) - .12) * 5), 1); transform: translateY(calc((1 - clamp(0, calc((var(--p, 0) - .12) * 5), 1)) * 40px)); }
+.lt-t span + span { opacity: clamp(0, calc((var(--p, 0) - .24) * 5), 1); transform: translateY(calc((1 - clamp(0, calc((var(--p, 0) - .24) * 5), 1)) * 40px)); }
+.lt-t .ser { font-size: 1.08em; }
+.lt-ko { position: absolute; z-index: 2; left: 50%; bottom: 12vh; transform: translateX(-50%); width: min(560px, 90vw); color: #fff; opacity: clamp(0, calc((var(--p, 0) - .4) * 5), 1); }
+.lt-c { position: absolute; bottom: var(--em); color: rgba(255, 255, 255, .55); }
+.lt-c-l { left: var(--em); } .lt-c-r { right: var(--em); }
+
+/* ── 검은 연결망 → 종이색 ── */
+.lk { position: relative; height: 240svh; background: color-mix(in srgb, #111 calc(100% - var(--q, 0) * 100%), var(--paper)); color: #fff; }
+.lk-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.lk-cv { position: absolute; inset: 0; width: 100%; height: 100%; }
+.lk-lab { position: absolute; left: 0; top: 0; white-space: nowrap; font-size: 10px; font-weight: 500; letter-spacing: .16em; color: rgba(255, 255, 255, .55); will-change: transform; }
+.lk-lab.big { font-size: clamp(12px, 1vw, 16px); font-weight: 600; letter-spacing: .12em; color: #fff; }
+.lk-lab.link:hover { color: #fff; letter-spacing: .2em; }
+.lk-lab.link::before { content: "+ "; opacity: .6; }
+.lk-k { position: absolute; left: var(--em); top: calc(var(--hh) + 16px); color: rgba(255, 255, 255, .7); opacity: calc(1 - var(--q, 0)); }
+.lk-c { position: absolute; right: var(--em); bottom: var(--em); color: rgba(255, 255, 255, .5); opacity: calc(1 - var(--q, 0)); }
+@media (max-width: 900px) { .lk-lab:not(.big) { display: none; } }
+
+/* ── 선 도면 ── */
+.ld { width: 100%; height: auto; overflow: visible; --p: 0; }
+.ld-l { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 1.001; /* vector-effect: non-scaling-stroke 를 쓰면 도면이 커질 때 pathLength 기준 길이가 어긋나 선이 끝까지 안 그려짐(10-29) */ stroke-dashoffset: calc(1 - clamp(0, (var(--p) - var(--s, 0) * .35) * 6, 1)); transition: stroke-dashoffset .35s ease-out; } /* 10-29: 더 빨리 그려지게 (순서 간격 .6→.35, 속도 3.2→6) */
+.ld-l.thin { stroke-width: .7; stroke: rgba(17, 17, 17, .6); }
+.ld-l.glass { stroke: rgba(17, 17, 17, .35); }
+.ld-l.dash { stroke-dasharray: .02 .015; stroke-dashoffset: 0; opacity: clamp(0, calc((var(--p) - .3) * 4), 1); }
+.ld-t { font-size: 10px; letter-spacing: .14em; fill: #111; font-weight: 500; opacity: clamp(0, calc((var(--p) - var(--s, 0) * .35) * 7), 1); transition: opacity .35s; }
+.ld-h { fill: rgba(17, 17, 17, .6); }
+.ld-door { transform: translateX(calc(clamp(0, (var(--p) - .42) * 2.6, 1) * -134px)); transition: transform .3s ease-out; }
+@media (max-width: 900px) { .lr-c-l, .lr-c-r { display: none; } .lk-c { display: none; } }

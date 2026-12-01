@@ -1,0 +1,190 @@
+/**
+ * 서브페이지 — 세로 격자선 · 가변 굵기 글자로 sub-base · sub-tone 을 덮음(레이아웃에서 그 뒤에 불러옴). 마크업은 SubHead · sub.tsx 그대로.
+ * 단색(종이 #f0f0ee · 먹 #111, 초록은 로고에만) · 8칸 격자(12.5vw) 세로 가는 선 · 큰 볼드 제목 · 작은 라벨 · 「01 | 04」 세기
+ * 가변 굵기(Pretendard Variable) — 구간 제목 · 열고 닫는 줄 · 숫자는 화면 가운데에 올수록 굵게(--w, SubFx)
+ * 끝 CTA = 검은 판 + 도면 결 버튼(가는 테 · 네 귀 십자), 이전/다음 = 검은 판
+ */
+html body .sub.sm {
+  --paper: #f0f0ee;
+  --ink: #111;
+  --green: #111; /* 예전 규칙의 초록 강조 → 먹 */
+  --g2: #111;
+  --sub: rgba(17, 17, 17, .55);
+  --line: rgba(17, 17, 17, .12);
+  --col: 12.5vw;
+  --pad: 16px;
+  --vf: "Pretendard Variable", Pretendard, -apple-system, sans-serif;
+  background: var(--paper) !important;
+  font-family: var(--vf);
+}
+html:has(.sub.sm) body, html:has(.sub.sm) .site-main { background: #f0f0ee !important; }
+html body .sub.sm .sm-link span { transform: none; }
+
+/* ───── 머리 — 세로 격자선 두 줄(1칸 · 5칸) · 왼쪽 큰 제목 / 오른쪽 설명 ───── */
+html body .sub.sm .sm-head { min-height: 92svh; padding: 120px 0 0; display: grid; grid-template-rows: auto 1fr auto; }
+html body .sub.sm .sm-head > .sm-grid {
+  position: absolute; inset: 0; z-index: -1; pointer-events: none; -webkit-mask: none; mask: none;
+  background: linear-gradient(90deg, var(--line) 1px, transparent 1px) var(--col) 0 / 1px 100% no-repeat, linear-gradient(90deg, var(--line) 1px, transparent 1px) calc(var(--col) * 5) 0 / 1px 100% no-repeat;
+  transform-origin: 50% 0; animation: ss-draw 1.4s var(--sm-ease) both;
+}
+html body .sub.sm .sm-top { padding: 0 var(--pad) 0 var(--col); border-bottom: 1px solid var(--line); padding-bottom: 14px; }
+html body .sub.sm .sm-crumbs { font: 600 12px var(--vf); letter-spacing: -.01em; color: var(--sub); }
+html body .sub.sm .sm-crumbs a + a::before { content: "/"; color: rgba(17, 17, 17, .25); }
+html body .sub.sm .sm-crumbs a[aria-current] { color: var(--ink); }
+html body .sub.sm .sm-tabs a { font: 400 14px var(--vf); color: var(--sub); border-bottom: 0; transition: font-weight .5s var(--sm-ease), color .3s; }
+html body .sub.sm .sm-tabs em { font: 600 11px var(--vf); margin-right: 6px; color: inherit; }
+html body .sub.sm .sm-tabs a:hover { color: var(--ink); font-weight: 650; }
+html body .sub.sm .sm-tabs a.on { color: var(--ink); font-weight: 800; border-bottom: 0; }
+html body .sub.sm .sm-tabs a.on em { color: var(--ink); }
+html body .sub.sm .sm-center { display: grid; grid-template-columns: calc(var(--col) * 4) 1fr; align-items: end; text-align: left; padding: 0 var(--pad) 8vh var(--col); gap: 0 var(--pad); }
+html body .sub.sm .sm-cap { grid-column: 1 / -1; margin: 0 0 18px; font: 600 12px var(--vf); letter-spacing: -.01em; color: var(--sub); }
+html body .sub.sm .sm-cap span { color: var(--ink); }
+html body .sub.sm .sm-h1 { grid-column: 1; max-width: none; font: 800 clamp(48px, 6vw, 108px)/1.04 var(--vf); letter-spacing: -.06em; color: var(--ink); animation: ss-weight 1.6s var(--sm-ease) .2s both; } /* 들어올 때 가늘다 → 굵게 */
+html body .sub.sm .sm-h1::after { content: "."; color: var(--ink); }
+html body .sub.sm .sm-desc { grid-column: 2; max-width: 26em; margin: 0 0 .6em; font: 400 clamp(18px, 1.5vw, 24px)/1.4 var(--vf); letter-spacing: -.03em; color: var(--ink); text-wrap: balance; }
+html body .sub.sm .sm-cta { grid-column: 2; margin-top: 26px; }
+/* 머리 버튼 — 밑줄 글자(홈 보조 링크 결) */
+html body .sub.sm .sm-cta .sm-link { display: inline-flex; align-items: center; gap: 10px; height: auto; padding: 6px 0; border: 0; border-radius: 0; background: none; color: var(--ink); font: 600 15px var(--vf); position: relative; }
+html body .sub.sm .sm-cta .sm-link::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: currentColor; transform-origin: 0 50%; transition: transform .6s var(--sm-ease); }
+html body .sub.sm .sm-cta .sm-link span { width: auto; height: auto; border-radius: 0; background: none; color: inherit; transform: none; transition: transform .5s var(--sm-ease); }
+html body .sub.sm .sm-cta .sm-link:hover span { transform: translateX(6px); }
+html body .sub.sm .sm-meta { margin: 0; padding: 0 var(--pad) 0 var(--col); border-top: 1px solid var(--line); display: flex; gap: 0; }
+html body .sub.sm .sm-meta > div { flex: 0 0 calc(var(--col) * 2); padding: 16px 0 22px; display: grid; gap: 6px; border: 0; }
+html body .sub.sm .sm-meta dt { font: 600 11px var(--vf); color: var(--sub); }
+html body .sub.sm .sm-meta dd { font: 500 18px var(--vf); letter-spacing: -.03em; }
+html body .sub.sm .sm-down { right: var(--pad); bottom: 22px; font: 600 11px var(--vf); color: var(--sub); }
+html body .sub.sm .sm-down svg { fill: var(--ink); }
+
+/* ───── 넓은 사진 — 화면 폭 네모, 흑백에서 색으로(들어올수록) ───── */
+html body .sub.sm .sm-photo { margin: 0; }
+html body .sub.sm .sm-photo-in { aspect-ratio: 16 / 7; transform: none; background: #ddd; }
+html body .sub.sm .sm-photo-in img { filter: grayscale(calc(1 - var(--r, 1))) !important; }
+html body .sub.sm .sm-photo-w { left: var(--col); bottom: 4vh; font: 800 clamp(56px, 9vw, 170px)/.85 var(--vf); letter-spacing: -.06em; color: #fff; }
+
+/* ───── 구간 — 왼쪽 1칸 · 제목은 가변 굵기 ───── */
+html body .sub.sm .sm-sec { padding: clamp(110px, 15vh, 170px) var(--pad) 0 var(--col); }
+html body .sub.sm :is(.sm-h2, .sm-sec-head h2, .sm-split-l h2) { font: var(--w, 700) clamp(34px, 3.6vw, 62px)/1.1 var(--vf) !important; letter-spacing: -.055em; transition: font-weight .3s linear; }
+html body .sub.sm .sm-sec-head { grid-template-columns: calc(var(--col) * 4 - var(--pad)) 1fr auto; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+html body .sub.sm .sm-sec-note { font: 500 15px var(--vf); color: var(--sub); }
+html body .sub.sm .sm-split { grid-template-columns: calc(var(--col) * 4 - var(--pad)) 1fr; gap: var(--pad); }
+html body .sub.sm .sm-split-r > p { font: 400 clamp(17px, 1.3vw, 21px)/1.65 var(--vf); color: var(--ink); letter-spacing: -.025em; }
+
+/* 숫자 칸 — 위 선, 숫자는 가늘게 크게 → 가운데 올수록 굵게 */
+html body .sub.sm .sm-stats ul { gap: 0; }
+html body .sub.sm .sm-stats li { padding: 26px var(--pad) 10px 0; border-right: 1px solid var(--line); }
+html body .sub.sm .sm-stats li:last-child { border-right: 0; }
+html body .sub.sm .sm-stat-l { font: 600 13px var(--vf); color: var(--sub); }
+html body .sub.sm .sm-stat-l em { font: 700 12px var(--vf); color: var(--ink); }
+html body .sub.sm .sm-stat-v { font: var(--w, 300) clamp(60px, 6vw, 110px)/.95 var(--vf) !important; letter-spacing: -.06em; }
+html body .sub.sm .sm-stat-v.t { font: var(--w, 500) clamp(26px, 2.2vw, 38px)/1.2 var(--vf) !important; }
+html body .sub.sm .sm-stat-s { font: 400 14px/1.6 var(--vf); color: var(--sub); }
+
+/* 열고 닫는 줄 — 홈 「다는 순서」 결: 번호 · 큰 글(열리면 굵게) · + */
+html body .sub.sm .sm-box { border-color: var(--line) !important; }
+html body .sub.sm .sm-box summary { padding: 28px 0; }
+html body .sub.sm .sm-box h3 { font: 300 clamp(20px, 1.7vw, 28px)/1.25 var(--vf) !important; letter-spacing: -.04em; color: var(--ink); transition: font-weight .5s var(--sm-ease); }
+html body .sub.sm .sm-box summary:hover h3, html body .sub.sm .sm-box[open] h3 { font-weight: 750 !important; color: var(--ink); }
+html body .sub.sm .sm-plus::before, html body .sub.sm .sm-plus::after { height: 1px; background: var(--ink) !important; }
+html body .sub.sm .sm-box-body { font: 400 16px/1.7 var(--vf); color: rgba(17, 17, 17, .75); }
+html body .sub.sm .sm-box dt { font: 600 12px/1.9 var(--vf); color: var(--sub); }
+html body .sub.sm .sm-box dd { font: 500 15px var(--vf); }
+
+/* 카드 — 네모 사진(흑백 → 올리면 색), 번호 · 이름(올리면 굵게) */
+html body .sub.sm .sm-cards { gap: 46px var(--pad); }
+html body .sub.sm .sm-cards img { filter: grayscale(.85) !important; transition: filter .6s, transform 1.2s var(--sm-ease); }
+html body .sub.sm .sm-cards a:hover img { filter: grayscale(0) !important; }
+html body .sub.sm .sm-card-k { font: 700 12px var(--vf); color: var(--ink); }
+html body .sub.sm .sm-cards h3 { font: 400 clamp(19px, 1.5vw, 24px) var(--vf) !important; letter-spacing: -.04em; transition: font-weight .5s var(--sm-ease); }
+html body .sub.sm .sm-cards a:hover h3 { font-weight: 800 !important; color: var(--ink); }
+html body .sub.sm .sm-card-go { background: var(--ink); border-radius: 0 !important; }
+html body .sub.sm .sm-cards a:hover .sm-card-go { background: var(--ink); }
+
+/* 본문 링크 */
+html body .sub.sm .sm-link { font-family: var(--vf); }
+html body .sub.sm .sm-link:hover { color: var(--ink); font-weight: 800; }
+
+/* ───── 끝 CTA — 검은 판 · 큰 볼드 · 도면 결 버튼 ───── */
+html body .sub.sm .sm-band { background: #111; color: #f0f0ee; padding: clamp(120px, 18vh, 200px) var(--pad) clamp(110px, 16vh, 180px) var(--col); grid-template-columns: calc(var(--col) * 4) 1fr; }
+html body .sub.sm .sm-band::before { display: none; }
+html body .sub.sm .sm-band-k { font: 600 12px var(--vf); color: rgba(255, 255, 255, .6); }
+html body .sub.sm .sm-band-k em { color: #fff; }
+html body .sub.sm .sm-band h2 { font: 800 clamp(36px, 3.8vw, 66px)/1.12 var(--vf) !important; letter-spacing: -.055em; color: #fff; }
+html body .sub.sm .sm-band-d { color: rgba(255, 255, 255, .72); font: 400 17px/1.7 var(--vf); }
+html body .sub.sm .sm-band-acts { margin-top: 56px; gap: 30px 44px; }
+html body .sub.sm .sm-band .sm-link { color: #fff; border-bottom: 1px solid rgba(255, 255, 255, .5); }
+/* 첫 버튼 — 가는 테 + 네 귀 십자(배경 선으로 그려 굵기 같음), 올리면 흰 판이 차오르고 글 굵게 */
+html body .sub.sm .sm-band-acts > .sm-link:first-child {
+  position: relative; isolation: isolate; display: inline-flex; align-items: center; gap: 22px; height: 76px; padding: 0 30px; border: 0; border-radius: 0; background: none; color: #fff;
+  font: 300 clamp(19px, 1.5vw, 24px) var(--vf); letter-spacing: -.04em; transition: font-weight .6s var(--sm-ease), color .5s;
+}
+html body .sub.sm .sm-band-acts > .sm-link:first-child::before {
+  content: ""; position: absolute; inset: -8px; z-index: 1; pointer-events: none;
+  --c: rgba(255, 255, 255, .9);
+  background:
+    linear-gradient(var(--c), var(--c)) 0 8px / 100% 1px no-repeat, linear-gradient(var(--c), var(--c)) 0 calc(100% - 8px) / 100% 1px no-repeat,
+    linear-gradient(var(--c), var(--c)) 8px 0 / 1px 100% no-repeat, linear-gradient(var(--c), var(--c)) calc(100% - 8px) 0 / 1px 100% no-repeat;
+}
+html body .sub.sm .sm-band-acts > .sm-link:first-child::after { content: ""; position: absolute; inset: 0; z-index: -1; background: #fff; transform: scaleX(0); transform-origin: 0 50%; transition: transform .7s var(--sm-ease); }
+html body .sub.sm .sm-band-acts > .sm-link:first-child:hover { color: #111; font-weight: 800; }
+html body .sub.sm .sm-band-acts > .sm-link:first-child:hover::after { transform: scaleX(1); }
+html body .sub.sm .sm-band-acts > .sm-link:first-child span { width: auto; height: auto; margin: 0; border-radius: 0; background: none; color: inherit; transform: none; transition: transform .5s var(--sm-ease); }
+html body .sub.sm .sm-band-acts > .sm-link:first-child:hover span { transform: translateX(8px); }
+html body .sub.sm .sm-band-ph { box-shadow: none; }
+html body .sub.sm .sm-band-ph img { filter: grayscale(1) !important; }
+
+/* ───── 이전 | 다음 — 검은 판, 올리면 글 굵게 ───── */
+html body .sub.sm .sm-pager { background: #111; color: #f0f0ee; border-color: rgba(255, 255, 255, .12); }
+html body .sub.sm .sm-pager a.next { border-left-color: rgba(255, 255, 255, .12); }
+html body .sub.sm .sm-pager span { font: 300 clamp(20px, 1.8vw, 30px) var(--vf); letter-spacing: -.04em; transition: font-weight .5s var(--sm-ease); }
+html body .sub.sm .sm-pager small { font: 600 12px var(--vf); color: rgba(255, 255, 255, .5); }
+html body .sub.sm .sm-pager a:hover { background: #111; color: #fff; }
+html body .sub.sm .sm-pager a:hover span { font-weight: 800; }
+
+
+@media (max-width: 900px) {
+  html body .sub.sm { --col: 16px; }
+  html body .sub.sm .sm-center, html body .sub.sm .sm-band, html body .sub.sm .sm-split, html body .sub.sm .sm-sec-head { grid-template-columns: 1fr; }
+  html body .sub.sm :is(.sm-desc, .sm-cta) { grid-column: 1; margin-top: 18px; }
+  html body .sub.sm .sm-meta { flex-wrap: wrap; }
+  html body .sub.sm .sm-meta > div { flex: 1 1 45%; }
+  html body .sub.sm .sm-stats li { border-right: 0; }
+} /* 막대 안 한 줄에 */
+html body .sub.sm .sm-head { padding-top: 96px; }
+
+/* 도어 목록 · 디자인 칩 — 둥근 알약 → 네모 · 단색, 사진 흑백 → 올리면 색 */
+html body .sub.sm :is(.chips button, .chips a, [class*="badge"], .space) { border-radius: 0 !important; }
+html body .sub.sm .sm-cards figure img { filter: grayscale(.85); transition: filter .6s, transform 1.2s var(--sm-ease); }
+html body .sub.sm :is(.dcard, .db-li, .sm-cards li):hover img { filter: grayscale(0); }
+
+/* ───── 상담 폼 — 홈 결: 칸은 아래 선만(투명), 고르는 칩은 네모 · 굵기 변화, 안내 상자는 왼쪽 선 ───── */
+html body .sub.sm .cf-field :is(input[type="text"], input[type="tel"], input[type="email"], input[type="date"], select, textarea) {
+  height: 52px; padding: 0 2px !important; border: 0 !important; border-bottom: 1px solid rgba(17, 17, 17, .3) !important; border-radius: 0 !important; background: transparent !important;
+  font: 400 18px var(--vf); letter-spacing: -.02em; color: var(--ink); transition: border-color .3s, font-weight .4s;
+}
+html body .sub.sm .cf-field textarea { height: 140px; padding: 14px 2px !important; border: 1px solid rgba(17, 17, 17, .3) !important; padding-left: 14px !important; }
+html body .sub.sm .cf-field :is(input, select, textarea)::placeholder { color: rgba(17, 17, 17, .35); font-weight: 300; }
+html body .sub.sm .cf-field :is(input, select, textarea):focus { outline: 0; border-bottom-color: var(--ink) !important; box-shadow: inset 0 -1px 0 var(--ink); font-weight: 600; }
+html body .sub.sm .cf-field > :is(label, legend) { font: 600 12px var(--vf); color: var(--sub); letter-spacing: 0; }
+html body .sub.sm .cf-sec { border-top-color: var(--line); }
+html body .sub.sm .cf-req-note + .cf-sec { border-top-color: var(--ink); }
+html body .sub.sm .cf-sec > h3 { font: 700 20px var(--vf); letter-spacing: -.04em; }
+html body .sub.sm :is(.cf-radios, .cf-chips) span { height: 46px; padding: 0 20px; border: 1px solid rgba(17, 17, 17, .25); border-radius: 0 !important; background: transparent !important; font: 400 15px var(--vf); color: var(--ink); transition: font-weight .4s var(--sm-ease), background .3s, color .3s, border-color .3s; }
+html body .sub.sm :is(.cf-radios, .cf-chips) label:hover span { border-color: var(--ink); font-weight: 650; }
+html body .sub.sm :is(.cf-radios, .cf-chips) input:checked + span { background: var(--ink) !important; border-color: var(--ink); color: #fff !important; font-weight: 750; }
+html body .sub.sm :is(.cf-radios, .cf-chips) input:focus-visible + span { box-shadow: 0 0 0 2px var(--paper), 0 0 0 3px var(--ink); }
+html body .sub.sm :is(.sub-notice, .cf-picked) { border-radius: 0 !important; background: transparent !important; border-left: 2px solid var(--ink) !important; padding: 6px 0 6px 22px !important; }
+html body .sub.sm .sub-notice li { font: 400 15px/1.7 var(--vf); }
+html body .sub.sm :is(.cf-submit .btn, .cf-done-acts .btn) { border-radius: 0 !important; height: 64px; padding: 0 34px; font: 700 17px var(--vf); }
+html body .sub.sm :is(img, figure, .media, .dl-grid figure, .cmp-side .media, .sg-movie .media) { border-radius: 0 !important; }
+/* 예전 l2 · sub-e 의 !important 밑줄 칩 이기기 — 공간 고르기 칩도 같은 네모 칩 */
+html body .sub.sm .cf .cf-chips span { height: 46px !important; padding: 0 20px !important; border: 1px solid rgba(17, 17, 17, .25) !important; border-radius: 0 !important; background: transparent !important; font: 400 15px "Pretendard Variable", Pretendard, sans-serif !important; color: #111 !important; }
+html body .sub.sm .cf .cf-chips label:hover span { border-color: #111 !important; font-weight: 650 !important; }
+html body .sub.sm .cf .cf-chips input:checked + span { background: #111 !important; border-color: #111 !important; color: #fff !important; font-weight: 750 !important; }
+
+/* ───── 이전 결로 남아 있던 흰 칸들 — 전부 투명 바탕 · 가는 선 · 네모로 ───── */
+html body .sub.sm :is(.cmp, .cmp-side, .cmp-side dl, .sbx-compare, .sub-info, .sub-info > div, .cf-table, .cf-table td, .cf-table th, .bd-table, .bd-table td, .bd-table th, .sm-box, details, .db-li, .dcard) { background: transparent !important; }
+html body .sub.sm .cmp-side select { height: 56px; margin: 18px 0 4px; padding: 0 2px !important; border: 0 !important; border-bottom: 1px solid var(--ink) !important; border-radius: 0 !important; background: transparent !important; font: 700 20px var(--vf); letter-spacing: -.03em; color: var(--ink); }
+html body .sub.sm .cmp-side dl > div { border-top: 1px solid var(--line) !important; padding: 16px 0 !important; }
+html body .sub.sm .cmp-side dt { font: 600 12px var(--vf) !important; color: var(--sub) !important; }
+html body .sub.sm .cmp-side dd { font: 400 17px var(--vf) !important; color: var(--ink); }
+html body .sub.sm :is(input, select, textarea, button):not(.sm-link) { border-radius: 0 !important; }

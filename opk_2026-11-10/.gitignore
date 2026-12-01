@@ -1,0 +1,22 @@
+node_modules
+.next
+.open-next
+.wrangler
+*.log
+tsconfig.tsbuildinfo
+
+# 큰 원본 · 작업용 파일은 저장소에 올리지 않는다 (로컬 _assets에만)
+_assets/upscaled/
+_assets/incoming/
+_assets/render-test/
+_assets/hdri/
+_assets/textures/
+_assets/lightmaps/
+_assets/models/
+_assets/*.blend1
+_assets/*.zip
+_assets/*.blend
+_assets/original-images/
+_assets/**/*.blend1
+_assets/**/*.blend
+scripts/i18n/missing.json

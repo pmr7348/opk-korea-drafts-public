@@ -1,0 +1,196 @@
+/**
+ * 홈 「원 레일」 — 검은 공간(#0b0c0b) ↔ 밝은 회색 구간, 좁은 고딕(Inter Tight · Pretendard 자간 좁게) · 모노 라벨(JetBrains Mono)
+ * 빛은 OPK 초록(로고 #40af39 · 연두 #9cff7a). 이 홈은 자기 위 막대 · 끝 화면을 씀(공통 틀 ShellChrome · ShellEnd 는 홈에서 안 그림)
+ */
+html:has(.rl) body, html:has(.rl) body .site-main.c-main { background: #0b0c0b !important; padding-top: 0 !important; }
+
+.rl {
+  --bk: #0b0c0b;
+  --wh: #e6e7e4;
+  --ink: #1a1b1a;
+  --g: #40af39;
+  --lime: #9cff7a;
+  --dim: rgba(230, 231, 228, .6);
+  --it: var(--f-it), "Inter Tight", "Pretendard Variable", Pretendard, sans-serif;
+  --kr: "Pretendard Variable", Pretendard, sans-serif;
+  --mono: var(--f-mono), "JetBrains Mono", monospace;
+  --pad: clamp(18px, 2vw, 32px);
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  color: var(--wh); background: var(--bk); font-family: var(--kr); word-break: keep-all; overflow-x: clip;
+}
+.rl a { color: inherit; text-decoration: none; }
+:where(.rl) :is(h1, h2, h3, p, ol, ul, figure) { margin: 0; padding: 0; }
+:where(.rl) :is(ol, ul) { list-style: none; }
+.rl img { display: block; }
+
+/* 공통 */
+.rl-lab { font: 500 12px var(--it); letter-spacing: .01em; text-transform: uppercase; }
+.rl-lab.c { text-align: center; }
+.rl-mono-l { font: 500 12px/1.25 var(--it); text-transform: uppercase; letter-spacing: -.01em; }
+.rl-link { display: inline-flex; align-items: center; justify-content: space-between; gap: 56px; padding-bottom: 8px; border-bottom: 1px solid currentColor; font: 400 12px var(--mono); letter-spacing: .02em; text-transform: uppercase; transition: color .3s, gap .4s var(--ease); }
+.rl-link:hover { color: var(--lime); gap: 72px; }
+[data-rl-in] { opacity: 0; transform: translateY(40px); transition: opacity 1s var(--ease), transform 1.1s var(--ease); transition-delay: calc(var(--i, 0) * .08s); }
+[data-rl-in].in { opacity: 1; transform: none; }
+.rl-rule { position: relative; height: 1px; }
+.rl-rule i { position: absolute; inset: 0; background: currentColor; opacity: .18; }
+.rl-rule b { position: absolute; right: 30%; top: 50%; transform: translate(50%, -50%); font: 300 14px var(--it); opacity: .6; }
+
+/* ───── 위 막대 ───── */
+.rl-head { position: fixed; z-index: 60; left: 0; right: 0; top: 0; display: flex; align-items: center; justify-content: space-between; padding: 26px calc(var(--pad) + 2px); color: var(--wh); transition: color .4s; pointer-events: none; }
+.rl-head > * { pointer-events: auto; }
+.rl-head.is-light { color: var(--ink); }
+.rl-logo { display: inline-flex; align-items: center; gap: 6px; }
+.rl-logo .sh-logo-w { display: block; line-height: 0; }
+.rl-logo .sh-logo-i { height: 24px; width: auto; }
+.rl-logo span { font: 600 15px var(--it); letter-spacing: -.01em; margin-top: 3px; }
+.rl-head-r { display: flex; align-items: center; gap: 6px; }
+.rl-talk { display: inline-grid; place-items: center; height: 28px; padding: 0 14px; border-radius: 999px; background: var(--wh); color: var(--bk) !important; font: 500 13px var(--kr); transition: background .3s, color .3s; }
+.rl-head.is-light .rl-talk { background: var(--ink); color: #fff !important; }
+.rl-talk:hover { background: var(--lime) !important; color: var(--bk) !important; }
+/* 메뉴 — 공통 모바일 메뉴(ShellMenu)를 「MENU ≡」 알약으로, 넓은 화면에서도 */
+.rl-head .shm-btn { display: inline-flex !important; align-items: center; gap: 8px; width: auto; height: 28px; padding: 0 12px; margin: 0; border: 1px solid currentColor; border-radius: 999px; color: inherit; font: 600 13px var(--it); }
+.rl-head .shm-btn::before { content: "MENU"; }
+.rl-head .shm-btn.on::before { content: "CLOSE"; }
+.rl-head .shm-btn i { position: static; display: block; width: 10px; height: 1px; transform: none !important; }
+.rl-head .shm-btn i + i { margin-left: -18px; transform: translateY(4px) !important; }
+.rl-head .shm-btn i:first-child { transform: translateY(-1px) !important; }
+.rl .shm:not([hidden]) { display: flex !important; }
+html.shm-open .rl-head { color: #fff !important; }
+
+/* ───── 철학 선언문 ───── */
+.rl-state { position: relative; padding: clamp(140px, 22vh, 240px) var(--pad) clamp(120px, 16vh, 180px); }
+.rl-state > .rl-lab { position: absolute; left: var(--pad); top: clamp(150px, 23vh, 250px); }
+.rl-rv { margin-left: 10vw; font: 500 clamp(38px, 4.6vw, 80px)/1.12 var(--kr); letter-spacing: -.05em; }
+.rl-rv .w { display: inline-block; white-space: nowrap; }
+.rl-rv i { font-style: normal; opacity: clamp(.16, calc(var(--p, 0) * (var(--n) + 10) - var(--c)), 1); transition: opacity .2s linear; }
+.rl-rv .em i { color: var(--lime); }
+.rl-state .rl-rule { margin: 11vh 0 0 10vw; }
+.rl-state-b { display: grid; grid-template-columns: 1fr minmax(260px, 340px); gap: 40px; margin: 70px 0 0 10vw; padding-right: 22%; }
+.rl-state-b > div { display: grid; gap: 70px; justify-items: start; }
+.rl-state-b > div p { font: 400 16px/1.5 var(--kr); letter-spacing: -.03em; }
+
+/* ───── 큰 낱말 흐름 + 가로 띠 ───── */
+.rl-mq { position: relative; height: 320vh; }
+.rl-mq-st { position: sticky; top: 0; height: 100vh; overflow: hidden; }
+.rl-mq-k { position: absolute; left: 10vw; top: 22vh; }
+.rl-mq-row { position: absolute; left: 0; top: 50%; display: flex; white-space: nowrap; font: 500 clamp(90px, 11.5vw, 220px)/1 var(--it); letter-spacing: -.06em; color: #dcddda; transform: translate3d(calc(12vw - var(--x, 0) * 130vw), -50%, 0); }
+.rl-mq-row span { display: inline-flex; align-items: center; }
+.rl-mq-row i { margin: 0 .3em; font: 200 .32em var(--it); font-style: normal; color: #8b8e8a; }
+.rl-wipe { position: absolute; inset: 0; display: grid; grid-template-rows: repeat(6, 1fr); pointer-events: none; }
+.rl-wipe i { display: block; margin-bottom: -1px; background: #e8e9e6; transform: scaleY(clamp(0, calc(var(--w, 0) * 1.7 - var(--i) * .13), 1)); }
+.rl-mq-c { position: absolute; left: 0; right: 0; bottom: 16vh; text-align: center; font: 500 13px var(--kr); letter-spacing: -.01em; color: var(--ink); opacity: clamp(0, calc(var(--w, 0) * 2.4 - 1.4), 1); }
+.rl-work-tr { display: flex; height: 100%; width: max-content; }
+
+@media (max-width: 900px) {
+  .rl-rv, .rl-state .rl-rule, .rl-state-b { margin-left: 0; }
+  .rl-state > .rl-lab { position: static; margin-bottom: 30px; }
+  .rl-state-b { grid-template-columns: 1fr; padding-right: 0; }
+  .rl-mq { height: 200vh; }
+  .rl-mq-k { left: var(--pad); }
+  .rl-work-tr { flex-direction: column; width: auto; transform: none !important; padding-bottom: 10vh; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-rl-in] { opacity: 1; transform: none; transition: none; }
+}
+
+/* ───── 공간에 단 문 — 기울어진 고리(RailRing) ───── */
+.rl-ring { position: relative; height: 700vh; color: var(--ink); background: linear-gradient(180deg, #f6f6f5, #c9cac8 40%, #c4c5c3 70%, #f6f6f5); }
+.rl-ring-st { position: sticky; top: 0; height: 100vh; overflow: hidden; }
+.rl-ring-big { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); display: grid; justify-items: center; font: 500 clamp(90px, 13vw, 240px)/.86 var(--it); letter-spacing: -.06em; color: #3a3c3a; text-align: center; }
+.rl-ring-3d { position: absolute; inset: 0; }
+.rl-ring-3d canvas { display: block; width: 100% !important; height: 100% !important; }
+.rl-ring-k { position: absolute; left: var(--pad); top: 13vh; }
+.rl-ring-d { position: absolute; left: var(--pad); bottom: 6vh; font: 400 16px/1.45 var(--kr); letter-spacing: -.03em; }
+@media (max-width: 900px) { .rl-ring { height: 200vh; } .rl-ring-big { font-size: 22vw; } }
+/* 큰 글자는 3D 장면 안에서 그림(RailRing) — 글꼴 · 크기 재는 용도로만 남김 */
+.rl-ring-big { visibility: hidden; }
+/* 큰 글자 두 줄 — 갈라 둠(오른쪽 가운데 · 왼쪽 아래). 실제 그림은 RailRing 장면 안 */
+.rl-ring-big { inset: 0; top: 0; transform: none; display: block; }
+.rl-ring-big span { position: absolute; white-space: nowrap; }
+.rl-ring-big span:first-child { left: 14vw; top: 31%; }
+.rl-ring-big span:last-child { right: 12vw; top: 50%; }
+.rl-ring-c { position: absolute; left: 50%; top: 47.5%; transform: translateX(-50%); text-align: center; font: 500 14px/1.35 var(--it); text-transform: uppercase; letter-spacing: -.01em; color: #3a3c3a; }
+
+.rl-ring-l { position: absolute; right: var(--pad); bottom: 6vh; }
+.rl-ring { background: #c4c5c3; }
+
+/* 큰 글자 두 줄 — 크기 · 자리(가운데 장면 기준). 위 줄은 오른쪽으로, 아래 줄은 왼쪽으로 흐르며 초반에 엇갈림 */
+.rl-ring-big { font-size: clamp(64px, 8.6vw, 160px); }
+.rl-ring-big span:first-child { left: 66%; right: auto; top: 33%; transform: translateX(-50%); }
+.rl-ring-big span:last-child { left: 35%; right: auto; top: 51%; bottom: auto; transform: translateX(-50%); }
+/* 첫 화면이 된 레일 구간 — 왼쪽 아래 대표 문구 */
+.rl-ring-d { font: 500 clamp(18px, 1.5vw, 24px)/1.35 var(--kr) !important; letter-spacing: -.04em; margin: 0; }
+
+/* 히어로 끝 — 바퀴 안으로 확대될 때 겉글자는 빠짐(--rz: RailRing이 0→1) */
+.rl-ring-k, .rl-ring-d, .rl-ring-l { opacity: calc(1 - var(--rz, 0) * 3); }
+.rl-ring-c { opacity: calc(1 - var(--rz, 0) * 8); }
+/* 히어로 끝 — 다음 섹션(PHILOSOPHY)을 히어로 마지막 화면에 겹침 */
+@media (min-width: 901px) { .rl-ring + .rl-state { margin-top: -100vh; z-index: 2; } }
+
+/* 큰 낱말 흐름의 밝은 끝 화면 = 홈의 마지막(맺음말 · 상담 · 쇼룸 · 메뉴). 띠가 다 차면(--w) 떠오름 */
+.rl-mq-end { position: absolute; inset: 0; display: grid; grid-template-rows: 1fr auto; align-content: stretch; padding: 0 var(--pad); color: var(--ink); opacity: clamp(0, calc(var(--w, 0) * 3 - 2), 1); transform: translateY(calc((1 - clamp(0, calc(var(--w, 0) * 3 - 2), 1)) * 24px)); pointer-events: none; }
+.rl-mq-end > * { pointer-events: auto; }
+.rl-mq-end > :not(.rl-mq-foot) { grid-row: 1; }
+.rl-mq-end { grid-template-rows: auto auto auto 1fr auto; padding-top: 24vh; }
+.rl-mq-end .rl-mq-c { position: static; opacity: 1; text-align: left; margin-left: 10vw; color: rgba(26, 27, 26, .6); }
+.rl-mq-h { grid-row: auto !important; margin: 26px 0 0 10vw; font: 500 clamp(48px, 5.6vw, 100px)/1.04 var(--kr); letter-spacing: -.06em; }
+.rl-mq-cta { grid-row: auto !important; display: flex; align-items: center; gap: 40px; margin: 6vh 0 0 10vw; }
+.rl-mq-b { display: inline-flex; align-items: center; gap: 22px; height: 68px; padding: 0 30px; border-radius: 999px; background: var(--ink); color: #fff !important; font: 500 17px var(--kr); letter-spacing: -.03em; transition: gap .4s var(--ease), background .3s; }
+.rl-mq-b span { font: 400 11px var(--mono); padding: 6px 10px; border-radius: 999px; background: var(--lime); color: var(--ink); }
+.rl-mq-b i { font-style: normal; }
+.rl-mq-b:hover { gap: 32px; background: #000; }
+.rl-mq-foot { grid-row: 5 !important; display: grid; grid-template-columns: 1.2fr 1fr auto; gap: 30px; align-items: end; margin: 0 0 4vh 10vw; padding-top: 22px; border-top: 1px solid rgba(26, 27, 26, .14); font: 400 13px/1.6 var(--kr); color: rgba(26, 27, 26, .62); }
+.rl-mq-foot b { display: block; margin-bottom: 6px; font: 400 11px var(--mono); color: var(--ink); }
+.rl-mq-foot nav { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.rl-mq-foot nav a { font: 500 14px var(--kr); color: var(--ink); letter-spacing: -.02em; }
+.rl-mq-foot nav a:hover { color: var(--g); }
+.rl-mq-foot .r { font: 400 11px var(--mono); }
+@media (max-width: 900px) {
+  .rl-mq-end { padding-top: 16vh; }
+  .rl-mq-end .rl-mq-c, .rl-mq-h, .rl-mq-cta, .rl-mq-foot { margin-left: 0; }
+  .rl-mq-cta { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .rl-mq-foot { grid-template-columns: 1fr; gap: 14px; }
+}
+
+/* ① 레일 위 바퀴(시스템) → ② 유리문 열고 들어가기 — 한 고정 화면(.mv-st), 높이는 RailJourney가 정함 */
+.rl-mv { position: relative; height: 900vh; background: var(--bk); }
+.mv-st { position: sticky; top: 0; height: 100vh; overflow: hidden; }
+.mv-rail { position: absolute; left: 0; right: 0; top: 50vh; height: 2px; background: #5d615c; transform-origin: left center; transform: scaleX(0); z-index: 30; }
+.mv-wheel { position: absolute; left: 0; top: 0; width: 60px; height: 60px; z-index: 31; opacity: 0; }
+.mv-wheel i { display: block; width: 100%; height: 100%; border-radius: 50%; border: 12px solid #7ab648; background: radial-gradient(circle, #f2f3f4 0 18%, #9aa0a6 19% 24%, #dfe2e5 25% 100%); box-shadow: inset 0 0 0 2px rgba(0, 0, 0, .25); }
+.mv-wheel i::after { content: ""; position: absolute; left: 50%; top: 4px; bottom: 4px; width: 2px; margin-left: -1px; background: rgba(60, 64, 60, .5); }
+.mv-wheel i { position: relative; }
+.mv-title { position: absolute; left: calc(var(--pad) + 10vw); top: 16vh; z-index: 30; opacity: 0; }
+.mv-title h2 { margin-top: 18px; font: 500 clamp(44px, 4.6vw, 84px)/1.04 var(--kr); letter-spacing: -.06em; }
+.mv-sys-row { position: absolute; left: 0; right: 0; top: calc(50vh + 34px); display: grid; grid-template-columns: repeat(4, 1fr); margin: 0; padding: 0 2vw; list-style: none; z-index: 30; }
+.mv-sys { padding: 0 2vw; opacity: 0; }
+.mv-sys span { font: 400 11px var(--mono); color: var(--lime); }
+.mv-sys b { display: block; margin-top: 10px; font: 500 24px var(--kr); letter-spacing: -.04em; }
+.mv-sys p { margin-top: 8px; font: 400 14px/1.55 var(--kr); color: var(--dim); }
+.mv-room { position: absolute; inset: 0; margin: 0; visibility: hidden; transform-origin: 50% 55%; }
+.mv-room img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mv-cap { position: absolute; left: calc(var(--pad) + 10vw); bottom: 9vh; display: grid; gap: 8px; color: #fff; opacity: 0; text-shadow: 0 2px 24px rgba(0, 0, 0, .35); }
+.mv-cap span { font: 400 11px var(--mono); }
+.mv-cap b { font: 500 clamp(36px, 3.6vw, 64px)/1.05 var(--kr); letter-spacing: -.05em; }
+.mv-cap em { font: 400 15px/1.5 var(--kr); font-style: normal; max-width: 32em; }
+/* 유리문 — 틀 없는 미닫이 유리 한 장: 앞 모서리에 가는 알루미늄 선, 유리는 살짝만 흐리고 비스듬한 반사광. 글은 작게 */
+.mv-glass { position: absolute; inset: 0; visibility: hidden; background: linear-gradient(104deg, rgba(255, 255, 255, .13) 0%, rgba(255, 255, 255, .03) 34%, rgba(255, 255, 255, .09) 52%, rgba(255, 255, 255, .02) 70%, rgba(255, 255, 255, .06) 100%); -webkit-backdrop-filter: blur(9px) saturate(1.04); backdrop-filter: blur(9px) saturate(1.04); }
+.mv-glass::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: linear-gradient(180deg, #3a3c3a, #1a1b1a 40%, #2c2e2c); box-shadow: 1px 0 0 rgba(255, 255, 255, .35), -14px 0 40px rgba(0, 0, 0, .18); }
+.mv-glass .mv-handle { display: none; }
+.mv-glass p { position: absolute; left: calc(var(--pad) + 10vw); bottom: 9vh; display: flex; align-items: center; gap: 18px; padding: 16px 30px 16px 22px; border-radius: 999px; background: rgba(12, 13, 12, .42); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 10px 40px rgba(0, 0, 0, .18); font: 500 clamp(26px, 2.4vw, 40px)/1 var(--kr); letter-spacing: -.04em; color: #fff; }
+.mv-glass p span { padding: 7px 11px; border-radius: 999px; background: var(--lime); font: 500 12px var(--mono); letter-spacing: .04em; color: var(--ink); }
+.mv-glass.is-close { background: var(--bk); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.mv-glass.is-close::before { background: #2c2e2c; box-shadow: none; }
+/* ⑤ 우리의 방식 — ② 끝(검은 문이 닫힌 화면)에 겹쳐 시작, 사진이 작아지며 뒤의 넓은 장면이 드러남 */
+.rl-zo { position: relative; height: 560vh; margin-top: -100vh; z-index: 2; }
+.zo-st { position: sticky; top: 0; height: 100vh; overflow: hidden; }
+.zo-img { position: absolute; left: 0; top: 0; width: 100vw; height: 100vh; margin: 0; overflow: visible; visibility: hidden; }
+.zo-img img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+.zo-tag { position: absolute; left: 0; top: calc(100% + 18px); padding-left: 14px; font: 600 22px var(--kr); letter-spacing: -.04em; color: #fff; opacity: 0; white-space: nowrap; text-shadow: 0 0 2px rgba(0, 0, 0, .55), 0 1px 4px rgba(0, 0, 0, .6), 0 4px 26px rgba(0, 0, 0, .6); }
+.zo-verb { position: absolute; left: calc(var(--pad) + 10vw); bottom: 6vh; z-index: 20; font: 500 clamp(64px, 8vw, 150px)/1 var(--kr); letter-spacing: -.06em; color: #fff; opacity: 0; text-shadow: 0 4px 40px rgba(0, 0, 0, .35); pointer-events: none; }
+.zo-lab { position: absolute; left: 0; right: 0; top: 16vh; text-align: center; opacity: 0; }
+@media (max-width: 900px) {
+  .mv-sys-row { grid-template-columns: repeat(2, 1fr); row-gap: 24px; }
+  .mv-sys p { display: none; }
+  .zo-tag { font-size: 14px; }
+}

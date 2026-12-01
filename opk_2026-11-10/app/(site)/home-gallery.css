@@ -1,0 +1,94 @@
+/* 11-18 dasom-v2 이식: 홈 문 디자인 갤러리(HomeDoorGallery) — gak home-r.css 해당 블록 + 다솜 결 방식 탭(글자 + 밑줄, 자료실 분류 탭과 같은 모양) */
+.hdg { --fs-14: clamp(14px, 0.972vw, 15px); --fs-16: clamp(16px, 1.111vw, 17px); --fs-36: clamp(26px, 2.5vw, 39px); }
+/* 11-16: 홈 문 디자인 갤러리(HomeDoorGallery .hdg) — 레퍼런스 efusioni.com 프로젝트 목록 결.
+   4칸 · 칸마다 시작 높이를 물결처럼 엇갈림(0 · 80 · 160 · 32 / 1920 기준) · 넓은 간격 · 세로형 2:3 사진 · 들어오며 30px 올라옴.
+   「전체 보기」는 갤러리 안에서 화면 가운데 아래에 붙어 따라다님(sticky). 휴대폰은 2칸 · 8장 */
+.hdg { position: relative; padding: clamp(80px, 12vh, 140px) var(--sx) 0; background: #fff; }
+.hdg-head { margin: 0 0 clamp(48px, 7vh, 80px); }
+.hdg-k { margin: 0 0 10px; font-size: var(--fs-14); font-weight: 600; letter-spacing: 0; text-transform: uppercase; color: var(--opk-color-palette-green-700); }
+.hdg-head h2 { margin: 0; font-size: var(--fs-36); font-weight: 600; line-height: 1.25; letter-spacing: -0.04em; }
+.hdg-d { margin: 14px 0 0; font-size: var(--fs-16); color: var(--opk-color-fg-neutral-muted); }
+.hdg-d a { margin-left: 6px; color: var(--opk-color-fg-neutral); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.hdg-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: clamp(24px, 5vw, 96px); row-gap: clamp(56px, 8vw, 150px); list-style: none; margin: 0; padding: 0 0 clamp(40px, 8.3vw, 160px); }
+.hdg-item { --off: 0px; opacity: 0; transform: translateY(calc(var(--off) + 30px)); transition: opacity .8s ease, transform .9s cubic-bezier(.2, .75, .2, 1); transition-delay: calc(var(--i, 0) * 70ms); }
+.hdg-item:nth-child(4n + 2) { --off: 4.17vw; }
+.hdg-item:nth-child(4n + 3) { --off: 8.33vw; }
+.hdg-item:nth-child(4n + 4) { --off: 1.67vw; }
+.hdg-item.in { opacity: 1; transform: translateY(var(--off)); }
+.hdg-item a { display: block; color: inherit; }
+.hdg-item figure { position: relative; margin: 0; aspect-ratio: 2 / 3; overflow: hidden; background: var(--opk-color-bg-neutral-weak); }
+.hdg-item img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1s cubic-bezier(.2, .75, .2, 1); }
+.hdg-item a:hover img { transform: scale(1.04); }
+.hdg-item b { display: block; margin-top: 16px; font-size: var(--fs-16); font-weight: 600; letter-spacing: -0.02em; }
+.hdg-item small { display: block; margin-top: 4px; font-size: var(--fs-14); color: var(--opk-color-fg-neutral-muted); }
+.hdg-more { position: sticky; z-index: 6; bottom: calc(28px + env(safe-area-inset-bottom, 0px)); display: flex; justify-content: center; margin-top: calc(-1 * clamp(20px, 4vw, 80px)); padding-bottom: clamp(48px, 7vh, 80px); pointer-events: none; }
+.hdg-all { pointer-events: auto; display: inline-flex; align-items: center; gap: 10px; height: clamp(48px, 3.056vw, 56px); padding: 0 clamp(24px, 1.667vw, 30px); border-radius: 999px; background: var(--opk-color-bg-neutral-inverted); color: #fff; font-size: var(--fs-16); font-weight: 600; box-shadow: 0 10px 30px rgba(0, 0, 0, .18); transition: background-color .25s; }
+.hdg-all:hover { background: var(--opk-color-palette-green-700); }
+/* 위 8가지 카드 — 고른 방식 표시 */
+.rm-cards li.is-picked b { color: var(--opk-color-palette-green-700); }
+.rm-cards li.is-picked figure { outline: 2px solid #6eb92b; outline-offset: 4px; }
+@media (max-width: 900px) {
+  .hdg-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 14px; row-gap: 40px; }
+  .hdg-item:nth-child(4n + 2), .hdg-item:nth-child(4n + 4) { --off: 32px; }
+  .hdg-item:nth-child(4n + 3) { --off: 0px; }
+  .hdg-item:nth-child(n + 9) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .hdg-item { transition: none; opacity: 1; transform: translateY(var(--off)); } }
+html.hdg-on .scue { opacity: 0 !important; pointer-events: none !important; } /* 갤러리 보이는 동안 「아래로」 화살표 숨김 */
+/* 11-16: 「왜 이렇게 부드럽지」(.rs)는 원래 바로 앞 「8 ways」 무대를 아래에서 덮으며 올라오도록 185svh 위로 당겨져 있었음(CoverFx).
+   그 사이에 문 디자인 갤러리가 들어오면서 갤러리 아래쪽을 덮어 가려 「보이다가 멈춘」 것처럼 보였음 → 갤러리 뒤에서는 덮기 끄고 그냥 이어 붙임 */
+.hdg + .rs[data-cover] { margin-top: 0 !important; z-index: auto !important; pointer-events: auto !important; }
+.hdg + .rs[data-cover] .rs-stage { clip-path: none !important; }
+/* 11-16 여백 보정: 엇갈린 칸(최대 8.33vw 아래로)이 갤러리 밖으로 삐져나와 다음 구간에 붙고, 「전체 보기」가 마지막 줄 글자와 겹치던 것
+   → 목록 아래 여백 = 가장 많이 내린 칸 + 간격, 버튼은 당기지 않고 목록 아래 제자리 · 아래 여백 넉넉히 */
+.hdg-grid { padding-bottom: calc(8.33vw + clamp(40px, 4vw, 72px)); }
+.hdg-more { margin-top: 0; padding-bottom: clamp(72px, 10vh, 120px); }
+@media (max-width: 900px) { .hdg-grid { padding-bottom: calc(32px + 32px); } .hdg-more { padding-bottom: 56px; } }
+/* 「전체 보기」 sticky 위치 — 아래 여백이 버튼 상자 안(padding)에 있어 화면 아래에서 ~100px 떠 있던 것 → 여백은 갤러리 구간 쪽으로, 버튼은 화면 아래 28px */
+.hdg { padding-bottom: clamp(72px, 10vh, 120px); }
+.hdg-more { padding-bottom: 0; bottom: calc(28px + env(safe-area-inset-bottom, 0px)); }
+@media (max-width: 900px) { .hdg { padding-bottom: 56px; } .hdg-more { padding-bottom: 0; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); } }
+/* 「전체 보기」가 갤러리 끝에서 멈춘 뒤에도 따라다닐 때(화면 아래 28px)와 비슷한 높이로 — 끝 여백 110 → 32px, 마지막 카드와의 간격 72 → 56px */
+.hdg { padding-bottom: 32px; }
+.hdg-grid { padding-bottom: calc(8.33vw + clamp(32px, 3vw, 56px)); }
+@media (max-width: 900px) { .hdg { padding-bottom: 20px; } }
+/* 11-16: 방식 카드 3D 동작 영상(DoorMotion .dmo) — 평소엔 숨기고, 카드에 올리면 사진 위에 꽉 차게 나타나 재생 */
+.hdg-tabs { display: flex; flex-wrap: wrap; gap: 4px clamp(16px, 1.6vw, 28px); margin: calc(-1 * clamp(20px, 3vh, 40px)) 0 clamp(36px, 5vh, 56px); }
+.hdg-tabs button { padding: 6px 0; border: 0; border-bottom: 1px solid transparent; background: none; font: inherit; font-size: var(--fs-16); color: var(--opk-color-fg-neutral-muted); cursor: pointer; transition: color .2s, border-color .2s; }
+.hdg-tabs button:hover { color: var(--opk-color-fg-neutral); }
+.hdg-tabs button.on { color: var(--opk-color-fg-neutral); border-bottom-color: var(--opk-color-stroke-neutral-contrast); }
+@media (max-width: 760px) { .hdg-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: calc(-1 * var(--sx)); padding-right: var(--sx); } .hdg-tabs button { flex: none; padding: 10px 0; } }
+/* 다솜 홈 구간 제목과 같은 결 (home-r.css 「홈 구간 제목 크기 통일」: 1440 에서 40px · 모바일 28px · 굵기 400) */
+html body .hdg .hdg-head h2:not(#_) { font-size: clamp(28px, 2.778vw, 48px); font-weight: 400; line-height: 1.25; letter-spacing: -0.025em; }
+/* 11-18: 카드 클릭 연결 — 고른 방식 카드 표시 (gak home-r.css) */
+.rm-cards li.is-picked b { color: var(--opk-color-palette-green-700); }
+.rm-cards li.is-picked figure { outline: 2px solid #6eb92b; outline-offset: 4px; }
+
+/* 11-19 QA 05: 「디자인 전체 보기」 — 화면 아래에 따라다니며(sticky) 제목 · 카드 이름 · 상담 버튼과 겹치던 것 → 카드 목록 바로 아래 한 번만 */
+html body .hdg .hdg-more:not(#_) { position: static; margin-top: clamp(40px, 5vh, 64px); padding-bottom: 0; }
+html body .hdg .hdg-all:not(#_) { box-shadow: none; }
+
+/* 11-19: 문 디자인 갤러리 — 물결처럼 엇갈린 높이 · 넓은 간격이 정신없어 보여서 → 반듯한 4칸 그리드(같은 높이 · 고른 간격) */
+html body .hdg .hdg-grid:not(#_) { column-gap: clamp(16px, 1.6vw, 28px); row-gap: clamp(36px, 4.4vw, 64px); padding-bottom: 0; }
+html body .hdg .hdg-item:not(#_) { --off: 0px; }
+html body .hdg .hdg-item:not(#_) figure { aspect-ratio: 3 / 4; }
+@media (max-width: 900px) { html body .hdg .hdg-grid:not(#_) { column-gap: 12px; row-gap: 32px; } }
+/* 11-19: 카드를 눌러 무드보드가 열려도 아래 문 디자인 갤러리는 그대로 둠 */
+
+/* 11-27 a-2 D-75: 홈 문 디자인 — 4칸 판 → 화면 끝에서 끝까지 큰 사진 가로 넘김(.hdg-rail, 저절로 넘어감 · 손가락 · 유리 화살표).
+   한 장 = PC 화면 34%(세로 3 : 4 → 1440 에서 약 650px 높이), 폰 78%. 등장 효과 없이 바로 보임(옆에 있는 장이 늦게 뜨지 않게) */
+.hdg-wrap { position: relative; margin: 0 calc(-1 * var(--sx)); }
+html body .hdg .hdg-grid.hdg-rail:not(#_):not(#a1) { display: flex; gap: clamp(8px, .833vw, 12px); padding: 0 var(--sx); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: var(--sx); scrollbar-width: none; overscroll-behavior-x: contain; }
+.hdg-rail::-webkit-scrollbar { display: none; }
+html body .hdg .hdg-rail .hdg-item:not(#_):not(#a1) { flex: 0 0 34vw; scroll-snap-align: start; opacity: 1; transform: none; display: block; }
+html body .hdg .hdg-rail .hdg-item:not(#_) figure { aspect-ratio: 3 / 4; }
+.hdg-rail .hdg-item b { margin-top: 18px; font-size: 18px; }
+.hdg-arr { position: absolute; top: calc(34vw * 4 / 3 / 2 - 28px); z-index: 2; width: 56px; height: 56px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 999px; background: rgba(255, 255, 255, .2); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .14); color: #fff; cursor: pointer; transition: background .25s ease; }
+.hdg-arr:hover { background: rgba(255, 255, 255, .32); }
+.hdg-arr svg { width: 24px; height: 24px; }
+.hdg-arr.is-prev { left: var(--sx); }
+.hdg-arr.is-next { right: var(--sx); }
+@media (max-width: 900px) {
+  html body .hdg .hdg-rail .hdg-item:not(#_):not(#a1) { flex-basis: 78vw; }
+  .hdg-arr { display: none; }
+}

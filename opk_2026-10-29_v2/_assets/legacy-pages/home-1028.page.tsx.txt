@@ -1,0 +1,86 @@
+import { brandFacts, cardImage, designs, liveMethods, showroom, smoothStory, SPACES } from "@/content/site";
+import RHero from "@/components/r/RHero";
+import RIntro from "@/components/r/RIntro";
+import RHistory from "@/components/r/RHistory";
+import RMethods from "@/components/r/RMethods";
+import RSmooth from "@/components/r/RSmooth";
+import RSpaces from "@/components/r/RSpaces";
+import RShowroom from "@/components/r/RShowroom";
+import ScrollVars from "@/components/r/ScrollVars";
+import "./home-r.css";
+
+/**
+ * 홈 리뉴얼 (2026-10-28) — 센트레빌 아스테리움 거제 · 일광 THE S 메인 참고
+ * 액자 → 꽉 찬 첫 화면 → 세로 사진 + 손글씨 서명 → 30년(흐림 → 또렷한 문장 · 세 칸) → 흩어졌다 모이는 8가지 방식
+ * → 돌아가는 「왜 부드럽지」 목록 → 비스듬히 펼쳐지는 공간 사진 → 종이 결 쇼룸 띠 · 오시는 길
+ * 10-27 홈: _assets/legacy-pages/home-1027.page.tsx.txt (부품은 components/c 그대로 있음)
+ */
+const SMOOTH_EN = ["SOFT CLOSING", "SYNCHRO MOTION", "HIDDEN RAIL", "PRECISION ROLLER"];
+const SPACE_EN: Record<string, string> = { 거실: "Living Room", "방 사이": "Between Rooms", 드레스룸: "Dress Room", 욕실: "Bath Room" };
+
+const INTRO = {
+  photos: ["/media/generated/precision-detail.webp", "/media/doors/perfect-sliding-3.jpg", "/media/generated/history-craft.webp"],
+  lines: ["부딪히지 않게,", "소리 나지 않게"],
+  mark: ["SINCE 1996", "OPK"] as [string, string],
+  sub: ["문이 닫히는 순간까지 다듬은 중문", "보이지 않는 곳에서 만들어지는 부드러움"] as [string, string],
+  signature: "Close softly",
+};
+
+export default function Home() {
+  const bySpace = SPACES.slice(0, 4).map((s) => designs.find((d) => d.space === s)!).filter(Boolean);
+  return (
+    <div className="rh">
+      <RHero
+        slides={["/media/generated/sliding-wide.webp", "/media/generated/biparting-wide.webp", "/media/generated/gallery-wide.webp", "/media/generated/pivot-wide.webp"]}
+        lead={["하이엔드 중문을, 우리 집에.", "1996년부터 문을 움직이는 부품을 만든 회사가", "이제 한국에서 문을 만듭니다"]}
+        title={["한 번 달면,", "더는 신경 쓰지 않는 문"]}
+        mark={["OPK KOREA", "SLIDE · CLOSE SOFTLY"]}
+        intro={<RIntro {...INTRO} slot className="ri-in-hero" />}
+      />
+      {/* 좁은 화면에서는 첫 화면 안 첫인사 대신 따로 한 구간으로 */}
+      <RIntro {...INTRO} className="ri-alone" />
+
+      <RHistory
+        img="/media/generated/mold-tooling.webp"
+        kicker="OPK KOREA · SINCE 1996"
+        words={[["30년", "동안,"], ["문을", "움직이는", "부품을"], ["직접", "만들어", "온", "회사"]]}
+        cols={[
+          { en: ["SINCE 1996", "PARTS MAKER"], ko: `${brandFacts[0].value}년, ${brandFacts[0].note}했습니다.`, img: "/media/generated/history-origin.webp" },
+          { en: ["30 YEARS", "OF CRAFT"], ko: `${brandFacts[1].note}까지 한곳에서 직접 합니다.`, img: "/media/generated/history-craft.webp" },
+          { en: ["NOW,", "IN KOREA"], ko: `${showroom.name}, ${showroom.status}입니다.`, img: "/media/generated/history-showroom.webp" },
+        ]}
+        link={{ href: "/brand/company", label: "회사 소개" }}
+      />
+
+      <RMethods
+        word={`${liveMethods.length} WAYS TO OPEN`}
+        title="여는 방식으로 고르는 문"
+        desc="한쪽으로 겹쳐 열리는 연동 중문부터 가운데로 도는 피벗까지, 우리 집 입구에 맞는 움직임을 먼저 고르세요."
+        more={{ href: "/doors", label: "문 방식 전체" }}
+        cards={liveMethods.map((m) => ({ slug: m.slug, name: m.name, en: m.en, how: m.how, img: cardImage[m.slug], href: `/doors/${m.slug}` }))}
+      />
+
+      <RSmooth
+        label="왜 이렇게 부드럽지?"
+        title="왜 이렇게 부드럽지? 답은 문 안에 있습니다"
+        items={smoothStory.map((s, i) => ({ en: SMOOTH_EN[i] ?? s.q, q: s.q, a: s.a, img: s.photo }))}
+        link={{ href: "/brand#smooth", label: "OPK 이야기 보기" }}
+      />
+
+      <RSpaces
+        head={["같은 문도,", "공간이 바뀌면 달라 보입니다"]}
+        items={bySpace.map((d) => ({ en: SPACE_EN[d.space] ?? d.space, title: `${d.space} · ${d.name}`, desc: d.mood, img: d.image.src, href: `/doors/${d.method}/${d.slug}` }))}
+      />
+
+      <RShowroom
+        left={["가격표 대신, 실물로.", "열고 닫는 느낌은 직접 밀어 봐야 압니다."]}
+        big={["OPK", "SHOWROOM"]}
+        right={["파주 직영 쇼룸에서", "방식 · 유리 · 손잡이를 손으로 만져 보고 고릅니다."]}
+        img="/media/generated/gallery-wide.webp"
+        info={showroom}
+      />
+
+      <ScrollVars />
+    </div>
+  );
+}

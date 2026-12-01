@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.open-next/
+.wrangler/
+.dev.vars*
+
+_next-broken-cache/
+backup-*.tgz
+*.bak
+.env*

@@ -1,0 +1,197 @@
+import Link from "next/link";
+import { bannerImage, contact, manufacturing, methods, showroom } from "@/content/site";
+import LHero from "@/components/l/LHero";
+import LDraw from "@/components/l/LDraw";
+import LMethods, { type MRow } from "@/components/l/LMethods";
+import LTimeline from "@/components/l/LTimeline";
+import LGlobe from "@/components/l/LGlobe";
+import { thumb } from "@/components/site/thumb";
+import LFull from "@/components/l/LFull";
+import LFooter from "@/components/l/LFooter";
+import "./home-l.css";
+
+/**
+ * 홈 10-29 (seunghyuk.com 결 → 「모든 걸 선과 점으로」) — 원본 로고(끝이 둥근 선 + 초록 반원)를 디자인 언어로.
+ * 사진은 모두 점(하프톤 LDots), 버튼 · 탭 · 메뉴는 선과 점, 세리프 · 알약 · 글줄 안 사진(10-28 v4 결)은 걷어냄.
+ * 10-29 오후 2차: 위 세 구간(점에서 뻗는 선 · 검은 레일 · 연결망)은 레퍼런스와 너무 닮아 뺌 → 첫 화면 = 퍼펙트 슬라이딩 정면 도면(LHero, 스크롤로 문이 열림)
+ * (01) 1996→2027 연표 → (04) 방식 목록 + 여는 도면
+ * → (05) 선 도면(LDraw) → (06) 왜 부드러운가(세로 선 위 점) → (07) 만드는 4단계(가로 선 위 정거장, 사진은 흑백 — 점으로 하니 제품 사진이 지저분해 보여서 10-29) → (08) 쇼룸(점 세계지도 LGlobe — 독일 OPK Europe ↔ 파주 OPK 코리아 초록 호, 10-29 PM 참고 이미지)
+ * 10-29 PM: (04) 왜 부드러운가 구간 삭제(선 도면 부품 LWhyDraw 는 남김, 점 구름 LWhyCloud 는 지움)
+ * 이전(10-29 오전) 홈: _assets/legacy-pages/v5/home-1029a.page.tsx.txt · 10-28 v4: _assets/legacy-pages/v4/home-v4.page.tsx.txt
+ */
+const METHOD_EN: Record<string, { en: string; how: string }> = {
+  "perfect-sliding": { en: "Perfect Sliding", how: "Panels glide and stack, stop softly" },
+  "two-panel-sliding": { en: "Two-panel Sliding", how: "Push one, the other follows" },
+  "bi-parting-sliding": { en: "Bi-parting Sliding", how: "Opens from the centre" },
+  pocket: { en: "Pocket", how: "Disappears into the wall" },
+  "hidden-hanger": { en: "Hidden Hanger", how: "Hung from the ceiling" },
+  folding: { en: "Folding", how: "Folds away a whole wall" },
+  pivot: { en: "Pivot", how: "Turns on one axis" },
+  swing: { en: "Swing", how: "Hinged, closes slowly" },
+};
+
+const MAKE_EN = ["Research & design", "In-house tooling", "Precision machining", "Assembly & inspection"];
+
+export default function Home() {
+  // 공개 8 + 본사 자료 대기 3 = 11 (대기 줄은 링크 · 사진 없이 Coming soon)
+  const rows: MRow[] = methods.map((m) => ({
+    slug: m.slug,
+    href: `/doors/${m.slug}`,
+    en: METHOD_EN[m.slug]?.en ?? m.en,
+    ko: m.pending ? m.alias : m.name,
+    how: METHOD_EN[m.slug]?.how ?? m.how,
+    img: m.pending ? "" : (bannerImage[m.slug] ?? `/media/doors/${m.slug}-1.jpg`),
+    pending: m.pending,
+  }));
+
+  return (
+    <div className="hl">
+      {/* 10-29 PM: 풀페이지 — 섹션마다 한 화면, 큐브처럼 넘어간다(LFull). 마지막 면 = 푸터 */}
+      <LFull labels={["Home", "Since 1996", "Methods", "How it moves", "Made", "Showroom", "Contact"]}>
+      <LHero />
+
+      {/* (03) 1996 → 2027 */}
+      <section className="hl-sec hl-since">
+        <header className="hl-head">
+          <p className="l-label">
+            <i className="l-dot" /> 01 — Since 1996
+          </p>
+          <h2 className="hl-h">
+            Thirty years of the parts
+            <br />
+            nobody sees.
+          </h2>
+          <p className="l-ko">
+            1996년 롤러 · 댐퍼 부품 회사로 시작해, 문이 움직이는 방식을 30년 동안 만들어 왔습니다.
+            <br />
+            이제 그 부품으로 한국의 집에 맞는 중문을 만듭니다.
+          </p>
+        </header>
+        <LTimeline />
+      </section>
+
+      {/* (04) 방식 — 줄마다 여는 도면, 오른쪽 점 사진 */}
+      <section className="hl-sec" id="methods">
+        <header className="hl-head">
+          <p className="l-label">
+            <i className="l-dot" /> 02 — Methods
+          </p>
+          <h2 className="hl-h">
+            Eleven ways
+            <br />a door can open.
+          </h2>
+          <Link href="/doors" className="l-go">
+            All doors
+          </Link>
+        </header>
+        <LMethods rows={rows} />
+      </section>
+
+      {/* (05) 선 도면 — 화면 고정, 스크롤로 그려지고 문이 열린다 */}
+      <section className="hl-draw" data-draw-pin>
+        <div className="hl-draw-in">
+          <div className="hl-draw-l">
+            <LDraw />
+          </div>
+          <div className="hl-draw-r">
+            <p className="l-label">
+              <i className="l-dot" /> 03 — How it moves
+            </p>
+            <h2 className="hl-h">
+              Hung from above.
+              <br />
+              Nothing on the floor.
+            </h2>
+            <p className="l-ko">
+              레일과 롤러는 천장 홈 18mm 안에 숨고, 문은 그 아래에 매달려 미끄러집니다.
+              <br />
+              끝에 닿기 전에 댐퍼가 받아 천천히 멈춥니다.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* (07) 만드는 4단계 — 가로 선 위 정거장, 정거장마다 점 사진 */}
+      <section className="hl-sec hl-make">
+        <header className="hl-head">
+          <p className="l-label">
+            <i className="l-dot" /> 04 — Made in one place
+          </p>
+          <h2 className="hl-h">
+            From the smallest part
+            <br />
+            to the finished door.
+          </h2>
+          <Link href="/brand/company" className="l-go">
+            The company
+          </Link>
+        </header>
+        <ol className="hl-steps">
+          <i className="hl-steps-line" aria-hidden="true" />
+          {manufacturing.map((m, i) => (
+            <li key={m.title} data-rv style={{ ["--d" as string]: `${i * 0.12}s`, ["--k" as string]: i }}>
+              <i className="hl-steps-dot" aria-hidden="true" />
+              <p className="l-cap">Step {String(i + 1).padStart(2, "0")}</p>
+              <figure className="hl-steps-img">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={thumb(m.photo)} alt="" loading="lazy" />
+              </figure>
+              <h3>{MAKE_EN[i] ?? m.title}</h3>
+              <p className="l-ko">
+                {m.title} — {m.desc}
+              </p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      {/* (08) 쇼룸 — 점 격자 위의 한 점 */}
+      <section className="hl-sec hl-show" id="showroom">
+        <div className="hl-show-l">
+          <p className="l-label">
+            <i className="l-dot" /> 05 — Showroom
+          </p>
+          <h2 className="hl-h">
+            Come and
+            <br />
+            open every door.
+          </h2>
+          <p className="l-ko">방식별 문을 나란히 열어 보고, 유리 · 프레임 · 손잡이를 손으로 만져 보세요.</p>
+          <dl className="l-table">
+            <div>
+              <dt>Address</dt>
+              <dd>
+                <a href={showroom.map} target="_blank" rel="noreferrer">
+                  {showroom.address} ↗
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>{showroom.status}</dd>
+            </div>
+            <div>
+              <dt>Hours</dt>
+              <dd>{showroom.hours}</dd>
+            </div>
+            <div>
+              <dt>Consult</dt>
+              <dd>{contact.hours}</dd>
+            </div>
+          </dl>
+          <div className="hl-acts">
+            <Link href="/showroom/consult" className="l-go g">
+              Book a visit
+            </Link>
+            <Link href="/showroom" className="l-go">
+              About the showroom
+            </Link>
+          </div>
+        </div>
+        <LGlobe />
+      </section>
+      <LFooter />
+      </LFull>
+    </div>
+  );
+}

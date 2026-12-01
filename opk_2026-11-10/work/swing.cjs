@@ -1,0 +1,1 @@
+const sharp=require('sharp');(async()=>{await sharp('C:/Users/<user>/.codex/generated_images/01a17ba7-0336-7d72-b548-b320eb542366/exec-471af7c6-aceb-46ff-9dff-adf463eb5d30.png').webp({quality:90}).toFile('public/media/generated/swing-wide.webp')})();

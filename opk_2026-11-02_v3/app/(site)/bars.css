@@ -1,0 +1,22 @@
+/**
+ * 공통 글자 부품 — 원 화살표(.sm-arrow) · 구간 제목(.sm-h2) · 문장 등장 막대(LineBars: .bl-*).
+ * 본문 바탕은 흰색(서브페이지 바탕은 sub-*.css 가 덮음).
+ */
+body,
+.c-main { background: #fff !important; padding-top: 0 !important; }
+.sm-h2 { font-size: clamp(30px, 2.7vw, 42px); font-weight: 500; line-height: 1.45; letter-spacing: -0.03em; margin: 0; }
+
+/* 검은 원 화살표 + 글자 */
+.sm-arrow { display: inline-grid; place-items: center; width: 50px; height: 50px; border-radius: 50%; background: var(--ink); color: #fff; font: 600 22px/1 var(--en); flex: none; padding-bottom: 3px; transition: transform .45s var(--sm-ease); }
+
+/* ───── 쇼룸 · 엔터프라이즈 ───── */
+
+/* ───── 푸터 ───── */
+
+/* ───── 폰 ───── */ /* 시작 전엔 왼쪽 밖 (서버 HTML 에서 미리 보이지 않게) */
+
+/* 문장 등장 막대 (LineBars): 줄마다 글자색 막대 + 오른쪽 끝 초록 계단 블록 */
+.bl-line { position: relative; width: fit-content; max-width: 100%; }
+.bl-bar { position: absolute; inset: 0 -4px; transform: scaleX(0); pointer-events: none; }
+:is(.sm-desc, .sm-split-l h2, .sm-band h2, .sm-sec-head h2) { position: relative; }
+.bl-acc { position: absolute; right: calc(var(--sm-g, 30px) * -1); background: var(--green, #6cbd45); transform: scaleX(0); pointer-events: none; }

@@ -1,0 +1,167 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { liveMethods, partnerBrands, partnerWays, resources, sampleBoxes, systemParts } from "@/content/site";
+import { Ga, Img, PageHero, SectionHead, SubTabs } from "@/components/site/ui";
+import { entTabs } from "@/components/site/brandTabs";
+import { PartIcon } from "@/components/site/PartIcon";
+
+export const metadata: Metadata = { title: "엔터프라이즈 | OPK" };
+
+export default function EnterprisePage() {
+  return (
+    <>
+      <PageHero
+        en="Enterprise"
+        crumbs={[{ label: "엔터프라이즈" }]}
+        eyebrow="Enterprise · 공장 · 협력업체 · 시공 기사"
+        title="같은 품질로 만들고, 같은 품질로 답니다"
+        lead="OPK 시스템으로 문을 만들고 파는 파트너를 위한 공간입니다. 시스템 구성 · 하드웨어 · 카탈로그 · 시공 자료를 받고, 파트너 문의를 남겨 주세요."
+      >
+        <div style={{ display: "flex", gap: 10, flexWrap: "wrap", marginTop: 28 }}>
+          <Link href="/enterprise/contact" className="btn btn-dark">파트너 문의</Link>
+          <Link href="/enterprise/resources" className="btn btn-line">자료실</Link>
+        </div>
+      </PageHero>
+      <SubTabs items={entTabs} current="/enterprise" />
+
+      {/* 1. 파트너와 함께 */}
+      <section className="sec-pad">
+        <div className="wrap">
+          <SectionHead eyebrow="Partners" title="OPK 코리아와 함께하는 방식" desc="파트너의 고객과 가격을 지키는 것을 원칙으로 합니다." />
+          <ul className="grid g4">
+            {partnerWays.map((w, i) => (
+              <li key={w.title} style={{ borderTop: "1px solid var(--ink)", paddingTop: 20 }}>
+                <p className="idx" style={{ fontSize: 13, color: "var(--muted)" }}>{String(i + 1).padStart(2, "0")}</p>
+                <h3 style={{ fontSize: 21, marginTop: 8 }}>{w.title}</h3>
+                <p style={{ color: "var(--ink-2)", marginTop: 8, fontSize: 16 }}>{w.desc}</p>
+              </li>
+            ))}
+          </ul>
+          <div style={{ marginTop: 56 }}>
+            <h3 style={{ fontSize: 20, marginBottom: 16 }}>
+              OPK를 쓰는 브랜드 <Ga />
+            </h3>
+            <ul className="logos">
+              {partnerBrands.map((p) => (
+                <li key={p.name}>{p.name}</li>
+              ))}
+            </ul>
+            <p style={{ fontSize: 14, color: "var(--muted)", marginTop: 10 }}>노출 범위와 파트너 동의를 확인한 뒤 로고를 싣습니다.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* 2. 시스템 구성 */}
+      <section className="sec-pad sec-grey" id="system">
+        <div className="wrap">
+          <SectionHead eyebrow="System" title="OPK 시스템 구성" desc="골조 · 유리 · 하드웨어 · 손잡이, 네 부품을 하나의 규격으로 맞춥니다." />
+          <ul className="parts">
+            {systemParts.map((p) => (
+              <li key={p.key}>
+                <PartIcon kind={p.key} />
+                <h3>{p.name}</h3>
+                <p>{p.desc}</p>
+              </li>
+            ))}
+          </ul>
+          <h3 style={{ fontSize: 20, margin: "56px 0 16px" }}>방식별 규격</h3>
+          <div className="tbl-wrap">
+            <table className="tbl">
+              <thead>
+                <tr>
+                  <th>방식</th>
+                  <th>주요 규격</th>
+                </tr>
+              </thead>
+              <tbody>
+                {liveMethods.map((m) => (
+                  <tr key={m.slug}>
+                    <td style={{ fontWeight: 600, whiteSpace: "nowrap" }}>
+                      <Link href={`/doors/${m.slug}`}>{m.name}</Link>
+                    </td>
+                    <td className="num">{m.specs.map(([k, v]) => `${k} ${v}`).join(" · ")}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p style={{ fontSize: 14, color: "var(--muted)", marginTop: 12 }}>출처: OPK 2025 카탈로그. 레일 · 문짝 조합 표는 자료실의 규격표로 제공합니다(준비 중).</p>
+        </div>
+      </section>
+
+      {/* 3. 하드웨어 */}
+      <section className="sec-pad" id="hardware">
+        <div className="wrap split">
+          <Img src="/media/de/eight-applications-poster.jpg" alt="OPK 하드웨어 시스템" />
+          <div>
+            <p className="eyebrow">Hardware</p>
+            <h2>OPK 하드웨어 · OPK DE</h2>
+            <p>레일 · 롤러 · 댐퍼 · 연동 장치까지, 문의 움직임을 만드는 OPK 하드웨어를 공급합니다.</p>
+            <p>
+              OPK DE는 OPK 코리아를 통해서만 받을 수 있는 제품입니다. <Ga />
+            </p>
+            <div className="acts">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/media/de/opk-de.png" alt="OPK DE" style={{ height: 40, width: "auto" }} />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 4. 자료실 미리보기 */}
+      <section className="sec-pad sec-grey">
+        <div className="wrap">
+          <SectionHead eyebrow="Resources" title="자료실" desc="카탈로그 · 시공 방법 · 교육 자료. 로그인 없이 받을 수 있습니다." right={<Link href="/enterprise/resources" className="link-arrow">전체 자료</Link>} />
+          <ul className="grid g3">
+            {resources.slice(0, 3).map((r) => (
+              <li key={r.title} style={{ background: "#fff", padding: 24, borderRadius: 6 }}>
+                <p style={{ fontSize: 13, color: "var(--muted)", fontWeight: 600 }}>{r.cat} · {r.format}</p>
+                <h3 style={{ fontSize: 19, marginTop: 8 }}>{r.title}</h3>
+                <p className="status" style={{ display: "inline-block", marginTop: 14 }}>준비 중</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* 5. 샘플 박스 */}
+      <section className="sec-pad">
+        <div className="wrap">
+          <SectionHead eyebrow="Sample box" title="샘플 박스" desc="업체 확인 후 발송합니다. 파트너 문의에서 함께 신청하세요." right={<Link href="/enterprise/contact" className="link-arrow">샘플 신청</Link>} />
+          <ul className="grid g3">
+            {sampleBoxes.map((b) => (
+              <li key={b.name} style={{ borderTop: "1px solid var(--ink)", paddingTop: 20 }}>
+                <h3 style={{ fontSize: 21 }}>{b.name}</h3>
+                <p style={{ color: "var(--ink-2)", marginTop: 6 }}>{b.desc}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* 6. OPK 마스터 — 자리만 */}
+      <section className="sec-pad sec-grey" id="master">
+        <div className="wrap">
+          <SectionHead eyebrow="OPK Master" title="OPK 마스터" desc="OPK 시스템 시공 교육과 책임 시공 체계입니다." />
+          <div className="ph-block">
+            <b>내용을 준비하고 있습니다</b>
+            교육 과정 · 자격 · 신청 방법은 정리되는 대로 이곳에 안내합니다. 먼저 관심을 남기시려면 파트너 문의에서 「시공 기사」를 골라 주세요.
+          </div>
+        </div>
+      </section>
+
+      {/* 7. 파트너 문의 */}
+      <section className="closing">
+        <div className="wrap in">
+          <div>
+            <h2>파트너 문의</h2>
+            <p>업체 유형과 연락처, 명함 · 도면을 남겨 주시면 담당자가 연락드립니다.</p>
+          </div>
+          <div className="acts">
+            <Link href="/enterprise/contact" className="btn btn-white">파트너 문의하기</Link>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}

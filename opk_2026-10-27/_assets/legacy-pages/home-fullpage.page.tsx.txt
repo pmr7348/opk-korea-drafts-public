@@ -1,0 +1,5 @@
+import FullPageHome from "@/components/FullPageHome";
+
+export default function Home() {
+  return <FullPageHome />;
+}

@@ -1,0 +1,44 @@
+/* ─────────────────────────────────────────────────────────────
+ * 서브페이지 v4 (2026-10-28) — 홈과 같은 잡지 편집 디자인. e.css 뒤에 불러와 v3 격자 블록(sub-g.css, sg-*)을 덮어쓴다.
+ * 머리(SubHead se-*) · 첫 사진(SubHero se-film)은 새 마크업, 나머지 블록은 마크업 그대로 모양만.
+ * 구간마다 「(01)」 번호(CSS counter), 큰 제목은 Satoshi/Pretendard 500, 숫자는 세리프 이탤릭, 한글 본문은 검정 문단, 버튼은 알약.
+ * ───────────────────────────────────────────────────────────── */
+html body .sub { counter-reset: sec; letter-spacing: -0.02em; }
+html body .sub :is(h1, h2, h3) { font-weight: 500; }
+.sub [data-rv]:not(.g-tt) { opacity: 0; transform: translateY(30px); transition: opacity 1s ease var(--d, 0s), transform 1.2s var(--e-ease) var(--d, 0s); }
+.sub [data-rv].in:not(.g-tt) { opacity: 1; transform: none; }
+.sg-sec { padding-top: clamp(110px, 18vh, 210px); }
+
+/* 사진 넷 · 둘 */
+.sg-grid4 { column-gap: clamp(12px, 1.4vw, 24px); }
+.sg-grid4 img:nth-child(2) { border-radius: 50%; aspect-ratio: 1; align-self: center; }
+.sg-grid4 img:nth-child(3) { border-radius: 999px 999px 0 0; }
+.sg-pair { column-gap: clamp(12px, 1.4vw, 24px); }
+.sg-cap { margin: 12px var(--em) 0; font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: .02em; color: var(--mute); }
+
+/* 예전 부품 — 여백만 홈과 같게 */
+html body .sub .sub-body { margin: 0 var(--em); }
+
+/* 도어 목록 (components/site/DoorsList) — 칸 테두리 없이, 짝수 칸 아래로, 칩 · 꼬리표는 알약 */
+html body .sub .dl { padding-top: 18px; }
+html body .sub .dl-tabs button { font-weight: 500; font-size: clamp(26px, 2.4vw, 44px); letter-spacing: -0.045em; }
+html body .sub .dl-chips button { border-radius: 999px; height: 34px; font-size: 13.5px; }
+html body .sub .dl-grid { border: 0 !important; column-gap: clamp(12px, 1.4vw, 24px); row-gap: clamp(48px, 8vh, 96px); }
+html body .sub .dl-grid li { border: 0 !important; padding: 0 !important; background: none !important; }
+html body .sub .dl-grid li:nth-child(4n + 2), html body .sub .dl-grid li:nth-child(4n + 4) { margin-top: clamp(40px, 6vw, 110px); }
+html body .sub .dl-grid h3 { font-weight: 600; font-size: clamp(19px, 1.5vw, 26px); letter-spacing: -0.04em; }
+html body .sub .dl-grid li p { color: var(--ink); font-weight: 500; }
+html body .sub .sbx-badge { border-radius: 999px; padding: 4px 12px; font-size: 12px; }
+@media (max-width: 900px) { html body .sub .dl-grid li:nth-child(n) { margin-top: 0; } html body .sub .dl-grid li:nth-child(even) { margin-top: 40px; } }
+
+/* 신청서 (ConsultForm · PartnerForm) — 입력칸은 밑줄만, 칩은 알약 */
+.cf input[type="text"], .cf input[type="tel"], .cf input[type="email"], .cf input[type="date"], .cf select, .cf textarea { border: 0 !important; border-bottom: 1px solid var(--ink) !important; padding-left: 0 !important; background: transparent !important; font-weight: 500; }
+.cf textarea { border: 1px solid var(--ln) !important; padding: 16px !important; }
+html body .sub :is(.cf-chips span, .dl-chips button, .bd-cat) { border-radius: 999px !important; }
+html body .sub .cf-chips span { border: 1px solid var(--ln) !important; background: transparent !important; height: 42px !important; font-size: 15px !important; }
+html body .sub .cf-chips input:checked + span { background: var(--ink) !important; border-color: var(--ink) !important; color: #fff; }
+html body .sub .cf-sec h2, html body .sub .cf-sec h3 { font-weight: 600; letter-spacing: -0.04em; }
+
+/* 카드 사진 호버 — v2 초록 그라데이션 · 흑백 필터 끄기 (확대만 남김) */
+html body :is(.dl-grid, .sbx-cards) figure::after { display: none !important; }
+html body :is(.dl-grid li, .sbx-cards li):hover figure img { filter: none !important; }

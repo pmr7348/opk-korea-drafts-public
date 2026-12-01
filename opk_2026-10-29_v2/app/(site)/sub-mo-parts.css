@@ -1,0 +1,162 @@
+/**
+ * 서브페이지 남은 부품 (10-29 PM) — 마크업은 그대로, 예전 c · g · e · l CSS 를 메인(홈 motoya) 결로 덮어씀.
+ * 앞머리 html body .sub.sm 로 예전 규칙보다 세게. 공통 값은 sub-mo.css 의 :root.
+ *  예전 버튼(Btn) · 문 목록(DoorsList) · 폼 페이지 겉 · 신청 폼(ConsultForm · PartnerForm) · 디자인 비교 · 영상 · 자료실 표 · 개인정보 본문 · 디자인 고르기 판
+ */
+
+/* 예전 버튼(components/r/Btn: btn2-t 글자 + btn2-a 화살표) → 밑줄 글자 링크(.sm-link 와 같은 모양, 10-29 PM 버튼 통일) */
+html body .sub.sm .btn2 { display: inline-flex !important; align-items: center; gap: 6px; height: auto !important; padding: 0 0 4px !important; border: 0 !important; border-bottom: 1px solid currentColor !important; border-radius: 0 !important; background: none !important; color: #555 !important; font: 600 16px var(--kr) !important; letter-spacing: 0 !important; text-transform: none !important; transition: color .3s; }
+html body .sub.sm .btn2::before, html body .sub.sm .btn2::after, html body .sub.sm .btn2-t::before { display: none !important; content: none !important; }
+html body .sub.sm .btn2-t { padding: 0 !important; }
+html body .sub.sm .btn2-a { display: inline-flex !important; width: auto; height: auto; border: 0 !important; background: none !important; color: inherit !important; transition: transform .45s var(--mo-ease); }
+html body .sub.sm .btn2-a svg { width: 14px; height: 14px; }
+html body .sub.sm .btn2:hover { color: var(--green) !important; }
+html body .sub.sm .btn2:hover .btn2-a { transform: translateX(4px); }
+html body .sub.sm :is(.btn, .btn-dark, .btn-line) { background-image: none !important; display: inline-flex; align-items: center; justify-content: center; height: 54px; padding: 0 28px; border-radius: 999px; font: 600 15px var(--kr); border: 1px solid var(--ink); background: none; color: var(--ink); transition: background .3s, color .3s, border-color .3s; }
+html body .sub.sm .btn-dark { background: var(--ink); color: #fff; }
+html body .sub.sm :is(.btn, .btn-dark, .btn-line):hover { background: var(--green); border-color: var(--green); color: var(--ink); }
+
+/* 문 목록(/doors · DoorsList) — 큰 탭 · 공간 칩(알약), 카드는 홈 카드 결 */
+html body .sub.sm .dl { padding: 30px var(--mo-side) 0; }
+html body .sub.sm .dl-bar { display: flex; justify-content: space-between; align-items: center; gap: 20px 40px; flex-wrap: wrap; padding-bottom: 26px; border-bottom: 1px solid #e3e3e3; }
+html body .sub.sm .dl-tabs { display: flex; gap: 30px; }
+html body .sub.sm .dl-tabs button { border: 0; background: none; padding: 0 0 6px; cursor: pointer; font: 700 clamp(24px, 2vw, 34px)/1.2 var(--kr); letter-spacing: -0.04em; color: #c2c2c2; border-bottom: 3px solid transparent; transition: color .3s, border-color .3s; }
+html body .sub.sm .dl-tabs button small { font: 500 .5em var(--en); color: var(--green); vertical-align: super; margin-left: 2px; }
+html body .sub.sm .dl-tabs button.on { color: var(--ink); border-bottom-color: var(--ink); }
+html body .sub.sm .dl-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+html body .sub.sm .dl-chips button { height: 40px; padding: 0 18px; border-radius: 999px; border: 1px solid #d8d8d8; background: #fff; cursor: pointer; font: 600 14px var(--kr); color: #555; transition: all .3s; }
+html body .sub.sm .dl-chips button:hover { border-color: var(--ink); color: var(--ink); }
+html body .sub.sm .dl-chips button.on { background: var(--ink); border-color: var(--ink); color: #fff; }
+html body .sub.sm .dl-count { margin: 24px 0 30px; font: 500 14px var(--en); color: #888; }
+html body .sub.sm .dl-count b { color: var(--ink); font-size: 18px; margin-right: 2px; }
+html body .sub.sm .dl-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 50px 20px; }
+html body .sub.sm .dl-grid li { margin: 0 !important; } /* 예전 지그재그(짝수 칸 아래로) 끔 */
+html body .sub.sm .dl-grid figure { position: relative; margin: 0; border-radius: 12px !important; overflow: hidden; aspect-ratio: 4 / 3; background: #f1f1f1; }
+html body .sub.sm .dl-grid img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1.2s var(--mo-ease); }
+html body .sub.sm .dl-grid a:hover img { transform: scale(1.05); }
+html body .sub.sm .dl-grid .sbx-badge { position: absolute; left: 14px; top: 14px; padding: 5px 12px; border-radius: 999px; background: rgba(255, 255, 255, .92); font: 600 12px var(--kr); color: var(--ink); }
+html body .sub.sm .dl-grid h3 { margin: 18px 0 8px; font-size: clamp(18px, 1.35vw, 22px); font-weight: 700; letter-spacing: -0.03em; transition: color .3s; }
+html body .sub.sm .dl-grid a:hover h3 { color: var(--green); }
+html body .sub.sm .dl-grid p { margin: 0; font-size: 14.5px; line-height: 1.75; color: #666; }
+/* 보기별 열 수 — 여는 방식 8개는 3열로 크게(평면도 · 제목도 키움), 디자인 32개는 4열 */
+html body .sub.sm .dl-grid.is-methods { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 64px 28px; }
+html body .sub.sm .dl-grid.is-methods h3 { font-size: clamp(20px, 1.6vw, 26px); }
+html body .sub.sm .dl-grid.is-methods .dp svg { width: min(100%, 220px); }
+html body .sub.sm .dl-grid.is-designs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1200px) { html body .sub.sm .dl-grid.is-designs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 900px) { html body .sub.sm .dl-grid:is(.is-methods, .is-designs) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 16px; } }
+@media (max-width: 560px) { html body .sub.sm .dl-grid:is(.is-methods, .is-designs) { grid-template-columns: 1fr; } }
+html body .sub.sm .dl-empty { grid-column: 1 / -1; padding: 60px 0; text-align: center; color: #888; }
+
+/* 폼 페이지 겉(상담 · 파트너) — 왼쪽 안내(따라 내려옴) | 오른쪽 폼 */
+html body .sub.sm .sub-body { display: grid; grid-template-columns: 1fr 2fr; gap: clamp(40px, 6vw, 120px); align-items: start; padding-top: 40px; padding-bottom: clamp(120px, 15vh, 180px); }
+html body .sub.sm .sub-side { position: sticky; top: 130px; }
+html body .sub.sm .sub-info { margin: 0; display: grid; gap: 0; border-top: 1px solid var(--ink); }
+html body .sub.sm .sub-info > div { padding: 26px 0; border-bottom: 1px solid #e3e3e3; }
+html body .sub.sm .sub-info dt { margin-bottom: 12px; font-size: 17px; font-weight: 700; }
+html body .sub.sm .sub-info dd { margin: 0 0 6px; font-size: 15px; line-height: 1.7; color: #555; }
+html body .sub.sm .sub-info a { border-bottom: 1px solid currentColor; }
+html body .sub.sm .sub-notice { list-style: none; margin: 0 0 40px; padding: 22px 26px; border: 0; border-radius: 12px; background: #f4f6f1; background-image: none; display: grid; gap: 8px; } /* 예전 위아래 검은 선(sub-m)이 둥근 모서리에서 잘려 보였음 */
+html body .sub.sm .sub-notice li { position: relative; padding-left: 16px; font-size: 14.5px; line-height: 1.75; color: #444; }
+html body .sub.sm .sub-notice li::before { content: ""; position: absolute; left: 0; top: .72em; width: 6px; height: 6px; border-radius: 50%; background: var(--green); }
+
+/* 신청 폼(ConsultForm · PartnerForm) */
+html body .sub.sm .cf-req-note { margin: 0 0 10px; font-size: 13px; color: #888; }
+html body .sub.sm .req { color: var(--green); margin-left: 3px; }
+html body .sub.sm .cf-sec { padding: 34px 0; border-top: 1px solid #e3e3e3; display: grid; grid-template-columns: 200px 1fr; gap: 30px; }
+html body .sub.sm .cf-req-note + .cf-sec { border-top-color: var(--ink); }
+html body .sub.sm .cf-sec > h3 { margin: 6px 0 0; font-size: 18px; font-weight: 700; letter-spacing: -0.03em; }
+html body .sub.sm .cf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 20px; }
+html body .sub.sm .cf-field { display: grid; gap: 10px; margin: 0; padding: 0; border: 0; min-width: 0; }
+html body .sub.sm .cf-wide { grid-column: 1 / -1; }
+html body .sub.sm .cf-field > label, html body .sub.sm .cf-field > legend { padding: 0; font-size: 14px; font-weight: 600; color: #333; }
+html body .sub.sm .cf-field :is(input[type="text"], input[type="tel"], input[type="email"], input[type="date"], select, textarea) { width: 100%; height: 54px; padding: 0 18px !important; border: 1px solid #d8d8d8 !important; border-radius: 10px; background: #fff !important; /* 예전 밑줄 입력칸(!important) 이기기 */ font: 500 15px var(--kr); color: var(--ink); transition: border-color .3s, box-shadow .3s; }
+html body .sub.sm .cf-field textarea { height: 140px; padding: 16px 18px; resize: vertical; line-height: 1.7; }
+html body .sub.sm .cf-field :is(input, select, textarea):focus { outline: 0; border-color: var(--ink) !important; box-shadow: 0 0 0 3px rgba(108, 189, 69, .25); }
+html body .sub.sm .cf-field.invalid :is(input, select, textarea) { border-color: #d24b3b !important; }
+html body .sub.sm .err { margin: 0; font-size: 13px; color: #d24b3b; }
+html body .sub.sm :is(.cf-radios, .cf-chips) { display: flex; flex-wrap: wrap; gap: 8px; }
+html body .sub.sm :is(.cf-radios, .cf-chips) label { cursor: pointer; }
+html body .sub.sm :is(.cf-radios, .cf-chips) input { position: absolute; opacity: 0; pointer-events: none; }
+html body .sub.sm :is(.cf-radios, .cf-chips) span { display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border: 1px solid #d8d8d8; border-radius: 999px; font: 600 14px var(--kr); color: #555; transition: all .25s; }
+html body .sub.sm :is(.cf-radios, .cf-chips) label:hover span { border-color: var(--ink); color: var(--ink); }
+html body .sub.sm :is(.cf-radios, .cf-chips) input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
+html body .sub.sm :is(.cf-radios, .cf-chips) input:focus-visible + span { box-shadow: 0 0 0 3px rgba(108, 189, 69, .4); }
+html body .sub.sm .cf-picked { padding: 20px 22px; border-radius: 12px; background: #f4f6f1; }
+html body .sub.sm .cf-picked b { font-size: 17px; }
+html body .sub.sm .cf-picked p { margin: 6px 0 0; font-size: 14px; color: #666; }
+/* 예전 연필 선(background-image) 끔 — 표 · 구간 · 안내 칸 줄이 두 겹으로 보였음 */
+html body .sub.sm :is(.cf-sec, .cf-table, .cf-table tr, .cf-table th, .cf-table td, .sub-info, .sub-info > div, .bd-table, .bd-table tr, .bd-table th, .bd-table td) { background-image: none !important; }
+html body .sub.sm .cf-table { width: 100%; border-collapse: collapse; margin-bottom: 18px; font-size: 14px; }
+html body .sub.sm .cf-table :is(th, td) { padding: 14px 0; border-bottom: 1px solid #ececec; text-align: left; vertical-align: top; }
+html body .sub.sm .cf-table th { width: 120px; color: #888; font-weight: 600; }
+html body .sub.sm .cf-agree { display: flex; align-items: center; gap: 12px; cursor: pointer; font-size: 15px; font-weight: 600; }
+html body .sub.sm .cf-agree input { width: 22px; height: 22px; accent-color: var(--green); }
+html body .sub.sm .cf-agree a { border-bottom: 1px solid currentColor; color: #666; font-weight: 500; margin-left: 6px; }
+html body .sub.sm .cf-file input { font: 500 14px var(--kr); }
+/* 보내기 · 완료 화면 · 구성 요약 버튼도 밑줄 글자 링크(SubCta → .sm-link, button 일 땐 기본 모양 지움) (10-29 PM 버튼 통일) */
+html body .sub.sm button.sm-link { padding: 0 0 4px; border: 0; border-bottom: 1px solid currentColor; border-radius: 0; background: none; font-family: var(--kr); cursor: pointer; }
+html body .sub.sm .cf-submit { display: flex; justify-content: flex-start; margin-top: 34px; padding-left: 230px; text-align: left; } /* 입력 칸 줄(제목 200 + 간격 30)에 맞춤 */
+@media (max-width: 900px) { html body .sub.sm .cf-submit { padding-left: 0; } }
+html body .sub.sm .cf-done-acts { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 18px 40px; margin-top: 30px; }
+html body .sub.sm .cz-sum .sm-link { margin: 22px 0 6px; }
+html body .sub.sm .cf-done { padding: 70px 0; border-top: 1px solid var(--ink); text-align: center; }
+html body .sub.sm .cf-done h2 { margin: 0 0 14px; font-size: clamp(28px, 2.4vw, 40px); font-weight: 700; }
+html body .sub.sm .cf-done p { color: #666; }
+html body .sub.sm .cf-done-acts { display: flex; justify-content: center; gap: 12px; margin-top: 30px; }
+
+/* 디자인 비교(CompareDesigns) — 둥근 사진 두 칸 + 알약 선택 + 줄 정보 */
+html body .sub.sm .cmp { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+html body .sub.sm .cmp-side .media { position: relative; border-radius: 12px; overflow: hidden; aspect-ratio: 4 / 3; }
+html body .sub.sm .cmp-side .media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+html body .sub.sm .cmp-side .staged-mark { position: absolute !important; inset: 12px 12px auto auto !important; width: auto !important; height: auto !important; aspect-ratio: auto !important; transform: none !important; padding: 4px 10px !important; border-radius: 999px !important; background: rgba(0, 0, 0, .35) !important; color: #fff !important; font: 500 11px var(--kr) !important; } /* 예전 스타일이 큰 원으로 그려 사진을 덮었음 */
+html body .sub.sm .cmp-side select { width: 100%; height: 52px; margin: 16px 0 6px; padding: 0 18px; border: 1px solid #d8d8d8; border-radius: 999px; background: #fff; font: 600 15px var(--kr); }
+html body .sub.sm .cmp-side dl { margin: 0; }
+html body .sub.sm .cmp-side dl > div { display: grid; grid-template-columns: 90px 1fr; gap: 16px; padding: 13px 0; border-bottom: 1px solid #ececec; font-size: 15px; }
+html body .sub.sm .cmp-side dt { color: #888; font-weight: 600; }
+html body .sub.sm .cmp-side dd { margin: 0; font-weight: 600; }
+
+/* 영상 · 사진(MethodMedia) */
+html body .sub.sm .sg-movie .media, html body .sub.sm .sg-movie :is(video, img) { display: block; width: 100%; border-radius: 12px; }
+
+/* 자료실 표(bd) — 노티스 줄 결 */
+html body .sub.sm .bd { padding-top: 30px; padding-bottom: clamp(120px, 15vh, 180px); }
+html body .sub.sm .bd .dl-count { margin: 0 0 20px; }
+html body .sub.sm .bd-table { width: 100%; border-collapse: collapse; border-top: 1px solid var(--ink); }
+html body .sub.sm .bd-table th { padding: 16px 12px; border-bottom: 1px solid #e3e3e3; text-align: left; font-size: 13px; font-weight: 600; color: #888; }
+html body .sub.sm .bd-table td { padding: 24px 12px; border-bottom: 1px solid #e3e3e3; font-size: 15px; color: #555; }
+html body .sub.sm .bd-table tr { transition: background .3s; }
+html body .sub.sm .bd-table tbody tr:hover { background: #f6f7f4; }
+html body .sub.sm .bd-table .n { font: 500 15px var(--en); color: var(--green); width: 70px; }
+html body .sub.sm .bd-table .t { font-size: 17px; font-weight: 700; color: var(--ink); letter-spacing: -0.02em; }
+html body .sub.sm .bd-cat { display: inline-block; padding: 4px 12px; border: 1px solid #d0d0d0; border-radius: 999px; font-size: 12.5px; font-weight: 600; color: #444; }
+html body .sub.sm .bd-wait { font-size: 13px; color: #aaa; }
+html body .sub.sm .bd-foot { display: flex; justify-content: space-between; align-items: center; gap: 30px; flex-wrap: wrap; margin-top: 40px; padding: 30px 34px; border-radius: 12px; background: #f4f6f1; }
+html body .sub.sm .bd-foot p { margin: 0; font-size: 16px; font-weight: 600; }
+
+/* 개인정보 본문(prose) */
+html body .sub.sm .sbx-prose { padding: 30px var(--mo-side) clamp(120px, 15vh, 180px); }
+html body .sub.sm .prose { max-width: 860px; padding: 30px 0 0; font-size: 16px; line-height: 1.9; color: #444; border-top: 1px solid var(--ink); }
+html body .sub.sm .prose h2 { margin: 46px 0 12px; font-size: 21px; font-weight: 700; color: var(--ink); letter-spacing: -0.03em; }
+html body .sub.sm .prose ul { margin: 0; padding-left: 20px; }
+
+/* 디자인 고르기 판(CustomizePanel) */
+html body .sub.sm .czp { font-family: var(--kr); }
+html body .sub.sm .czp-head .eyebrow { color: var(--green); font: 600 13px var(--en); }
+
+@media (max-width: 900px) {
+  html body .sub.sm .sub-body { grid-template-columns: 1fr; }
+  html body .sub.sm .sub-side { position: static; }
+  html body .sub.sm .cf-sec { grid-template-columns: 1fr; gap: 18px; }
+  html body .sub.sm .cf-grid, html body .sub.sm .cmp { grid-template-columns: 1fr; }
+  html body .sub.sm .bd-table thead { display: none; }
+  html body .sub.sm .bd-table tr { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; padding: 18px 0; border-bottom: 1px solid #e3e3e3; }
+  html body .sub.sm .bd-table td { padding: 0; border: 0; }
+  html body .sub.sm .bd-table .t { grid-column: 1 / -1; }
+}
+
+/* ── 언어팩 (10-29 PM) ── 중국어(간체): 한자는 Noto Sans SC(--f-sc), 띄어쓰기가 없어 keep-all 이면 줄이 안 바뀜 → 글자 단위 줄바꿈 */
+html[lang="zh-Hans"] { --kr: "Pretendard Variable", Pretendard, var(--f-sc), "PingFang SC", "Microsoft YaHei", sans-serif; --en: "Satoshi", "Pretendard Variable", var(--f-sc), sans-serif; --font: "Satoshi", "Pretendard Variable", Pretendard, var(--f-sc), "PingFang SC", "Microsoft YaHei", sans-serif; }
+html[lang="zh-Hans"] body, html[lang="zh-Hans"] body * { word-break: normal !important; line-break: strict; }
+/* 영어: 단어가 길어 넘치면 끊기 */
+html[lang="en"] body * { overflow-wrap: break-word; }

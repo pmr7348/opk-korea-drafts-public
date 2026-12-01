@@ -1,0 +1,77 @@
+import type { Metadata } from "next";
+import { manufacturing } from "@/content/site";
+import { Closing, Img, PageHero, SectionHead, SubTabs } from "@/components/site/ui";
+import { brandTabs } from "@/components/site/brandTabs";
+
+export const metadata: Metadata = { title: "회사 | OPK" };
+
+const history = [
+  { year: "1996", text: "슬라이딩 도어 롤러 · 댐퍼 부품 회사로 설립" },
+  { year: "2026", text: "한국 법인 OPK 코리아 설립" },
+  { year: "2026", text: "파주 직영 쇼룸 준비" },
+];
+
+export default function CompanyPage() {
+  return (
+    <>
+      <PageHero
+        en="Since 1996"
+        crumbs={[{ label: "브랜드", href: "/brand" }, { label: "회사" }]}
+        eyebrow="Company"
+        title="1996년부터, 직접 만들어 온 회사"
+        lead="OPK는 연구 · 금형 · 가공 · 조립을 한곳에서 해 온 제조 회사입니다. OPK 코리아는 본사의 한국 법인으로, OPK 시스템을 한국에 소개합니다."
+      />
+      <SubTabs items={brandTabs} current="/brand/company" />
+
+      <section className="mhero" style={{ height: "min(64vh, 640px)" }} aria-label="OPK 본사 공장">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/media/de/hardware-poster.jpg" alt="OPK 본사 공장 전경" />
+      </section>
+      <p className="wrap" style={{ fontSize: 14, color: "var(--muted)", marginTop: 10 }}>공장 규모는 영상으로 소개할 예정입니다.</p>
+
+      <section className="sec-pad">
+        <div className="wrap">
+          <SectionHead eyebrow="How we make" title="한곳에서 만듭니다" />
+          <ul className="grid g4">
+            {manufacturing.map((s, i) => (
+              <li key={s.title} className="mcard">
+                <Img src={s.photo} alt={s.title} style={{ aspectRatio: "4 / 3" }} />
+                <p className="idx">{String(i + 1).padStart(2, "0")}</p>
+                <h3>{s.title}</h3>
+                <p className="how">{s.desc}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="sec-pad sec-grey">
+        <div className="wrap wrap-narrow" style={{ marginLeft: "auto", marginRight: "auto" }}>
+          <SectionHead eyebrow="History" title="걸어온 길" desc="확인된 연혁만 싣습니다. 나머지 연혁은 확인 후 추가합니다." />
+          <ol className="tl">
+            {history.map((h, i) => (
+              <li key={i} className={i === history.length - 1 ? "now" : ""}>
+                <p className="when">{h.year}</p>
+                <h3>{h.text}</h3>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section className="sec-pad">
+        <div className="wrap">
+          <SectionHead eyebrow="OPK Korea" title="OPK 코리아" />
+          <dl className="facts" style={{ maxWidth: 720 }}>
+            <div><dt>법인명</dt><dd>(주)오피케이코리아 <span className="tag-ga">확인 중</span></dd></div>
+            <div><dt>역할</dt><dd>OPK 본사의 한국 법인</dd></div>
+            <div><dt>쇼룸</dt><dd>파주 직영 쇼룸 (오픈 준비 중)</dd></div>
+            <div><dt>OPK DE</dt><dd>OPK 코리아를 통해서만 공급</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <Closing title="OPK가 만든 문을 직접 보세요" secondary={{ label: "OPK 이야기", href: "/brand" }} />
+    </>
+  );
+}

@@ -1,0 +1,150 @@
+/* ─────────────────────────────────────────────────────────────
+ * 서브페이지 v4 (2026-10-28) — 홈과 같은 잡지 편집 디자인. e.css 뒤에 불러와 v3 격자 블록(sub-g.css, sg-*)을 덮어쓴다.
+ * 머리(SubHead se-*) · 첫 사진(SubHero se-film)은 새 마크업, 나머지 블록은 마크업 그대로 모양만.
+ * 구간마다 「(01)」 번호(CSS counter), 큰 제목은 Satoshi/Pretendard 500, 숫자는 세리프 이탤릭, 한글 본문은 검정 문단, 버튼은 알약.
+ * ───────────────────────────────────────────────────────────── */
+html body .sub { counter-reset: sec; letter-spacing: -0.02em; }
+html body .sub :is(h1, h2, h3) { font-weight: 500; }
+.sub [data-rv]:not(.g-tt) { opacity: 0; transform: translateY(30px); transition: opacity 1s ease var(--d, 0s), transform 1.2s var(--e-ease) var(--d, 0s); }
+.sub [data-rv].in:not(.g-tt) { opacity: 1; transform: none; }
+
+/* 버튼 (Btn) — 네모 두 칸 대신 알약 */
+.sub .btn2 { height: 42px; border-radius: 999px; overflow: hidden; font-weight: 500; }
+.sub .btn2-t { padding: 0 6px 0 20px; }
+.sub .btn2-a { width: auto; padding-right: 18px; border: 0 !important; }
+.e-pill-w { background: #fff; border-color: #fff; color: var(--ink); }
+.e-pill-w:hover { background: transparent; color: #fff; }
+.e-pill-l { border-color: rgba(255, 255, 255, .7); color: #fff; }
+.e-pill-l:hover { background: #fff; color: var(--ink); }
+
+/* ── 머리 ── */
+.se-head { padding: clamp(20px, 3vh, 36px) var(--em) 0; }
+.se-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; flex-wrap: wrap; }
+.se-crumbs { display: flex; flex-wrap: wrap; font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: .02em; color: var(--mute); }
+.se-crumbs a + a::before { content: "/"; margin: 0 8px; color: #c4c4c4; }
+.se-crumbs a[aria-current] { color: var(--ink); }
+.se-tabs { list-style: none; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; max-width: 60%; }
+.se-tabs a { display: inline-flex; align-items: center; height: 30px; padding: 0 14px; border: 1px solid var(--ln); border-radius: 999px; font-size: 13px; font-weight: 500; transition: border-color .2s, background .2s, color .2s; }
+.se-tabs a:hover { border-color: var(--ink); }
+.se-tabs a[aria-current] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.se-word { margin-top: clamp(40px, 8vh, 100px); font-size: clamp(60px, 11vw, 230px); font-weight: 500; line-height: .95; letter-spacing: -0.06em; }
+.se-word .ser { font-size: 1.08em; letter-spacing: -0.03em; }
+.se-main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; margin-top: clamp(48px, 8vh, 96px); padding-left: 22vw; }
+html body .sub .se-h1 { font-size: clamp(26px, 2.5vw, 46px); font-weight: 600; line-height: 1.32; letter-spacing: -0.045em; word-break: keep-all; }
+.se-main-r { display: grid; gap: 24px; justify-items: start; padding-top: .3em; }
+.se-meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-top: clamp(56px, 9vh, 110px); border-top: 1px solid var(--ink); }
+.se-meta div { padding: 14px 20px 0 0; }
+.se-meta div + div { padding-left: 20px; border-left: 1px solid var(--ln); }
+.se-meta dt { font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: .02em; color: var(--mute); }
+.se-meta dd { margin-top: 10px; font-size: clamp(17px, 1.3vw, 22px); font-weight: 600; letter-spacing: -0.03em; word-break: keep-all; }
+@media (max-width: 900px) {
+  .se-tabs { justify-content: flex-start; max-width: none; }
+  .se-main { grid-template-columns: 1fr; padding-left: 0; }
+  .se-meta div + div { padding-left: 0; border-left: 0; }
+}
+
+/* ── 첫 사진: 화면 가득, 가운데서 열림 + 아주 큰 반전 영문 ── */
+html body .sub .se-film { position: relative; height: 100svh; margin: clamp(80px, 12vh, 140px) 0 0; overflow: hidden; background: #111; }
+.sub .se-film[data-rv] { opacity: 1; transform: none; }
+.se-film-in { position: absolute; inset: -8% 0; transform: translateY(var(--py, 0px)); clip-path: inset(10% 18%); transition: clip-path 1.5s var(--e-ease); }
+.se-film.in .se-film-in { clip-path: inset(0); }
+.se-film-in img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.se-film-t { position: absolute; left: var(--em); right: var(--em); bottom: 5vh; font-size: clamp(60px, 12vw, 250px); font-weight: 500; line-height: .86; letter-spacing: -0.06em; color: #fff; mix-blend-mode: difference; }
+.se-film-t .ser { font-size: 1.08em; }
+.se-film-c { position: absolute; left: var(--em); top: 22px; color: #fff; }
+.sg-photo { margin: clamp(64px, 10vh, 120px) var(--em) 0; }
+
+/* ── 구간 번호 (01) — 구간 제목 줄 · 왼쪽 제목 칸 앞에 자동으로 ── */
+.sg-sec-head::before, .sg-split-l::before { counter-increment: sec; content: "(" counter(sec, decimal-leading-zero) ") — Section"; display: block; grid-column: 1 / -1; margin-bottom: 18px; font-size: 13px; font-weight: 500; letter-spacing: .02em; text-transform: uppercase; }
+.sg-sec { padding-top: clamp(110px, 18vh, 210px); }
+html body .sub :is(.sg-sec-head h2, .sg-split-l h2) { font-size: clamp(32px, 3.5vw, 66px); font-weight: 600; line-height: 1.18; letter-spacing: -0.05em; }
+.sg-sec-head { margin-bottom: clamp(40px, 6vh, 72px); }
+.sg-sec-note { padding: 0 20px; font-size: 15px; font-weight: 500; line-height: 1.7; color: var(--ink); }
+
+/* 숫자 칸 — 세리프 이탤릭 숫자, 칸마다 한 계단씩 */
+.sg-stats ul { border-top: 0; align-items: start; }
+.sg-stats li { padding: 14px 20px 0 0; border-top: 1px solid var(--ink); }
+.sg-stats li:nth-child(2) { margin-top: clamp(30px, 4vw, 70px); }
+.sg-stats li:nth-child(3) { margin-top: clamp(60px, 8vw, 140px); }
+.sg-stats li:nth-child(4) { margin-top: clamp(90px, 12vw, 210px); }
+.sg-stat-l { font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: .02em; color: var(--mute); }
+.sg-stat-v { font-family: var(--serif); font-style: italic; font-size: clamp(60px, 6.6vw, 128px); letter-spacing: -0.03em; }
+.sg-stat-v.t { font-family: var(--font); font-style: normal; font-size: clamp(22px, 2vw, 36px); font-weight: 600; }
+.sg-stat-v small { font-family: var(--font); font-style: normal; font-size: 15px; font-weight: 600; }
+.sg-stat-s { font-size: 15px; font-weight: 500; color: var(--ink); }
+@media (max-width: 900px) { .sg-stats li:nth-child(n) { margin-top: 0; } .sg-stats li:nth-child(even) { margin-top: 32px; } }
+
+/* 왼쪽 제목 | 오른쪽 글 — 오른쪽 글은 검정 한글 문단 */
+.sg-split-l { top: calc(var(--hh) + 24px); }
+.sg-split-l figure { width: 62%; border-radius: 999px 999px 0 0; }
+html body .sub .sg-split-r > p { padding-left: 0; font-size: clamp(16px, 1.22vw, 21px); font-weight: 600; line-height: 1.85; color: var(--ink); letter-spacing: -0.025em; }
+.sg-split-r { padding-top: 2.6em; }
+
+/* 열고 닫는 줄 */
+.sg-box summary { padding: 22px 0; }
+html body .sub .sg-box h3 { font-size: clamp(19px, 1.5vw, 26px); font-weight: 500; letter-spacing: -0.035em; }
+.sg-box summary:hover h3 { color: var(--ink); font-style: italic; }
+.sg-box-body { padding: 0 0 24px; font-size: 16px; font-weight: 500; line-height: 1.85; color: var(--ink); }
+.sg-box dt { padding: 0; font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: .02em; color: var(--mute); }
+.sg-box dd { padding: 0 0 0 12px; font-size: 15.5px; font-weight: 500; color: var(--ink); }
+
+/* 카드 — 짝수 칸은 아래로, 3번째마다 아치 */
+.sg-cards { column-gap: clamp(12px, 1.4vw, 24px); }
+.sg-cards li { padding: 0; }
+.sg-cards li:nth-child(4n + 2), .sg-cards li:nth-child(4n + 4) { margin-top: clamp(40px, 6vw, 110px); }
+.sg-cards li:nth-child(3n + 2) figure { border-radius: 999px 999px 0 0; }
+.sg-card-k { margin-top: 14px; font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: .02em; }
+.sg-card-k span::before { content: "("; } .sg-card-k span::after { content: ")"; }
+html body .sub .sg-cards h3 { font-size: clamp(20px, 1.6vw, 28px); font-weight: 600; letter-spacing: -0.04em; }
+.sg-card-s { font-size: 14.5px; font-weight: 500; color: var(--ink); }
+.sg-cards a:hover .sg-card-k svg { color: var(--ink); }
+@media (max-width: 900px) { .sg-cards li:nth-child(n) { margin-top: 0; } .sg-cards li:nth-child(even) { margin-top: 40px; } }
+
+/* 사진 넷 · 둘 */
+.sg-grid4 { column-gap: clamp(12px, 1.4vw, 24px); }
+.sg-grid4 img:nth-child(2) { border-radius: 50%; aspect-ratio: 1; align-self: center; }
+.sg-grid4 img:nth-child(3) { border-radius: 999px 999px 0 0; }
+.sg-pair { column-gap: clamp(12px, 1.4vw, 24px); }
+.sg-cap { margin: 12px var(--em) 0; font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: .02em; color: var(--mute); }
+
+/* 이전 | 다음 — 아주 큰 글자 줄 */
+.sg-pager { margin-top: clamp(110px, 18vh, 210px); border-bottom: 1px solid var(--ink); }
+.sg-pager a { padding: 24px 0 30px; font-size: clamp(36px, 5vw, 96px); font-weight: 500; letter-spacing: -0.05em; line-height: 1; }
+.sg-pager span { font-size: 13px; font-weight: 500; letter-spacing: .02em; color: var(--ink); }
+.sg-pager a:hover { background: transparent; font-style: italic; }
+.sg-pager .next { align-items: flex-end; text-align: right; }
+
+/* 끝 사진 판 — 화면 끝까지, 큰 한글 제목 + 알약 */
+.sg-band-pane { right: 0; }
+.sg-band-pane::after { background: linear-gradient(180deg, rgba(10, 10, 10, .1), rgba(10, 10, 10, .58)); }
+.sg-band-txt { margin: 0 var(--em); }
+.sg-band-k { font-size: 13px; font-weight: 500; letter-spacing: .02em; text-transform: uppercase; }
+html body .sub .sg-band h2 { font-size: clamp(34px, 4vw, 76px); font-weight: 600; line-height: 1.15; letter-spacing: -0.05em; }
+.sg-band-r p { font-size: clamp(15px, 1.15vw, 19px); font-weight: 500; color: #fff; }
+
+/* 예전 부품 — 여백만 홈과 같게 */
+html body .sub .sub-body { margin: 0 var(--em); }
+
+/* 도어 목록 (components/c/DoorsList) — 칸 테두리 없이, 짝수 칸 아래로, 칩 · 꼬리표는 알약 */
+html body .sub .dl { padding-top: 18px; }
+html body .sub .dl-tabs button { font-weight: 500; font-size: clamp(26px, 2.4vw, 44px); letter-spacing: -0.045em; }
+html body .sub .dl-chips button { border-radius: 999px; height: 34px; font-size: 13.5px; }
+html body .sub .dl-grid { border: 0 !important; column-gap: clamp(12px, 1.4vw, 24px); row-gap: clamp(48px, 8vh, 96px); }
+html body .sub .dl-grid li { border: 0 !important; padding: 0 !important; background: none !important; }
+html body .sub .dl-grid li:nth-child(4n + 2), html body .sub .dl-grid li:nth-child(4n + 4) { margin-top: clamp(40px, 6vw, 110px); }
+html body .sub .dl-grid h3 { font-weight: 600; font-size: clamp(19px, 1.5vw, 26px); letter-spacing: -0.04em; }
+html body .sub .dl-grid li p { color: var(--ink); font-weight: 500; }
+html body .sub .sbx-badge { border-radius: 999px; padding: 4px 12px; font-size: 12px; }
+@media (max-width: 900px) { html body .sub .dl-grid li:nth-child(n) { margin-top: 0; } html body .sub .dl-grid li:nth-child(even) { margin-top: 40px; } }
+
+/* 신청서 (ConsultForm · PartnerForm) — 입력칸은 밑줄만, 칩은 알약 */
+.cf input[type="text"], .cf input[type="tel"], .cf input[type="email"], .cf input[type="date"], .cf select, .cf textarea { border: 0 !important; border-bottom: 1px solid var(--ink) !important; padding-left: 0 !important; background: transparent !important; font-weight: 500; }
+.cf textarea { border: 1px solid var(--ln) !important; padding: 16px !important; }
+html body .sub :is(.cf-chips span, .dl-chips button, .bd-cat) { border-radius: 999px !important; }
+html body .sub .cf-chips span { border: 1px solid var(--ln) !important; background: transparent !important; height: 42px !important; font-size: 15px !important; }
+html body .sub .cf-chips input:checked + span { background: var(--ink) !important; border-color: var(--ink) !important; color: #fff; }
+html body .sub .cf-sec h2, html body .sub .cf-sec h3 { font-weight: 600; letter-spacing: -0.04em; }
+
+/* 카드 사진 호버 — v2 초록 그라데이션 · 흑백 필터 끄기 (확대만 남김) */
+html body :is(.dl-grid, .sbx-cards) figure::after { display: none !important; }
+html body :is(.dl-grid li, .sbx-cards li):hover figure img { filter: none !important; }

@@ -1,0 +1,171 @@
+/*
+ * 11-11: OPK 이야기(/brand) 새 포맷 — 메인 부품 없이. 문이 열리는 첫 화면(BOpen) · 가로 연대기(BChron)
+ * · 네 겹 입체(RParts, home-r.css) · 두 갈래(bnx, home-r.css) · 끝 화면(be)
+ */
+.bs { background: #fff; color: #151715; overflow-x: clip; }
+
+/* ── 첫 화면: 문 두 짝이 열림 ── */
+.bo { position: relative; height: 260vh; --e: min(1, calc(var(--p, 0) * 1.6)); }
+.bo-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; background: #111; }
+.bo-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(calc(1.18 - var(--e) * .18)); }
+.bo-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 0, 0, .1), rgba(0, 0, 0, .45)); opacity: var(--e); }
+.bo-line { position: absolute; left: 0; right: 0; bottom: 14vh; text-align: center; color: #fff; padding: 0 20px; opacity: clamp(0, calc((var(--e) - .7) * 4), 1); transform: translateY(calc((1 - clamp(0, calc((var(--e) - .7) * 4), 1)) * 30px)); }
+.bo-line h1 { font-size: clamp(36px, 4.6vw, 84px); line-height: 1.12; letter-spacing: -0.05em; font-weight: 300; }
+.bo-line h1 span, .bo-line h1 b { display: block; }
+.bo-line h1 b { font-weight: 700; }
+.bo-line p { margin-top: 18px; font-size: 18px; opacity: .85; }
+.bo-door { position: absolute; top: 0; bottom: 0; width: 50.2%; background: #f5f4f1; display: flex; align-items: center; overflow: hidden; box-shadow: 0 0 60px rgba(0, 0, 0, .12); }
+.bo-door.l { left: 0; justify-content: flex-end; transform: translateX(calc(var(--e) * -100%)); border-right: 1px solid #dcdad3; }
+.bo-door.r { right: 0; justify-content: flex-start; transform: translateX(calc(var(--e) * 100%)); }
+.bo-door span { font-size: clamp(72px, 13vw, 260px); font-weight: 700; letter-spacing: -0.06em; line-height: 1; color: #151715; padding: 0 clamp(16px, 2vw, 40px); }
+.bo-door.r span { font-weight: 300; color: #6eb92b; }
+.bo-handle { position: absolute; top: 50%; width: 6px; height: 120px; margin-top: -60px; background: #151715; border-radius: 3px; }
+.bo-door.l .bo-handle { right: 18px; } .bo-door.r .bo-handle { left: 18px; }
+/* 처음 한 번 — 문이 살짝 열렸다 끝에서 천천히 닫힘 */
+.bo.ready .bo-door.l span, .bo.ready .bo-door.r span { animation: bo-in 1.2s cubic-bezier(.2, .75, .2, 1) both; }
+.bo.ready .bo-door.r span { animation-delay: .12s; }
+@keyframes bo-in { from { opacity: 0; transform: translateY(40px); } }
+.bo.ready .bo-door.l { animation: bo-peek-l 2.4s cubic-bezier(.45, 0, .2, 1) .9s both; }
+.bo.ready .bo-door.r { animation: bo-peek-r 2.4s cubic-bezier(.45, 0, .2, 1) .9s both; }
+@keyframes bo-peek-l { 0%, 100% { translate: 0 0; } 35% { translate: -7vw 0; } }
+@keyframes bo-peek-r { 0%, 100% { translate: 0 0; } 35% { translate: 7vw 0; } }
+.bo-cue { position: absolute; left: 50%; bottom: 5vh; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 10px; font-size: 16px; letter-spacing: .04em; color: #55595e; opacity: calc(1 - var(--e) * 4); z-index: 3; }
+.bo-cue i { width: 1px; height: 44px; background: linear-gradient(#151715 50%, transparent 50%) 0 0 / 1px 200%; animation: bo-cue 1.8s linear infinite; }
+@keyframes bo-cue { to { background-position: 0 -88px; } }
+
+/* ── 가로 연대기 ── */
+.bc { position: relative; background: #f5f4f1; }
+.bc-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.bc-track { position: absolute; top: 0; bottom: 0; left: 0; display: flex; align-items: center; gap: clamp(40px, 5vw, 96px); padding: 0 clamp(40px, 8vw, 160px) 0 clamp(20px, 6vw, 120px); will-change: transform; }
+.bc-intro { flex: 0 0 auto; width: clamp(340px, 34vw, 560px); }
+.bc-k { font-size: 14px; font-weight: 600; letter-spacing: .16em; color: #4a8a1a; }
+.bc-intro h2 { margin-top: 16px; font-size: clamp(44px, 5.2vw, 96px); line-height: 1.04; letter-spacing: -0.055em; font-weight: 300; }
+.bc-intro h2 span, .bc-intro h2 b { display: block; }
+.bc-intro h2 b { font-weight: 700; }
+.bc-d { margin-top: 24px; max-width: 420px; font-size: 18px; line-height: 1.75; color: #3d4247; word-break: keep-all; }
+.bc-hint { margin-top: 40px; display: flex; align-items: center; gap: 14px; font-size: 14px; letter-spacing: .2em; color: #8a8f94; }
+.bc-hint i { width: 80px; height: 1px; background: #151715; position: relative; overflow: hidden; }
+.bc-hint i::after { content: ""; position: absolute; inset: 0; background: #6eb92b; animation: bc-hint 1.8s cubic-bezier(.65, 0, .35, 1) infinite; }
+@keyframes bc-hint { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+.bc-card { position: relative; flex: 0 0 auto; width: clamp(300px, 27vw, 460px); transform: translateY(-4vh); }
+.bc-card.low { transform: translateY(8vh); }
+.bc-y { position: absolute; z-index: 0; left: -0.06em; top: -0.62em; font-size: clamp(110px, 12vw, 230px); font-weight: 700; letter-spacing: -0.06em; line-height: 1; color: transparent; -webkit-text-stroke: 1.2px #c9c7bf; pointer-events: none; transition: -webkit-text-stroke-color .6s, color .6s; }
+.bc-card.on .bc-y { -webkit-text-stroke-color: #6eb92b; }
+.bc-card figure { position: relative; z-index: 1; margin: 0; aspect-ratio: 4 / 5; overflow: hidden; background: #e6e4dd; clip-path: inset(18% 18% 18% 18%); transition: clip-path 1.1s cubic-bezier(.65, 0, .25, 1); }
+.bc-card.on figure { clip-path: inset(0 0 0 0); }
+.bc-card img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.2); transition: transform 1.6s cubic-bezier(.2, .75, .2, 1); }
+.bc-card.on img { transform: none; }
+.bc-txt { position: relative; z-index: 1; margin-top: 22px; opacity: 0; transform: translateY(20px); transition: opacity .8s ease .3s, transform .9s cubic-bezier(.2, .75, .2, 1) .3s; }
+.bc-card.on .bc-txt { opacity: 1; transform: none; }
+.bc-txt small { font-size: 14px; letter-spacing: .16em; color: #8a8f94; text-transform: uppercase; }
+.bc-txt h3 { margin-top: 6px; font-size: clamp(22px, 1.944vw, 30px); font-weight: 700; letter-spacing: -0.035em; }
+.bc-txt h3 em { font-style: normal; font-weight: 400; color: #6eb92b; margin-right: 6px; }
+.bc-txt p { margin-top: 10px; font-size: 18px; line-height: 1.7; color: #3d4247; word-break: keep-all; }
+/* 마지막 판 — 문 두 짝이 열리며 끝 */
+.bc-end { flex: 0 0 auto; width: clamp(420px, 44vw, 760px); display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; justify-items: center; text-align: center; }
+.bc-doors { position: relative; width: 100%; aspect-ratio: 16 / 10; background: #151715 url("/media/generated/history-showroom.webp") center / cover; overflow: hidden; }
+.bc-doors i { position: absolute; top: 0; bottom: 0; width: 50%; background: #fff; border: 1px solid #dcdad3; transition: transform 1.8s cubic-bezier(.45, 0, .1, 1) .2s; }
+.bc-doors i:first-child { left: 0; } .bc-doors i:nth-child(2) { right: 0; }
+.bc-end.on .bc-doors i:first-child { transform: translateX(-92%); }
+.bc-end.on .bc-doors i:nth-child(2) { transform: translateX(92%); }
+.bc-doors span { position: absolute; inset: auto 0 8% 0; color: #fff; font-size: clamp(28px, 3.333vw, 52px); font-weight: 300; letter-spacing: -0.03em; opacity: 0; transition: opacity 1s ease 1.4s; }
+.bc-end.on .bc-doors span { opacity: 1; }
+.bc-end-t { font-size: clamp(26px, 2.5vw, 42px); line-height: 1.3; letter-spacing: -0.04em; font-weight: 300; }
+.bc-end-t b { font-weight: 700; }
+/* 진행 막대 + 연도 눈금 */
+.bc-bar { position: absolute; left: clamp(20px, 6vw, 120px); right: clamp(20px, 6vw, 120px); bottom: 5vh; height: 1px; background: #d8d6cf; }
+.bc-fill { position: absolute; left: 0; top: 0; height: 1px; width: 100%; background: #151715; transform-origin: left; transform: scaleX(var(--p, 0)); }
+.bc-ticks { list-style: none; margin: 0; padding: 0; position: absolute; left: 0; right: 0; top: 12px; display: flex; justify-content: space-between; }
+.bc-ticks li { font-size: 14px; font-weight: 600; letter-spacing: .04em; color: #a7a9a6; transition: color .4s; }
+.bc-ticks li.on { color: #151715; }
+.bc-ticks li:last-child.on { color: #6eb92b; }
+
+/* ── 끝 화면 ── */
+.be { position: relative; height: 92svh; min-height: 560px; overflow: hidden; display: grid; place-items: center; text-align: center; color: #fff; }
+.be img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(.5); transform: scale(1.06); transition: transform 2s cubic-bezier(.2, .75, .2, 1); }
+.be.in img { transform: none; }
+.be-in { position: relative; padding: 0 20px; }
+.be-k { font-size: 14px; letter-spacing: .2em; opacity: .75; }
+.be h2 { margin-top: 18px; font-size: clamp(40px, 5.4vw, 104px); line-height: 1.05; letter-spacing: -0.055em; font-weight: 300; }
+.be h2 b { font-weight: 700; }
+.be p { margin-top: 20px; font-size: 18px; opacity: .85; }
+.be-acts { margin-top: 36px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.be-acts a { display: inline-flex; align-items: center; gap: 10px; height: 56px; padding: 0 28px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .8); color: #fff; font-size: 18px; font-weight: 600; transition: background .35s, color .35s, border-color .35s; }
+.be-acts a:first-child { background: #fff; color: #151715; }
+.be-acts a:hover { background: #6eb92b; border-color: #6eb92b; color: #fff; }
+
+@media (max-width: 900px) {
+  .bo { height: 200vh; }
+  .bc { height: auto !important; }
+  .bc-stage { position: relative; height: auto; overflow: visible; }
+  .bc-track { position: relative; flex-direction: column; align-items: stretch; padding: 80px 20px; gap: 64px; transform: none !important; }
+  .bc-intro, .bc-card, .bc-end { width: 100%; }
+  .bc-card, .bc-card.low { transform: none; }
+  .bc-card figure { clip-path: none; } .bc-card img { transform: none; } .bc-txt { opacity: 1; transform: none; }
+  .bc-bar { display: none; }
+  .bc-end .bc-doors i:first-child { transform: translateX(-92%); } .bc-end .bc-doors i:nth-child(2) { transform: translateX(92%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bo.ready .bo-door { animation: none !important; }
+  .bc-card figure { clip-path: none !important; } .bc-txt { opacity: 1 !important; transform: none !important; }
+}
+/* 큰 연도가 헤더 밑으로 올라가 잘리지 않게 — 필름을 헤더 아래 · 진행 막대 위 사이 가운데로 */
+@media (min-width: 901px) { .bc-track { top: calc(var(--hh) + 6vh); bottom: 10vh; } .bc-card { transform: translateY(-2vh); } .bc-card.low { transform: translateY(5vh); } }
+
+/* 11-11: 문 두 짝(OPK | STORY) 여는 연출은 뺌 — 첫 화면은 사진 + 한 문장 바로 */
+.bo { height: 100svh !important; --e: 1 !important; }
+.bo-door, .bo-cue { display: none !important; }
+.bo-line { opacity: 1 !important; transform: none !important; animation: bo-line-in 1.2s cubic-bezier(.2, .75, .2, 1) .2s both; }
+@keyframes bo-line-in { from { opacity: 0; transform: translateY(30px); } }
+.bo-img { transform: none !important; animation: bo-img-in 2.4s cubic-bezier(.2, .75, .2, 1) both; }
+@keyframes bo-img-in { from { transform: scale(1.08); } }
+
+/* 11-11: 연대기 마지막 판 — 다른 카드와 같은 비율(4:5) · 같은 폭, 문은 끝까지 열려 흰 테두리 안 남게 */
+.bc-end { width: clamp(300px, 27vw, 460px) !important; justify-items: start !important; text-align: left !important; gap: 22px !important; transform: translateY(-2vh); }
+.bc-doors { aspect-ratio: 4 / 5 !important; }
+.bc-end.on .bc-doors i:first-child { transform: translateX(-101%) !important; }
+.bc-end.on .bc-doors i:nth-child(2) { transform: translateX(101%) !important; }
+.bc-doors span { text-align: center; }
+.bc-end-t { font-size: clamp(22px, 1.944vw, 30px) !important; }
+/* 첫 화면 문장 — 세로 가운데 */
+.bo-line { top: 0 !important; bottom: 0 !important; display: grid; place-content: center; }
+/* 11-11: 연대기 외곽선 연도 — 사진보다 넓어 덜 정돈돼 보여 줄임 */
+.bc-y { font-size: clamp(80px, 7.6vw, 150px) !important; top: -0.56em !important; }
+/* 11-11: 끝 화면 큰 문장 행간 · 연대기 연도는 사진 가운데로 */
+.be h2 { line-height: 1.28 !important; }
+.bc-y { left: 50% !important; transform: translateX(-50%); white-space: nowrap; text-align: center; }
+
+/* 11-11: OPK 이야기 첫 화면 — 메인처럼 다음 구간(연대기)이 위로 덮으며 올라옴 (첫 화면은 제자리 고정, 점점 어두워짐) */
+.bo { position: sticky; top: 0; z-index: 0; }
+.bc { position: relative; z-index: 1; box-shadow: 0 -30px 60px rgba(0, 0, 0, .12); }
+/* 11-11: 큰 두 줄 제목 행간 넓게 (OPK 이야기 첫 화면 · 연대기 · 회사 · 끝까지 책임) */
+.bo-line h1, .bc-intro h2, .ch2-copy h1 { line-height: 1.3 !important; }
+.bo-line h1 b { margin-top: .08em; }
+
+/* 11-11 (2차): 첫 화면 → 연대기 「덮기」 — 메인과 같은 방식(내용은 가만히, 연대기 판의 윗선이 아래에서 위로 걷힘 · CoverFx).
+   첫 화면은 30svh 머문 뒤 85svh 동안 덮이고, 연대기는 그만큼 위로 겹쳐 시작 */
+@media (min-width: 901px) {
+  .bo { position: relative !important; top: auto !important; height: calc(100svh + 30svh + 85svh) !important; }
+  .bo-stage { position: sticky; top: 0; }
+  .bc[data-cover] { margin-top: calc(-100svh - 85svh); z-index: 2; box-shadow: none; pointer-events: none; }
+  .bc[data-cover] .bc-stage { clip-path: inset(100% 0 0 0); pointer-events: auto; background: #f5f4f1; }
+}
+@media (min-width: 901px) { .bc[data-cover] { background: transparent !important; } }
+
+/* 11-11: 브랜드 새 포맷 페이지 첫 화면 — 위 흰 헤더 띠 없이 투명 헤더가 사진 위에 겹쳐 시작 (메인과 같게) */
+.bs > :first-child { margin-top: calc(-1 * var(--hh)) !important; }
+.bs > .bs-w:first-child > :first-child { padding-top: calc(var(--hh) + 4vh); }
+
+/* 11-13: 연혁 가로 구간 — 전체 크기 한 단계 줄임 (제목 · 카드 · 사진 · 큰 연도 · 글) */
+@media (min-width: 901px) {
+  .bc-intro { width: clamp(300px, 28vw, 460px); }
+  .bc-intro h2 { font-size: clamp(36px, 4.444vw, 72px); }
+  .bc-d { font-size: 18px; max-width: 380px; }
+  .bc-hint { margin-top: 32px; }
+  .bc-track { gap: clamp(32px, 4vw, 76px); }
+  .bc-card, .bc-end { width: clamp(240px, 21vw, 360px) !important; }
+  .bc-y { font-size: clamp(64px, 6vw, 118px) !important; }
+  .bc-txt { margin-top: 18px; }
+  .bc-txt h3, .bc-end-t { font-size: clamp(19px, 1.528vw, 25px) !important; }
+  .bc-txt p { font-size: 16px; }
+}

@@ -1,0 +1,36 @@
+/* ─────────────────────────────────────────────────────────────
+ * 서브페이지 1px 칸 (2026-10-28). line-box.css 뒤에 불러온다.
+ * 머리(SubHead .mhd) = 큰 영문 + 두 줄 목록 → 검정 롤러 띠 → 큰 한글 제목 · ↗ 상담 신청.
+ * 블록(sub.tsx)은 회색 · 굵은 글씨 없이: 제목 500, 1px 검은 선, 정보 상자는 열고 닫는 줄, 카드 · 숫자는 1px 칸,
+ * 끝 띠(SubBand .mbd)는 홈 문 방식 카드 같은 1px 상자 줄. c.css · r-base.css 규칙을 이기려고 html body .sub 로 시작한다.
+ * ───────────────────────────────────────────────────────────── */
+html body .sub { letter-spacing: -0.02em; }
+html body .sub :is(h1, h2, h3) { font-weight: 500; }
+
+/* ── 구간 제목 · 머리줄 ── */
+html body .sub :is(.sbx-head h2, .sbx-split-l h2) { font-size: clamp(28px, 2.8vw, 48px); font-weight: 500; line-height: 1.2; letter-spacing: -0.045em; }
+html body .sub :is(.sbx-split, .sbx-cards, .sbx-stats) { background-image: none; border-top: 1px solid var(--ink); }
+
+/* 카드 — 1px 칸 격자: 사진 아래 선, 글은 안쪽 여백 */
+html body .sub :is(.sbx-cards, .dl-wrap) ul:not(.dl-chips) { gap: 0; border-top: 1px solid var(--ink); border-left: 1px solid var(--ink); }
+html body .sub :is(.sbx-cards, .dl-grid) > li, html body .sub .sbx-cards ul > li { border-right: 1px solid var(--ink); border-bottom: 1px solid var(--ink); padding-bottom: 20px; }
+html body .sub .dl-grid { gap: 0; border-top: 1px solid var(--ink); border-left: 1px solid var(--ink); }
+html body .sub :is(.sbx-cards, .dl-grid) figure { border-bottom: 1px solid var(--ink); }
+html body .sub :is(.sbx-cards, .dl-grid) :is(h3, li p) { padding: 0 clamp(14px, 1.2vw, 20px); }
+html body .sub :is(.sbx-cards, .dl-grid) h3 { margin-top: 18px; font-size: clamp(20px, 1.6vw, 26px); font-weight: 500; letter-spacing: -0.04em; }
+html body .sub :is(.sbx-cards, .dl-grid) li p { color: #444; }
+html body .sub :is(.sbx-cards, .dl-grid) li > a { display: block; }
+html body .sub :is(.sbx-cards, .dl-grid) li:has(> a) { transition: background-color .3s; }
+html body .sub :is(.sbx-cards, .dl-grid) li:has(> a):hover { background-color: color-mix(in srgb, var(--g) 22%, #fff); }
+html body .sub .sbx-badge { border-radius: 0; border: 1px solid var(--ink); font-weight: 400; }
+html body .sub .sbx-grid4 { gap: 0; border: 1px solid var(--ink); padding-bottom: 0; margin-bottom: clamp(40px, 6vh, 72px); }
+html body .sub .sbx-grid4 img + img { border-left: 1px solid var(--ink); }
+
+/* 도어 목록 보기 탭 */
+html body .sub .dl-tabs button { font-weight: 400; background-image: none; }
+html body .sub .dl-tabs button.on { border-bottom: 1px solid var(--ink); }
+html body .sub .dl-count { background-image: none; border-bottom: 1px solid var(--ink); }
+
+/* 신청서 옆 안내 · 알림 줄 */
+html body .sub :is(.sub-info, .sub-side .sub-info, .sub-notice) { background-image: none; border-top: 1px solid var(--ink); }
+html body .sub .sub-notice { border-bottom: 1px solid var(--ink); }

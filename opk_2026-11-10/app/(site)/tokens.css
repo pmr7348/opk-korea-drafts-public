@@ -1,0 +1,27 @@
+/* ── 11-19 QA 3차: UI 파운데이션 토큰 — 다솜 기준 (색 · 여백 · 누르는 영역)
+   색: 정리는 scripts/tokens/colormap.cjs (CSS 값 자체를 기준 색으로 바꿈). 새로 쓰는 곳은 아래 변수로.
+   여백: 구간 위아래 = --sec-y (1440 → 120 · 모바일 72), 제목 묶음 → 내용 = --head-gap (1440 → 48 · 모바일 32).
+   gak 페이지(.gk) 쪽 같은 규칙은 scripts/gk-doors/gkcss.cjs 손질 구간 ── */
+:root {
+  --c-ink: var(--opk-color-palette-gray-1000); --c-text: var(--opk-color-fg-neutral-muted); --c-text-2: var(--opk-color-palette-gray-800); --c-text-3: var(--opk-color-fg-neutral-muted); --c-mute: var(--opk-color-fg-neutral-muted); --c-faint: var(--opk-color-fg-disabled);
+  --c-bg: var(--opk-color-palette-gray-00); --c-beige: var(--opk-color-palette-gray-100); --c-beige-2: var(--opk-color-bg-neutral-weak); --c-gray: var(--opk-color-palette-gray-100); --c-green-soft: var(--opk-color-palette-green-100); --c-dark: var(--opk-color-palette-gray-1000);
+  --c-line: var(--opk-color-palette-gray-300); --c-line-2: var(--opk-color-stroke-neutral-weak);
+  --c-green: var(--opk-color-palette-green-500); --c-green-ink: var(--opk-color-palette-green-700); --c-green-light: var(--opk-color-palette-green-500); --c-error: var(--opk-color-palette-red-600);
+  --sec-y: clamp(72px, 8.333vw, 120px);
+  --head-gap: clamp(32px, 3.333vw, 48px);
+}
+
+/* 구간 위아래 여백 — 화면 높이(vh)마다 76~126px 로 달라지던 것을 화면 폭 기준 한 값으로 */
+html body :is(.ep-sec, .bp, .cc-sec, .cs2, .hdg, .enw, .eba, .ebr):not(#_):not(#__) { padding-top: var(--sec-y) !important; padding-bottom: var(--sec-y) !important; }
+
+/* 제목 묶음 → 내용 간격 — 28 · 42 · 51 · 59px 로 제각각이던 것 */
+html body :is(.ep-head, .bp-head, .cc-head, .cs2-head, .hdg-head, .enw-head, .eba-head):not(#_):not(#__) { margin-bottom: var(--head-gap) !important; }
+html body :is(.ep-head, .bp-head, .cc-head, .cs2-head, .hdg-head, .enw-head, .eba-head) + *:not(#_):not(#__) { margin-top: 0 !important; }
+html body .ep-proc-top > .ep-head:not(#_):not(#__) { margin-bottom: 0 !important; }
+html body .ep-proc-top + .ep-steps:not(#_):not(#__) { margin-top: var(--head-gap) !important; }
+
+/* 누르는 영역 — 모바일 글자 링크 · 작은 버튼 높이 22~31px → 보이지 않는 덧영역으로 44px 안팎 (모양 · 자리는 그대로) */
+@media (max-width: 900px) {
+  html body :is(.rw-link, .fc-tog, .dd-link, .ep-ask, .rst-link, .ct-more, .pp-cmp-link, .lb-cart-x, .bp-more, .sv-link, .rsc-more, .pp-text):not(#_) { position: relative; }
+  html body :is(.rw-link, .fc-tog, .dd-link, .ep-ask, .rst-link, .ct-more, .pp-cmp-link, .lb-cart-x, .bp-more, .sv-link, .rsc-more, .pp-text):not(#_)::after { content: ""; position: absolute; inset: -10px -6px; }
+}

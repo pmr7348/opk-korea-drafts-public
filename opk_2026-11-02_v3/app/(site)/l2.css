@@ -1,0 +1,26 @@
+/* ─────────────────────────────────────────────────────────────
+ * 10-29 오후 「모든 걸 선과 점으로」 — 원본 로고(끝이 둥근 선 + 초록 반원)가 디자인 언어. sub-e.css 뒤에 불러와 편집 디자인 결을 걷어낸다.
+ *  · 선: 1px(--ln) 또는 끝이 둥근 선. 점: 6px 검정 원 / 지금 · 강조 = 로고 초록 #6cbd45
+ *  · 글자: Satoshi 하나 — 작은 대문자 꼬리표(l-cap · l-label) + 중간 크기 제목(hl-h). 세리프 이탤릭 · 알약 · 글줄 안 사진은 끔
+ *  · 사진: 서브페이지 img 는 점 무늬 마스크(.sub img) — 올리면 점이 촘촘해지며 사진이 드러난다
+ * ───────────────────────────────────────────────────────────── */
+:root { --g: #6cbd45; --hh: 64px; }
+/* 사진 = 점 무늬. 올리면 점이 촘촘해지며 원래 사진이 드러난다 */
+html body .sub :is(.se-film-in, .sg-photo, .sg-cards figure, .sg-grid4, .sg-pair, .sg-split-l figure, .dl-grid figure, .sg-band-pane) img,
+html body .sub .sg-grid4 img {
+  filter: grayscale(1) contrast(1.25);
+  -webkit-mask-image: radial-gradient(circle, #000 42%, transparent 47%); mask-image: radial-gradient(circle, #000 42%, transparent 47%);
+  -webkit-mask-size: 7px 7px; mask-size: 7px 7px;
+  transition: -webkit-mask-size .8s var(--e-ease), mask-size .8s var(--e-ease), filter .8s ease;
+}
+html body .sub :is(.sg-cards a, .dl-grid a, .sg-grid4, .sg-split-l figure):hover img { -webkit-mask-size: 3px 3px; mask-size: 3px 3px; filter: none; }
+html body .sub :is(.sg-cards figure, .dl-grid figure, .sg-split-l figure, .sg-grid4 img) { border-radius: 0 !important; }
+html body .sub .sbx-badge { border-radius: 0; border: 0; background: none; padding: 0; font-size: 11px; letter-spacing: .14em; color: #fff; text-shadow: 0 0 6px rgba(0,0,0,.5); }
+html body .sub :is(.cf-chips span, .dl-chips button) { border-radius: 0 !important; border: 0 !important; border-bottom: 1px solid var(--ln) !important; background: none !important; height: 34px !important; padding: 0 2px !important; }
+html body .sub :is(.cf-chips input:checked + span, .dl-chips button.on) { background: none !important; color: var(--ink) !important; border-bottom-color: var(--g) !important; box-shadow: inset 0 -2px 0 var(--g); }
+/* 서브페이지 · 본문 바탕도 종이색 (예전 흰 바탕 규칙 덮기) */
+html body .c-main, html body .sub, html body .site-main { background: var(--paper) !important; }
+
+/* 10-29 v2: 로딩 화면 대신 첫 화면이 은은하게 떠오름 */
+.site-main { animation: site-in 1.6s cubic-bezier(.25, .1, .25, 1) both; }
+@media (prefers-reduced-motion: reduce) { .site-main { animation: none; } }

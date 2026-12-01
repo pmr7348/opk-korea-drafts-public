@@ -1,0 +1,220 @@
+/* 11-17 (3): 브랜드 › 끝까지 책임 — OPK MASTER 앱 서비스 소개 (실사 · 앱 화면 중심, 레퍼런스 see-for-yourself.com)
+   밝은 바탕 · 차분한 큰 글자 · 실사 사진 · 고정된 휴대폰 안에서 바뀌는 실제 앱 화면. 컴포넌트 = components/b/CareService.tsx */
+/* 11-18 dasom-v2 이식: gak 글자 단계(--fs-*)가 다솜 globals 에 없어 이 페이지 안에서만 정의 (gak globals.css 와 같은 값) */
+.sv-page { --fs-14: clamp(14px, 0.972vw, 15px); --fs-16: clamp(16px, 1.111vw, 17px); --fs-36: clamp(26px, 2.5vw, 39px); }
+.sv-page { --ink: var(--opk-color-palette-gray-1000); --g: var(--opk-color-palette-green-500); --gd: var(--opk-color-palette-green-700); --mut: var(--opk-color-fg-neutral-muted); --line: var(--opk-color-palette-gray-300); --gx: max(clamp(24px, 5vw, 96px), calc((100vw - 1600px) / 2)); background: #fff; color: var(--ink); }
+.sv-page > :last-child:not(.sub-rw) { padding-bottom: 0; }
+.sv-w { padding-left: var(--gx); padding-right: var(--gx); }
+.sv-eyebrow { margin: 0 0 18px; font-size: var(--fs-14); font-weight: 600; letter-spacing: 0; color: var(--gd); }
+.sv-h2 { margin: 0; font-size: var(--fs-36); font-weight: 600; line-height: 1.28; letter-spacing: -.035em; }
+.sv-btn { display: inline-flex; align-items: center; gap: 10px; height: 54px; padding: 0 26px; border-radius: 999px; background: var(--ink); color: #fff; font-size: var(--fs-16); font-weight: 600; transition: background .25s, transform .25s; }
+.sv-btn i { font-style: normal; transition: transform .25s; }
+.sv-btn:hover { background: var(--gd); }
+.sv-btn:hover i { transform: translateX(4px); }
+.sv-link { font-size: var(--fs-16); font-weight: 600; color: var(--ink); border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+.sv-fine { margin: 40px 0 0; font-size: var(--fs-14); color: var(--opk-color-fg-neutral-muted); }
+
+/* 실제 앱 화면을 담는 휴대폰 */
+.sv-phone { position: relative; aspect-ratio: 9 / 19.2; border-radius: 16% / 7.6%; background: #151715; box-shadow: inset 0 0 0 1.5px #333333, 0 40px 80px -20px rgba(21, 23, 21, .35), 0 12px 24px -12px rgba(21, 23, 21, .3); }
+.sv-scr { position: absolute; inset: 1.6% 3.6%; overflow: hidden; border-radius: 13.4% / 6.2%; background: #f5f5f5; }
+.sv-scr img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.sv-island { position: absolute; left: 50%; top: 2.6%; width: 30%; height: 3.4%; border-radius: 99px; background: #151715; transform: translateX(-50%); }
+
+/* ───────── 01 첫 화면 (고정 · 스크롤 진행 --p) ───────── */
+.sv-hero { --p: 0; --q: calc(clamp(0, (var(--p) - .26) / .44, 1) * 3); --c: calc(1 - clamp(0, (var(--p) - .72) / .2, 1)); position: relative; height: 420svh; background: #fff; }
+.sv-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.sv-hero-head { position: absolute; z-index: 3; left: 0; right: 0; top: calc(var(--hh) + 5.5svh); text-align: center; opacity: calc(1 - clamp(0, (var(--p) - .1) / .12, 1)); transform: translateY(calc(clamp(0, (var(--p) - .1) / .12, 1) * -60px)); }
+.sv-badge { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 22px; padding: 7px 14px 7px 10px; border: 1px solid var(--line); border-radius: 999px; font-size: var(--fs-14); font-weight: 600; color: var(--mut); }
+.sv-badge img { height: 18px; width: auto; }
+.sv-badge span::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 8px; border-radius: 50%; background: var(--g); vertical-align: 2px; box-shadow: 0 0 0 4px rgba(110, 185, 43, .18); }
+.sv-hero h1 { margin: 0; font-size: clamp(34px, 4vw, 66px); font-weight: 600; line-height: 1.2; letter-spacing: -.04em; }
+
+/* 단계 사진 타일 — 휴대폰이 올라오면 양옆으로 갈라지며 사라짐 */
+.sv-tiles { --a: clamp(0, (var(--p) - .05) / .2, 1); position: absolute; z-index: 1; left: 50%; top: 50%; display: flex; gap: 14px; margin: 0; padding: 0; list-style: none; transform: translateX(-50%); }
+.sv-tiles li { position: relative; flex: none; width: clamp(150px, 13.4vw, 236px); aspect-ratio: 3 / 4; overflow: hidden; border-radius: 14px; background: var(--opk-color-bg-neutral-weak); opacity: calc(1 - var(--a)); transform: translateX(calc((var(--i) - 2.5) * var(--a) * 90px)) translateY(calc(var(--a) * 40px)) scale(calc(1 - var(--a) * .08)); }
+.sv-tiles img { width: 100%; height: 100%; object-fit: cover; }
+.sv-tiles span { position: absolute; left: 12px; top: 12px; padding: 5px 11px; border-radius: 999px; background: var(--opk-glass-card-bg); font-size: var(--fs-14); font-weight: 600; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.sv-tiles em { font-style: normal; color: var(--gd); margin-right: 2px; }
+
+/* 휴대폰 뒤 우리 집 — 휴대폰 크기에서 화면 전체로 펼쳐짐 */
+.sv-room { position: absolute; z-index: 2; inset: 0; clip-path: inset(calc(var(--c) * 50%) calc(var(--c) * 50%) round calc(var(--c) * 40px)); }
+.sv-room img { width: 100%; height: 100%; object-fit: cover; transform: scale(calc(1 + var(--c) * .25)); }
+.sv-room::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(12, 14, 12, .55), transparent 55%), linear-gradient(transparent 55%, rgba(12, 14, 12, .45)); }
+
+/* 단계 문구 — 지금 보이는 화면과 맞는 줄이 진해짐 */
+.sv-hero-steps { position: absolute; z-index: 4; left: var(--gx); top: 50%; width: min(30vw, 400px); margin: 0; padding: 0; list-style: none; transform: translateY(-50%); opacity: calc(clamp(0, (var(--p) - .22) / .06, 1) - clamp(0, (var(--p) - .7) / .05, 1)); }
+.sv-hero-steps li { --d: max(var(--q) - var(--k) - 1, var(--k) + 1 - var(--q)); padding: 20px 0 20px 22px; border-left: 2px solid var(--line); opacity: calc(.28 + clamp(0, 1 - var(--d) * 1.4, 1) * .72); position: relative; }
+.sv-hero-steps li::before { content: ""; position: absolute; left: -2px; top: 0; bottom: 0; width: 2px; background: var(--g); transform-origin: top; transform: scaleY(clamp(0, 1 - var(--d) * 1.4, 1)); }
+.sv-hero-steps b { display: block; font-size: clamp(20px, 1.7vw, 28px); font-weight: 600; letter-spacing: -.03em; line-height: 1.3; }
+.sv-hero-steps span { display: block; margin-top: 6px; font-size: var(--fs-16); color: var(--mut); line-height: 1.55; }
+
+.sv-hero-phone { position: absolute; z-index: 5; left: 50%; top: 50%; width: clamp(230px, 17.5vw, 300px); transform: translate(-50%, calc(-46% + (1 - clamp(0, var(--p) / .2, 1)) * 72svh)) scale(calc(.86 + var(--c) * .14)); }
+.sv-hero-phone .sv-scr img:not(:first-child) { opacity: clamp(0, (var(--q) - var(--k) + .5) * 2.5, 1); }
+
+/* 마지막: 우리 집 위에 남는 한 줄 + 버튼 */
+.sv-hero-cta { position: absolute; z-index: 6; left: var(--gx); bottom: 9svh; opacity: clamp(0, (var(--p) - .86) / .08, 1); transform: translateY(calc((1 - clamp(0, (var(--p) - .86) / .08, 1)) * 24px)); }
+.sv-hero-cta::before { content: "2027년 상반기,\A 앱이 나오면 알려 드려요."; /* 11-19 B: 출시 전 앱을 지금 쓰는 것처럼 읽히던 문장 */ display: block; margin-bottom: 26px; white-space: pre; font-size: clamp(28px, 3vw, 50px); font-weight: 600; line-height: 1.25; letter-spacing: -.04em; color: #fff; }
+.sv-hero-cta .sv-btn { background: #fff; color: var(--ink); }
+.sv-hero-cta .sv-btn:hover { background: var(--g); color: #fff; }
+.sv-scroll { position: absolute; z-index: 3; left: 50%; bottom: 3svh; margin: 0; transform: translateX(-50%); font-size: var(--fs-14); color: var(--mut); opacity: calc(1 - clamp(0, var(--p) / .05, 1)); }
+.sv-scroll::after { content: ""; display: block; width: 1px; height: 26px; margin: 8px auto 0; background: linear-gradient(var(--mut), transparent); animation: sv-drop 1.8s ease-in-out infinite; }
+@keyframes sv-drop { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+
+/* ───────── 02 공감 문장 + 큰 사진 ───────── */
+.sv-state { --v: 0; --f: clamp(0, (var(--v) - .06) / .26, 1); position: relative; z-index: 2; padding: clamp(110px, 16vh, 190px) 0 0; background: #fff; }
+.sv-fill { max-width: 1180px; margin: 0; font-size: clamp(26px, 3.1vw, 52px); font-weight: 600; line-height: 1.36; letter-spacing: -.04em; }
+.sv-fill span { opacity: clamp(.14, (var(--f) - var(--t)) * 9 + .14, 1); transition: opacity .15s linear; }
+.sv-wide { position: relative; margin: clamp(64px, 10vh, 120px) 0 0; height: min(86svh, 56vw); overflow: hidden; }
+.sv-wide > img { width: 100%; height: 115%; object-fit: cover; transform: translateY(calc((var(--v) - .5) * -12%)); }
+.sv-float { position: absolute; right: var(--gx); bottom: clamp(24px, 5svh, 56px); display: grid; grid-template-columns: 1fr auto; gap: 6px 26px; align-items: end; width: min(420px, calc(100% - 48px)); padding: 24px 24px 24px 28px; border-radius: 18px; background: var(--opk-glass-card-bg); color: var(--ink); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 30px 60px -30px rgba(21, 23, 21, .4); transition: transform .3s; }
+.sv-float:hover { transform: translateY(-4px); }
+.sv-float > span { grid-column: 1; align-self: start; font-size: clamp(18px, 1.4vw, 22px); font-weight: 600; line-height: 1.4; letter-spacing: -.03em; }
+.sv-float > b { grid-column: 1; font-size: var(--fs-14); font-weight: 600; color: var(--gd); }
+.sv-float > b i { font-style: normal; }
+.sv-float-phone { grid-column: 2; grid-row: 1 / 3; width: 92px; box-shadow: 0 16px 30px -12px rgba(21, 23, 21, .4); }
+
+/* ───────── 03 세 가지 약속 + 숫자 ───────── */
+.sv-promise { position: relative; z-index: 2; padding: clamp(110px, 16vh, 190px) 0; background: #fff; }
+.sv-trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 1.6vw, 28px); margin: clamp(48px, 7vh, 80px) 0 0; padding: 0; list-style: none; }
+.sv-trio figure { margin: 0 0 22px; aspect-ratio: 4 / 4.4; overflow: hidden; border-radius: 16px; background: var(--opk-color-bg-neutral-weak); }
+.sv-trio img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s cubic-bezier(.2, .75, .2, 1); }
+.sv-trio li:hover img { transform: scale(1.04); }
+.sv-trio b { display: block; font-size: clamp(20px, 1.6vw, 26px); font-weight: 600; letter-spacing: -.03em; }
+.sv-trio p { margin: 10px 0 0; max-width: 30em; font-size: var(--fs-16); line-height: 1.65; color: var(--mut); }
+.sv-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: clamp(80px, 12vh, 140px) 0 0; padding: 0; list-style: none; border-top: 1px solid var(--ink); }
+.sv-stats li { padding: 26px clamp(12px, 1.6vw, 28px) 0 0; }
+.sv-stats li + li { padding-left: clamp(12px, 1.6vw, 28px); border-left: 1px solid var(--line); }
+.sv-stats b { display: block; font-size: clamp(56px, 6.4vw, 112px); font-weight: 500; line-height: 1; letter-spacing: -.05em; }
+.sv-stats em { margin-left: 4px; font-size: .32em; font-style: normal; font-weight: 600; letter-spacing: -.02em; color: var(--gd); }
+.sv-stats span { display: block; margin-top: 18px; font-size: var(--fs-16); font-weight: 600; }
+.sv-stats small { display: block; margin-top: 4px; font-size: var(--fs-14); color: var(--mut); }
+
+/* ───────── 04 어두운 장: 앱 따라가 보기 ───────── */
+.sv-steps { position: relative; z-index: 2; padding: clamp(110px, 16vh, 190px) 0; background: var(--opk-color-bg-neutral-inverted); color: var(--opk-color-fg-neutral-inverted); }
+.sv-steps .sv-eyebrow { color: var(--g); }
+.sv-list { margin: clamp(56px, 9vh, 110px) 0 0; padding: 0; list-style: none; }
+.sv-list li { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); align-items: center; gap: clamp(32px, 6vw, 120px); }
+.sv-list li + li { margin-top: clamp(64px, 11vh, 140px); }
+.sv-list li.r { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+.sv-list li.r figure { order: 2; }
+.sv-list figure { position: relative; margin: 0; aspect-ratio: 4 / 3.4; overflow: hidden; border-radius: 18px; background: var(--opk-color-bg-neutral-inverted); }
+.sv-list figure > img { width: 100%; height: 100%; object-fit: cover; }
+.sv-list li:nth-child(-n + 3) figure > img { object-position: 50% 40%; }
+.sv-mini { position: absolute; right: 7%; bottom: -12%; width: clamp(120px, 11vw, 190px); }
+.sv-list figure:has(.sv-mini) { overflow: visible; }
+.sv-list figure:has(.sv-mini) > img { border-radius: 18px; }
+.sv-list li > div > span { display: block; font-size: clamp(40px, 4vw, 64px); font-weight: 500; line-height: 1; letter-spacing: -.04em; color: var(--opk-color-fg-neutral-muted); }
+.sv-list li > div > span em { margin-left: 10px; vertical-align: .55em; font-size: var(--fs-14); font-style: normal; font-weight: 600; letter-spacing: 0; color: var(--g); }
+.sv-list b { display: block; margin-top: 22px; font-size: clamp(24px, 2.2vw, 36px); font-weight: 600; line-height: 1.3; letter-spacing: -.035em; }
+.sv-list p { margin: 14px 0 0; max-width: 30em; font-size: var(--fs-16); line-height: 1.7; color: var(--opk-color-fg-neutral-muted); }
+.sv-steps .sv-fine { color: var(--opk-color-fg-neutral-muted); }
+
+/* ───────── 05 기사님 ───────── */
+.sv-master { position: relative; z-index: 2; padding: clamp(110px, 16vh, 190px) 0; background: #f5f5f5; }
+.sv-mgrid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: center; gap: clamp(32px, 6vw, 110px); }
+.sv-mgrid figure { position: relative; margin: 0; aspect-ratio: 3 / 2.3; overflow: hidden; border-radius: 18px; }
+.sv-mgrid figure > img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; }
+.sv-mcard { position: absolute; left: clamp(16px, 2vw, 28px); bottom: clamp(16px, 2vw, 28px); display: flex; align-items: center; gap: 14px; padding: 14px 20px 14px 14px; border-radius: 16px; background: var(--opk-glass-card-bg); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 20px 40px -20px rgba(21, 23, 21, .45); }
+.sv-face { flex: none; width: 46px; height: 46px; border-radius: 50%; background: url("/media/care/p-master.webp") 30% 22% / 520% auto no-repeat; }
+.sv-mcard b { display: block; font-size: var(--fs-16); font-weight: 600; }
+.sv-mcard b em { margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: #eef5e7; font-size: 12px; font-style: normal; color: var(--gd); vertical-align: 1px; }
+.sv-mcard small { display: block; margin-top: 3px; font-size: 13px; color: var(--mut); }
+.sv-mtext ul { margin: clamp(32px, 5vh, 48px) 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.sv-mtext li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.sv-mtext li b { font-size: var(--fs-16); font-weight: 600; }
+.sv-mtext li span { font-size: var(--fs-16); line-height: 1.6; color: var(--mut); }
+
+/* ───────── 마무리: 사진 콜라주 ───────── */
+.sv-end { --v: 0; position: relative; z-index: 2; min-height: 130svh; display: grid; place-items: center; padding: 18svh var(--gx); overflow: hidden; background: #fff; }
+.sv-collage img { position: absolute; object-fit: cover; border-radius: 12px; transform: translateY(calc((.5 - var(--v)) * var(--sp) * 1px)); }
+.sv-collage .a { --sp: 260; left: var(--gx); top: 12%; width: clamp(180px, 22vw, 380px); aspect-ratio: 4 / 3; }
+.sv-collage .b { --sp: 140; left: calc(var(--gx) + 6vw); bottom: 10%; width: clamp(130px, 14vw, 250px); aspect-ratio: 4 / 5; }
+.sv-collage .c { --sp: 380; left: 30%; top: 5%; width: clamp(110px, 11vw, 190px); aspect-ratio: 1; }
+.sv-collage .d { --sp: 200; right: var(--gx); top: 9%; width: clamp(170px, 20vw, 350px); aspect-ratio: 3 / 2; }
+.sv-collage .e { --sp: 320; right: 27%; bottom: 6%; width: clamp(120px, 12vw, 210px); aspect-ratio: 1; }
+.sv-collage .f { --sp: 160; right: calc(var(--gx) + 3vw); bottom: 14%; width: clamp(170px, 21vw, 370px); aspect-ratio: 4 / 3; }
+.sv-end-in { position: relative; z-index: 1; max-width: 560px; text-align: center; }
+.sv-end-logo { height: 26px; width: auto; margin: 0 auto 28px; }
+.sv-end h2 { margin: 0; font-size: clamp(34px, 4vw, 66px); font-weight: 600; line-height: 1.2; letter-spacing: -.04em; }
+.sv-end p { margin: 22px auto 0; max-width: 28em; font-size: var(--fs-16); line-height: 1.7; color: var(--mut); }
+.sv-end-cta { display: flex; justify-content: center; align-items: center; gap: 24px; margin-top: 36px; }
+.sv-end .sv-btn { background: var(--g); }
+.sv-end .sv-btn:hover { background: var(--gd); }
+
+/* 보증서 · 질문 사이 바탕 */
+.sv-page .bs-w { background: #fff; }
+
+/* 등장 */
+.sv-page [data-rv] { opacity: 0; transform: translateY(36px); transition: opacity 1s ease, transform 1.1s cubic-bezier(.2, .75, .2, 1); transition-delay: var(--d, 0s); }
+.sv-page [data-rv].in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .sv-page [data-rv] { opacity: 1; transform: none; } }
+
+/* ───────── 모바일 ───────── */
+@media (max-width: 900px) {
+  .sv-hero { height: 380svh; }
+  .sv-hero-head { top: calc(var(--hh) + 4svh); padding: 0 var(--gx); }
+  .sv-hero h1 { font-size: clamp(27px, 7.4vw, 40px); }
+  .sv-badge { margin-bottom: 16px; }
+  .sv-tiles { top: 46%; gap: 10px; }
+  .sv-tiles li { width: 38vw; }
+  .sv-hero-steps { left: var(--gx); right: var(--gx); top: calc(var(--hh) + 3svh); width: auto; height: 96px; transform: none; }
+  .sv-hero-steps li { position: absolute; inset: 0 auto auto 0; padding: 0; border: 0; opacity: clamp(0, 1 - var(--d) * 2, 1); }
+  .sv-hero-steps li::before { display: none; }
+  .sv-hero-steps b { font-size: 22px; }
+  .sv-hero-steps span { font-size: 14px; }
+  .sv-hero-phone { width: 196px; top: 58%; }
+  .sv-hero-cta { right: var(--gx); bottom: 6svh; }
+  .sv-hero-cta::before { font-size: 26px; }
+  .sv-wide { height: 70svh; }
+  .sv-float { right: 16px; left: 16px; width: auto; bottom: 16px; padding: 18px; }
+  .sv-float-phone { width: 64px; }
+  .sv-trio { grid-template-columns: 1fr; gap: 44px; }
+  .sv-stats { grid-template-columns: 1fr 1fr; }
+  .sv-stats li:nth-child(3) { padding-left: 0; border-left: 0; }
+  .sv-stats li:nth-child(n + 3) { margin-top: 32px; border-top: 1px solid var(--line); }
+  .sv-list li, .sv-list li.r { grid-template-columns: 1fr; gap: 28px; }
+  .sv-list li.r figure { order: 0; }
+  .sv-list li + li { margin-top: 72px; }
+  .sv-mini { width: 112px; bottom: -8%; }
+  .sv-list figure:has(.sv-mini) { margin-bottom: 20px; }
+  .sv-mgrid { grid-template-columns: 1fr; }
+  .sv-mtext li { grid-template-columns: 1fr; gap: 4px; }
+  .sv-end { min-height: 0; padding: calc(44vw + 72px) var(--gx) 14svh; }
+  .sv-collage img { transform: none; }
+  .sv-collage .b, .sv-collage .c, .sv-collage .e, .sv-collage .f { display: none; }
+  .sv-collage .a { top: 32px; width: 46vw; } .sv-collage .d { top: 64px; width: 40vw; }
+  .sv-collage .b { bottom: 4%; width: 30vw; } .sv-collage .f { bottom: 7%; width: 46vw; }
+  .sv-end-cta { flex-direction: column; gap: 18px; }
+  .sv-end-in { padding-bottom: 12svh; }
+}
+
+/* 11-17: 사이트 공통 — 사진 썸네일 · 사진 카드는 직각 (둥근 건 버튼 · 칩 · 입력칸 · 휴대폰 목업만) */
+.sv-trio figure, .sv-list figure, .sv-list figure:has(.sv-mini) > img, .sv-mgrid figure, .sv-collage img, .sv-tiles li { border-radius: 0 !important; }
+
+/* 11-18: 배지(앱 출시 준비 중)는 사이트 태그 크기 13px 로 통일 */
+.sv-page .sv-badge { font-size: 13px; }
+/* 11-18: 첫 화면 사진 위 단계 표지(01 가격 …)도 사이트 태그 크기 13px */
+.sv-page .sv-tiles span { font-size: 13px; }
+/* ── 11-19: 끝까지 책임 — 사이트 디자인 시스템에 맞춤 ──────────────────────────
+   제목: 첫 화면 · 끝 = 서브 첫 화면 제목(1440 에서 48 · 400 · -0.02em · 1.3), 구간 제목 = 40 · 400 (모바일 28)
+   라벨 → 제목 8px · 제목 → 설명 16px (c.css 공통 라벨 규칙) · 버튼 48px 알약(검정 채움 · 사진 위 흰색) · 이동 링크 = 밑줄 + 화살표
+   모서리: 버튼 · 배지만 둥글게, 카드(떠 있는 안내 · 마스터 카드)는 직각 */
+html body .sv-page .sv-hero h1:not(#_), html body .sv-page .sv-end h2:not(#_) { font-size: clamp(32px, 3.333vw, 56px) !important; font-weight: 400 !important; line-height: 1.3 !important; letter-spacing: -0.02em !important; }
+html body .sv-page .sv-h2:not(#_) { font-size: clamp(28px, 2.778vw, 48px) !important; font-weight: 400 !important; line-height: 1.3 !important; letter-spacing: -0.02em !important; }
+html body .sv-page .sv-h2:not(#_) :is(b, strong) { font-weight: 600; }
+html body .sv-page .sv-eyebrow + .sv-h2:not(#_) { margin-top: 8px !important; }
+html body .sv-page .sv-h2 + p:not(#_) { margin-top: 16px !important; }
+html body .sv-page .sv-btn:not(#_) { height: 48px; padding: 0 24px; font-size: 16px; font-weight: 600; }
+html body .sv-page .sv-end .sv-btn:not(#_) { background: var(--opk-color-bg-neutral-inverted); }
+html body .sv-page .sv-end .sv-btn:not(#_):hover { background: var(--opk-color-palette-green-700); }
+html body .sv-page .sv-link:not(#_) { display: inline-flex; align-items: center; gap: 8px; padding-bottom: 4px; transition: color .25s; }
+html body .sv-page .sv-link:not(#_):hover { color: var(--opk-color-palette-green-700); }
+html body .sv-page :is(.sv-float, .sv-mcard):not(#_) { border-radius: 0; }
+@media (max-width: 760px) { html body .sv-page .sv-h2:not(#_) { font-size: 28px !important; } html body .sv-page :is(.sv-hero h1, .sv-end h2):not(#_) { font-size: 32px !important; } }
+
+
+/* 11-20 QA(2단계 D): 휴대폰 첫 화면 고정 연출 끝 — 휴대폰 그림이 출시 알림 제목 「2027년 상반기, 앱이 나오면 알려 드려요.」와 버튼 위를 덮던 것
+   → 760 이하에서 알림 글이 나타나는 구간(--p .8 → .88)에 맞춰 휴대폰을 위로 올리고 조금 작게. 연출(올라옴 · 화면 바뀜)은 그대로 */
+@media (max-width: 760px) {
+  html body .sv-page .sv-hero-phone:not(#a1):not(#a2):not(#a3) { transform: translate(-50%, calc(-46% + (1 - clamp(0, var(--p) / .2, 1)) * 72svh - clamp(0, (var(--p) - .8) / .08, 1) * 24svh)) scale(calc((.86 + var(--c) * .14) * (1 - clamp(0, (var(--p) - .8) / .08, 1) * .22))) !important; }
+}

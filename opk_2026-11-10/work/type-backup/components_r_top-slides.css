@@ -1,0 +1,121 @@
+/* 11-10 합치기: opk_2026-10-26 메인 풀페이지(components/home.css)를 .ts 안으로 옮긴 것 — frame 홈 위 첫 3장 */
+
+.ts {
+  --ts-edge: clamp(20px, 2.2vw, 44px);
+  --ts-ease: cubic-bezier(0.77, 0, 0.18, 1);
+  position: relative; height: 100vh; height: 100dvh; overflow: hidden; background: #111; color: #fff;
+  margin-top: calc(var(--hh, 84px) * -1); /* .c-main 의 헤더 자리만큼 위로 — 화면 맨 위부터 */
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+.ts a { color: inherit; text-decoration: none; }
+.ts ul { list-style: none; margin: 0; padding: 0; }
+.ts p { margin: 0; }
+.ts button { background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; }
+
+/* 슬라이드가 화면에 있는 동안 frame 헤더 숨김 */
+html.ts-on .ch { opacity: 0; pointer-events: none; transform: translateY(-100%); }
+.ch { transition: box-shadow .3s, opacity .4s, transform .5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+
+/* ── track ── */
+.ts-track { position: absolute; inset: 0; transition: transform 1s var(--ts-ease); will-change: transform; }
+
+/* ── slide ── */
+.ts-sec { position: relative; height: 100%; overflow: hidden; background: #222; }
+.ts-bg { position: absolute; inset: 0; }
+.ts-bg img, .ts-bg video { display: block; width: 100%; height: 100%; object-fit: cover; transform: scale(1.08); transition: transform 7s cubic-bezier(0.2, 0.6, 0.2, 1); }
+.ts-sec.is-active .ts-bg img, .ts-sec.is-active .ts-bg video { transform: scale(1); }
+.ts-shade { position: absolute; inset: 0; background:
+  linear-gradient(180deg, rgba(0,0,0,.42) 0%, rgba(0,0,0,.08) 32%, rgba(0,0,0,0) 50%, rgba(0,0,0,.18) 68%, rgba(0,0,0,.62) 100%),
+  linear-gradient(90deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 55%); }
+
+.ts-inner { position: relative; z-index: 2; height: 100%; width: calc(100% - var(--ts-edge) * 2); margin: 0 auto; display: flex; flex-direction: column; justify-content: flex-end; padding: clamp(84px, 10vh, 112px) 0 clamp(56px, 9vh, 96px); box-sizing: border-box; }
+
+.ts-eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .2em; color: rgba(255,255,255,.75); margin-bottom: 14px !important; }
+.ts-title { font-size: clamp(30px, 2.5vw, 46px); font-weight: 700; line-height: 1.3; letter-spacing: -0.025em; }
+.ts-desc { margin-top: 16px !important; font-size: clamp(17px, 1.05vw, 20px); line-height: 1.6; color: rgba(255,255,255,.88); }
+.ts-cta { display: inline-flex; align-items: center; gap: 10px; margin-top: 28px; height: 52px; padding: 0 22px 0 26px; border: 1px solid rgba(255,255,255,.7); border-radius: 999px; font-size: 17px; font-weight: 600; transition: background .25s, color .25s, border-color .25s; }
+.ts-cta:hover { background: #fff; color: #111 !important; border-color: #fff; }
+.ts-cta svg { transition: transform .25s; }
+.ts-cta:hover svg { transform: translateX(3px); }
+
+.ts-staged { position: absolute; z-index: 3; left: 24px; bottom: 20px; font-size: 12px; color: rgba(255,255,255,.7); letter-spacing: .02em; }
+
+/* 등장 */
+.ts-anim { opacity: 0; transform: translateY(26px); transition: opacity .9s ease, transform 1s cubic-bezier(0.2, 0.7, 0.2, 1); transition-delay: 0s; }
+.ts-sec.is-active .ts-anim { opacity: 1; transform: none; transition-delay: calc(var(--d, 0s) + .25s); }
+
+/* ── 1026 큰 로고 헤더 (이 구간 안에 고정) ── */
+.ts-hh { position: absolute; z-index: 20; inset: 0 0 auto 0; pointer-events: none; color: #fff; padding-top: env(safe-area-inset-top, 0px); }
+.ts-hh-in { width: calc(100% - var(--ts-edge) * 2); margin: 0 auto; padding-top: clamp(84px, 10vh, 124px); }
+.ts-hh-logo { line-height: 0; }
+.ts-hh-logo a, .ts-hh-links a, .ts-hh-utils a, .ts-hh-utils button { pointer-events: auto; }
+.ts-hh-logo img { height: clamp(56px, 8.4vh, 108px); width: auto; filter: drop-shadow(0 2px 14px rgba(0,0,0,.18)); }
+.ts-hh-links { display: flex; align-items: center; margin-top: clamp(22px, 3.4vh, 38px) !important; font-size: clamp(18px, 1.2vw, 21px); font-weight: 700; text-shadow: 0 1px 10px rgba(0,0,0,.18); }
+.ts-hh-links li { display: flex; align-items: center; }
+.ts-hh-links li + li::before { content: ""; width: 1px; height: 14px; background: rgba(255,255,255,.6); margin: 0 16px; }
+.ts-hh-links a { position: relative; padding: 4px 0; }
+.ts-hh-links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1.5px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .35s ease; }
+.ts-hh-links a:hover::after, .ts-hh-links a:focus-visible::after { transform: scaleX(1); }
+.ts-hh-utils { position: absolute; top: calc(12px + env(safe-area-inset-top, 0px)); right: var(--ts-edge); display: flex; gap: 8px; }
+.ts-hh-utils a, .ts-hh-utils button { position: relative; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; color: #fff; transition: background .2s; }
+.ts-hh-utils a:hover, .ts-hh-utils button:hover { background: rgba(255,255,255,.14); }
+
+.ts-tip { position: absolute; top: calc(100% + 4px); left: 50%; transform: translate(-50%, -4px); white-space: nowrap; font-size: 13px; font-weight: 600; padding: 5px 9px; border-radius: 6px; background: rgba(17,17,17,.85); color: #fff; opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; }
+.ts-hh-utils a:hover .ts-tip, .ts-hh-utils button:hover .ts-tip, .ts-hh-utils a:focus-visible .ts-tip { opacity: 1; transform: translate(-50%, 0); }
+
+/* ── dots ── */
+.ts-dots { position: absolute; z-index: 20; right: 30px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.ts-dots button { position: relative; width: 14px; height: 14px; display: grid; place-items: center; }
+.ts-dots button::before { content: ""; width: 4px; height: 4px; border-radius: 4px; background: rgba(255,255,255,.55); transition: height .4s var(--ts-ease), background .3s; }
+.ts-dots button.on { height: 30px; }
+.ts-dots button.on::before { height: 24px; width: 3px; background: #fff; }
+.ts-dots .ts-tip { top: 50%; left: auto; right: calc(100% + 8px); transform: translate(4px, -50%); }
+.ts-dots button:hover .ts-tip { opacity: 1; transform: translate(0, -50%); }
+
+/* ── scroll hint ── */
+.ts-hint { position: absolute; z-index: 15; left: 50%; bottom: 26px; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 11px; letter-spacing: .24em; font-weight: 600; color: rgba(255,255,255,.8) !important; }
+.ts-hint i { width: 1px; height: 34px; background: linear-gradient(rgba(255,255,255,.9), rgba(255,255,255,0)); animation: ts-drip 1.8s ease-in-out infinite; transform-origin: top; }
+@keyframes ts-drip { 0% { transform: scaleY(0); } 50% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
+
+@media (max-width: 720px) {
+  .ts-inner { width: calc(100% - 40px); padding: 92px 0 150px; }
+  .ts-desc br { display: none; }
+  .ts-cta { height: 48px; font-size: 16px; margin-top: 22px; }
+  .ts-dots { right: 10px; }
+  .ts-staged { left: 20px; bottom: 76px; }
+  .ts-hint { display: none; }
+  .ts-hh-in { width: calc(100% - 40px); padding-top: 72px; }
+  .ts-hh-logo img { height: 44px; }
+  .ts-hh-links { margin-top: 16px !important; font-size: 17px; }
+  .ts-hh-links li + li::before { margin: 0 12px; }
+  .ts-hh-utils { right: 12px; top: calc(8px + env(safe-area-inset-top, 0px)); gap: 0; }
+  .ts-hide-m { display: none; }
+  .ts-tip { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ts-track, .ts-bg img, .ts-bg video, .ts-anim { transition: none !important; }
+}
+
+/* 11-10: 슬라이드 헤더 메뉴 — 올리면 하위 페이지 흰 상자 */
+.ts-hh-g { position: relative; }
+.ts-drop { position: absolute; left: 50%; top: 100%; z-index: 30; padding-top: 14px; transform: translate(-50%, 6px); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .25s ease, transform .3s cubic-bezier(.2, .75, .2, 1), visibility 0s .3s; }
+.ts-hh-g:hover .ts-drop, .ts-hh-g:focus-within .ts-drop { opacity: 1; visibility: visible; pointer-events: auto; transform: translate(-50%, 0); transition: opacity .25s ease, transform .3s cubic-bezier(.2, .75, .2, 1); }
+.ts-drop ul { display: block !important; min-width: 180px; padding: 16px 0 !important; background: #fff; box-shadow: 0 10px 30px rgba(0, 0, 0, .14); text-shadow: none; }
+.ts-drop li { display: block !important; }
+.ts-drop li::before { display: none !important; }
+.ts-drop a { display: block; padding: 9px 26px !important; color: #151715 !important; font-size: 16px; font-weight: 500; text-align: center; white-space: nowrap; pointer-events: auto; transition: color .2s; }
+.ts-drop a::after { display: none !important; }
+.ts-drop a:hover { color: #4a8a1a !important; }
+@media (max-width: 720px) { .ts-drop { display: none; } }
+/* 11-10: 하위 메뉴 상자 — 화면 왼쪽 밖으로 잘리지 않게 메뉴 글자 왼쪽에 맞춤 */
+.ts-drop { left: -26px; transform: translateY(6px); }
+.ts-hh-g:hover .ts-drop, .ts-hh-g:focus-within .ts-drop { transform: none; }
+.ts-drop a { text-align: left; }
+/* 11-10: 브랜드 · 쇼룸 하위 상자도 도어처럼 메뉴 글자 왼쪽 기준 (앞의 구분선 1px + 좌우 16px 만큼 밀기) */
+.ts-hh-g + .ts-hh-g .ts-drop { left: calc(33px - 26px); }
+/* 11-10: 슬라이드 왼쪽 여백 넓힘 (로고 · 메뉴 · 글 모두) */
+.ts { --ts-edge: clamp(28px, 4.4vw, 88px); }
+@media (max-width: 720px) { .ts-inner, .ts-hh-in { width: calc(100% - 56px); } }
+/* 11-10: 슬라이드 글 아래 여백 넓힘 */
+.ts-inner { padding-bottom: clamp(88px, 14vh, 150px); }

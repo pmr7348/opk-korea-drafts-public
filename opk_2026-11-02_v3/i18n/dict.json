@@ -1,0 +1,2542 @@
+{
+ " · 바꿈": {
+  "en": " · changed",
+  "zh": " · 已更改"
+ },
+ "(이하 「회사」)는 상담 신청 · 파트너 문의를 처리하기 위해 아래와 같이 개인정보를 수집 · 이용합니다.": {
+  "en": "(the “Company”) collects and uses personal information as set out below to process consultation requests and partner inquiries.",
+  "zh": "（以下简称「公司」）为处理咨询申请及合作咨询，按以下方式收集和使用个人信息。"
+ },
+ "(주)오피케이코리아": {
+  "en": "OPK Korea Co., Ltd.",
+  "zh": "OPK Korea株式会社"
+ },
+ "*1996*년부터": {
+  "en": "Since *1996*",
+  "zh": "始于*1996*年"
+ },
+ "*가운데서* 갈라지는": {
+  "en": "Parts *in the middle*",
+  "zh": "从*中间*分开"
+ },
+ "*겹쳐* 열리는": {
+  "en": "Opens by *overlapping*",
+  "zh": "*重叠*开启"
+ },
+ "*벽 속*으로 숨는": {
+  "en": "Hides *into the wall*",
+  "zh": "藏进*墙内*"
+ },
+ "*엇갈려* 지나가는": {
+  "en": "Panels *glide past* each other",
+  "zh": "*交错*滑过"
+ },
+ "*직접* 만든 부품": {
+  "en": "Parts we make *ourselves*",
+  "zh": "*自主*制造的零件"
+ },
+ "*천장*에 매달린": {
+  "en": "Hung from the *ceiling*",
+  "zh": "悬挂于*顶部*"
+ },
+ "*천천히* 닫히는": {
+  "en": "Closes *slowly*",
+  "zh": "*缓缓*关闭"
+ },
+ "*한 축*으로 도는": {
+  "en": "Turns on *one axis*",
+  "zh": "绕*一轴*旋转"
+ },
+ "01 업체 정보 확인": {
+  "en": "01 Business verification",
+  "zh": "01 确认企业信息"
+ },
+ "02 자료 · 샘플 박스 발송": {
+  "en": "02 Materials · sample box shipped",
+  "zh": "02 寄送资料 · 样品箱"
+ },
+ "03 사양 · 수량 상담": {
+  "en": "03 Specs · quantity consultation",
+  "zh": "03 规格 · 数量咨询"
+ },
+ "1. 수집 항목": {
+  "en": "1. Items collected",
+  "zh": "1. 收集项目"
+ },
+ "1996년부터,": {
+  "en": "Since 1996,",
+  "zh": "自1996年起，"
+ },
+ "1996년부터, 그리고 한국에서": {
+  "en": "Since 1996, and now in Korea",
+  "zh": "始于1996年，如今来到韩国"
+ },
+ "2. 이용 목적": {
+  "en": "2. Purpose of use",
+  "zh": "2. 使用目的"
+ },
+ "2연동 슬라이딩 도어": {
+  "en": "Two-panel Linked Sliding Door",
+  "zh": "两联动推拉门"
+ },
+ "3. 보유 기간": {
+  "en": "3. Retention period",
+  "zh": "3. 保留期限"
+ },
+ "3000mm 이하": {
+  "en": "Up to 3000mm",
+  "zh": "3000mm以下"
+ },
+ "300mm 이상": {
+  "en": "300mm or more",
+  "zh": "300mm以上"
+ },
+ "30년": {
+  "en": "30 years",
+  "zh": "30年"
+ },
+ "3D 장면을 불러오는 중…": {
+  "en": "Loading 3D scene…",
+  "zh": "正在加载3D场景…"
+ },
+ "3D 장면을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.": {
+  "en": "Couldn't load the 3D scene. Please check your internet connection.",
+  "zh": "无法加载3D场景，请检查网络连接。"
+ },
+ "3D 프로토타입 · Blender 모델로 만든 장면입니다": {
+  "en": "3D prototype · Scene built from Blender models",
+  "zh": "3D原型 · 基于Blender模型制作的场景"
+ },
+ "3~6연동 중문": {
+  "en": "3–6 panel linked interior door",
+  "zh": "3~6联动室内门"
+ },
+ "3연 상부 레일 폭": {
+  "en": "Top rail width (3-panel)",
+  "zh": "三联上轨宽度"
+ },
+ "3연동 · 4연동 설치 영상": {
+  "en": "Three- and four-panel linked installation videos",
+  "zh": "三联动 · 四联动安装视频"
+ },
+ "4. 동의를 거부할 권리": {
+  "en": "4. Right to refuse consent",
+  "zh": "4. 拒绝同意的权利"
+ },
+ "40kg 이하": {
+  "en": "Up to 40kg",
+  "zh": "40kg以下"
+ },
+ "5. 개인정보 보호책임자": {
+  "en": "5. Data protection officer",
+  "zh": "5. 个人信息保护负责人"
+ },
+ "600mm 이상": {
+  "en": "600mm or more",
+  "zh": "600mm以上"
+ },
+ "60kg 이하": {
+  "en": "Up to 60kg",
+  "zh": "60kg以下"
+ },
+ "630mm 이상": {
+  "en": "630mm or more",
+  "zh": "630mm以上"
+ },
+ "80kg 이하": {
+  "en": "Up to 80kg",
+  "zh": "80kg以下"
+ },
+ "8mm 아트글라스": {
+  "en": "8mm art glass",
+  "zh": "8mm艺术玻璃"
+ },
+ "8mm 아트글라스로 문 한 장을 작품처럼 쓰는 문": {
+  "en": "8mm art glass that turns a single door into a work of art",
+  "zh": "以8mm艺术玻璃，让一扇门成为艺术品"
+ },
+ "8~11mm 유리. 투명 · 샤틴 · 브론즈 · 아트글라스.": {
+  "en": "8–11mm glass. Clear · satin · bronze · art glass.",
+  "zh": "8~11mm玻璃。透明 · 磨砂 · 古铜 · 艺术玻璃。"
+ },
+ "AI 연출 이미지": {
+  "en": "AI-generated image",
+  "zh": "AI生成图片"
+ },
+ "IoT(앱 연동)": {
+  "en": "IoT (app control)",
+  "zh": "IoT（App联动）"
+ },
+ "OPK 3D | 프로토타입": {
+  "en": "OPK 3D | Prototype",
+  "zh": "OPK 3D | 原型"
+ },
+ "OPK 3D 장면": {
+  "en": "OPK 3D scene",
+  "zh": "OPK 3D场景"
+ },
+ "OPK DE 제품 소개": {
+  "en": "OPK DE product overview",
+  "zh": "OPK DE产品介绍"
+ },
+ "OPK DE는 OPK 코리아를 통해서만 받을 수 있습니다": {
+  "en": "OPK DE is available only through OPK Korea",
+  "zh": "OPK DE仅通过OPK Korea供应"
+ },
+ "OPK Korea 홈": {
+  "en": "OPK Korea home",
+  "zh": "OPK Korea首页"
+ },
+ "OPK | 한 번 달면, 더는 신경 쓰지 않는 문": {
+  "en": "OPK | Install it once, and never think about it again",
+  "zh": "OPK | 装一次，从此不再操心的门"
+ },
+ "OPK 마스터": {
+  "en": "OPK Master",
+  "zh": "OPK大师"
+ },
+ "OPK 마스터 교육 자료": {
+  "en": "OPK Master training materials",
+  "zh": "OPK大师培训资料"
+ },
+ "OPK 마스터 제도의 세부 내용은 정리 중입니다.": {
+  "en": "Details of the OPK Master program are being finalized.",
+  "zh": "OPK大师制度的具体内容正在整理中。"
+ },
+ "OPK 마스터가 설치": {
+  "en": "Installed by OPK Masters",
+  "zh": "由OPK大师安装"
+ },
+ "OPK 마스터가 실측하고 책임 시공합니다.": {
+  "en": "OPK Masters measure on site and take full responsibility for installation.",
+  "zh": "OPK大师上门测量并负责施工。"
+ },
+ "OPK 마스터는 OPK 시스템 시공 교육을 받은 기사입니다. 문을 달고 나면 문에 QR을 남깁니다. 누가 설치했는지, 어떤 구성으로 달았는지가 남아 있어 문제가 생기면 바로 연락할 수 있습니다.": {
+  "en": "An OPK Master is an installer trained in OPK system installation. After installing a door, they leave a QR code on it. It records who installed it and in what configuration, so you can get in touch right away if anything goes wrong.",
+  "zh": "OPK大师是接受过OPK系统安装培训的师傅。门装好后，会在门上留下QR码。谁安装的、以什么配置安装的都有记录，出现问题可以立即联系。"
+ },
+ "OPK 문은 오래 쓰는 문입니다. 달고 난 뒤에도 OPK 코리아가 A/S를 책임집니다.": {
+  "en": "OPK doors are made to last. Even after installation, OPK Korea takes responsibility for after-sales service.",
+  "zh": "OPK门是长久使用的门。安装之后，OPK Korea同样负责售后服务。"
+ },
+ "OPK 본사의 한국 법인": {
+  "en": "Korean subsidiary of OPK headquarters",
+  "zh": "OPK总部的韩国法人"
+ },
+ "OPK 쇼룸": {
+  "en": "OPK showroom",
+  "zh": "OPK展厅"
+ },
+ "OPK 시스템 시공 교육을 받은 기사": {
+  "en": "An installer trained in OPK system installation",
+  "zh": "接受过OPK系统安装培训的师傅"
+ },
+ "OPK 시스템 시공 현장": {
+  "en": "OPK system installation site",
+  "zh": "OPK系统安装现场"
+ },
+ "OPK 시스템 카탈로그 2026": {
+  "en": "OPK System Catalogue 2026",
+  "zh": "OPK系统产品目录 2026"
+ },
+ "OPK 시스템을 직접 열어 보고 고르는 공간을 만들고 있습니다.": {
+  "en": "We’re building a space where you can open and choose OPK systems in person.",
+  "zh": "我们正在打造一个可以亲手开合、挑选OPK系统的空间。"
+ },
+ "OPK 시스템이 달린 거실": {
+  "en": "Living room fitted with the OPK system",
+  "zh": "安装了OPK系统的客厅"
+ },
+ "OPK 이야기": {
+  "en": "The OPK story",
+  "zh": "OPK的故事"
+ },
+ "OPK 이야기 | OPK": {
+  "en": "The OPK story | OPK",
+  "zh": "OPK的故事 | OPK"
+ },
+ "OPK 이야기 보기": {
+  "en": "Read the OPK story",
+  "zh": "了解OPK的故事"
+ },
+ "OPK 코리아": {
+  "en": "OPK Korea",
+  "zh": "OPK Korea"
+ },
+ "OPK 코리아 런칭": {
+  "en": "OPK Korea launch",
+  "zh": "OPK Korea上市"
+ },
+ "OPK 코리아를 통해서만 공급": {
+  "en": "Supplied only through OPK Korea",
+  "zh": "仅通过OPK Korea供应"
+ },
+ "OPK 파주 쇼룸": {
+  "en": "OPK Paju showroom",
+  "zh": "OPK坡州展厅"
+ },
+ "OPK 파주 직영 쇼룸": {
+  "en": "OPK Paju flagship showroom",
+  "zh": "OPK坡州直营展厅"
+ },
+ "OPK 하드웨어 · OPK DE": {
+  "en": "OPK hardware · OPK DE",
+  "zh": "OPK五金 · OPK DE"
+ },
+ "OPK 하드웨어 · OPK DE를 OPK 코리아를 통해 공급받습니다.": {
+  "en": "Source OPK hardware and OPK DE through OPK Korea.",
+  "zh": "通过OPK Korea采购OPK五金及OPK DE。"
+ },
+ "OPK 한 줄 소개": {
+  "en": "OPK in one line",
+  "zh": "一句话介绍OPK"
+ },
+ "OPK 한눈에": {
+  "en": "OPK at a glance",
+  "zh": "OPK概览"
+ },
+ "OPK는 연구 · 금형 · 가공 · 조립을 한곳에서 해 온 제조 회사입니다. OPK 코리아는 본사의 한국 법인으로, OPK 시스템을 한국에 소개합니다.": {
+  "en": "OPK is a manufacturer that has handled R&D, tooling, machining and assembly all in one place. OPK Korea is the headquarters' Korean subsidiary, introducing the OPK system to Korea.",
+  "zh": "OPK是一家将研发 · 模具 · 加工 · 组装集于一处的制造企业。OPK Korea是总部的韩国法人，负责将OPK系统引入韩国。"
+ },
+ "OPK는 이 넷을 처음부터 하나의 시스템으로 설계합니다": {
+  "en": "OPK designs all four as one system from the start",
+  "zh": "OPK从一开始就将这四者作为一个系统来设计"
+ },
+ "OPK를 쓰는 브랜드": {
+  "en": "Brands built on OPK",
+  "zh": "采用OPK的品牌"
+ },
+ "OPK를 쓰는 브랜드 · 협력업체와 함께 전국으로 넓혀 갑니다.": {
+  "en": "Expanding nationwide with brands and partners who use OPK.",
+  "zh": "与使用OPK的品牌 · 合作企业一起拓展至全国。"
+ },
+ "PDF · 이미지 · DWG (없어도 됩니다)": {
+  "en": "PDF · image · DWG (optional)",
+  "zh": "PDF · 图片 · DWG（可不提供）"
+ },
+ "{0} 전체": {
+  "en": "All {0}",
+  "zh": "全部{0}"
+ },
+ "{0} 프레임, {1}, {2}, {3} 문 미리보기": {
+  "en": "Preview of door with {0} frame, {1}, {2}, {3}",
+  "zh": "{0}门框、{1}、{2}、{3}的门预览"
+ },
+ "{0}, 우리 집에는 이렇게": {
+  "en": "{0}, in a home like yours",
+  "zh": "{0}，在家中是这样的"
+ },
+ "{0}, 직접 열어 보세요": {
+  "en": "{0} — try opening it yourself",
+  "zh": "{0}，亲手打开试试"
+ },
+ "{0}가지": {
+  "en": "{0} types",
+  "zh": "{0}种"
+ },
+ "{0}가지 박스": {
+  "en": "{0} boxes",
+  "zh": "{0}种样品箱"
+ },
+ "{0}개": {
+  "en": "{0}",
+  "zh": "{0}个"
+ },
+ "{0}에 단 {1}": {
+  "en": "{1} in the {0}",
+  "zh": "安装在{0}的{1}"
+ },
+ "{0}의 다른 디자인": {
+  "en": "Other {0} designs",
+  "zh": "{0}的其他设计款式"
+ },
+ "{0}종 (준비 중)": {
+  "en": "{0} types (coming soon)",
+  "zh": "{0}种（筹备中）"
+ },
+ "· 예약제": {
+  "en": "· By appointment",
+  "zh": "· 预约制"
+ },
+ "가격": {
+  "en": "Price",
+  "zh": "价格"
+ },
+ "가격은 공간 크기와 사양에 따라 달라 상담 후 안내드립니다.": {
+  "en": "Price depends on the size of your space and specifications, and is quoted after consultation.",
+  "zh": "价格因空间尺寸和规格而异，咨询后告知。"
+ },
+ "가격표 대신,": {
+  "en": "Instead of a price list,",
+  "zh": "不看价目表，"
+ },
+ "가로 간살 2개": {
+  "en": "2 horizontal muntins",
+  "zh": "2根横向格条"
+ },
+ "가운데 축 하나로, 큰 문이 가볍게 돌아갑니다.": {
+  "en": "On a single central axis, a large door turns with ease.",
+  "zh": "仅凭一根中轴，大门也能轻松转动。"
+ },
+ "가운데 축을 중심으로 회전하는 문 정면도": {
+  "en": "Front view: door rotating on a central pivot",
+  "zh": "正视图：绕中轴旋转的门"
+ },
+ "가운데에서 양쪽으로 열리는 정면도": {
+  "en": "Front view: opening from the center to both sides",
+  "zh": "正视图：从中间向两侧打开"
+ },
+ "가운데에서 양쪽으로 함께 열립니다": {
+  "en": "Opens from the center to both sides at once",
+  "zh": "从中间向两侧同时打开"
+ },
+ "가입하지 않아도 됩니다. 연락처만 남겨 주시면 담당자가 일정을 확인해 연락드립니다.": {
+  "en": "No sign-up needed. Just leave your contact details and our team will confirm a time and get in touch.",
+  "zh": "无需注册。留下联系方式，负责人确认日程后会与您联系。"
+ },
+ "가장 익숙한 중문 방식을 더 조용하고 가볍게 다듬었습니다.": {
+  "en": "The most familiar interior door style, refined to be quieter and lighter.",
+  "zh": "将最熟悉的室内门方式，打磨得更安静、更轻盈。"
+ },
+ "간살": {
+  "en": "Muntin",
+  "zh": "格条"
+ },
+ "간살 · 패턴": {
+  "en": "Muntins · pattern",
+  "zh": "格条 · 图案"
+ },
+ "간살 없음": {
+  "en": "No muntins",
+  "zh": "无格条"
+ },
+ "감속": {
+  "en": "Soft-close",
+  "zh": "缓冲"
+ },
+ "같은 묶음 다른 페이지": {
+  "en": "Other pages in this section",
+  "zh": "本栏目其他页面"
+ },
+ "같은 묶음 페이지": {
+  "en": "Pages in this section",
+  "zh": "本栏目页面"
+ },
+ "같은 품질로 답니다": {
+  "en": "installed to the same quality",
+  "zh": "以同样的品质安装"
+ },
+ "같은 품질로 만들고,": {
+  "en": "Made to the same quality,",
+  "zh": "以同样的品质制造，"
+ },
+ "같은 품질로, 함께 만들어요": {
+  "en": "Same quality, built together",
+  "zh": "以同样的品质，携手打造"
+ },
+ "개": {
+  "en": "items",
+  "zh": "个"
+ },
+ "개인정보 수집 · 이용 동의": {
+  "en": "Consent to collection and use of personal information",
+  "zh": "同意收集与使用个人信息"
+ },
+ "개인정보 수집 · 이용에 동의해 주세요.": {
+  "en": "Please agree to the collection and use of personal information.",
+  "zh": "请同意个人信息的收集与使用。"
+ },
+ "개인정보처리방침": {
+  "en": "Privacy Policy",
+  "zh": "隐私政策"
+ },
+ "개인정보처리방침 | OPK": {
+  "en": "Privacy Policy | OPK",
+  "zh": "隐私政策 | OPK"
+ },
+ "개인정보처리방침 보기": {
+  "en": "View Privacy Policy",
+  "zh": "查看隐私政策"
+ },
+ "거실": {
+  "en": "Living room",
+  "zh": "客厅"
+ },
+ "건": {
+  "en": "items",
+  "zh": "项"
+ },
+ "건설사 · 시공사": {
+  "en": "Builders · contractors",
+  "zh": "建筑公司 · 施工公司"
+ },
+ "걸어온 길": {
+  "en": "Where we've been",
+  "zh": "走过的路"
+ },
+ "걸어온 길, 가려는 길": {
+  "en": "Where we've been, where we're going",
+  "zh": "走过的路，要走的路"
+ },
+ "격자 간살": {
+  "en": "Grid muntins",
+  "zh": "网格格条"
+ },
+ "경기 파주시 오도로 33": {
+  "en": "33 Odo-ro, Paju-si, Gyeonggi-do",
+  "zh": "京畿道坡州市Odo-ro 33"
+ },
+ "계획": {
+  "en": "Plan",
+  "zh": "计划"
+ },
+ "고르기 어렵다면, 쇼룸에서": {
+  "en": "Hard to choose? Visit the showroom",
+  "zh": "难以抉择？欢迎来展厅"
+ },
+ "고른 디자인": {
+  "en": "Selected design",
+  "zh": "已选设计"
+ },
+ "골조": {
+  "en": "Profiles",
+  "zh": "型材"
+ },
+ "골조 · 유리 · 하드웨어 · 손잡이를 OPK 시스템 규격으로 공급받아 제작합니다.": {
+  "en": "Source profiles, glass, hardware and handles to OPK system specs and build the doors.",
+  "zh": "按OPK系统规格采购型材、玻璃、五金和把手进行制作。"
+ },
+ "골조 · 유리 · 하드웨어 · 손잡이를 처음부터 하나의 「OPK 시스템」으로": {
+  "en": "Frame, glass, hardware and handle as one “OPK System” from the start",
+  "zh": "骨架、玻璃、五金与把手，从一开始就是一套「OPK系统」"
+ },
+ "골조 박스": {
+  "en": "Profile box",
+  "zh": "型材样品箱"
+ },
+ "공간": {
+  "en": "Space",
+  "zh": "空间"
+ },
+ "공간 · 사양에 따라 상담 후 안내": {
+  "en": "Quoted after consultation, based on space and specs",
+  "zh": "根据空间与规格，咨询后告知"
+ },
+ "공간에서 문을 실제 크기로 봅니다. 세게 밀어도 끝에서 천천히 멈추는 움직임을 손으로 느껴 보세요.": {
+  "en": "— see doors at full size in the space. Push hard, and feel with your hand how they still slow to a gentle stop.",
+  "zh": "的空间里，按实际尺寸看门。用力推一下，亲手感受门在末端缓缓停下的动作。"
+ },
+ "공사 일정, 공간 크기, 참고 사진 등 편하게 적어 주세요.": {
+  "en": "Feel free to share your build schedule, room size, reference photos and more.",
+  "zh": "施工日程、空间尺寸、参考图片等，请随意填写。"
+ },
+ "공장 · 브랜드 · 건설사 · 시공 기사, 모두 이곳으로 문의해 주세요. 담당자가 확인 후 연락드립니다.": {
+  "en": "Factories, brands, construction companies and installers — all inquiries come here. Our team will review and get in touch.",
+  "zh": "工厂、品牌、建筑公司、安装师傅，均可在此咨询。负责人确认后会与您联系。"
+ },
+ "공장 · 브랜드 · 건설사 · 시공 기사를 위한 공간입니다. OPK 코리아는 파트너의 고객과 가격을 지키는 것을 원칙으로 합니다.": {
+  "en": "For factories, brands, construction companies and installers. OPK Korea is committed to protecting our partners' customers and pricing.",
+  "zh": "这里为工厂、品牌、建筑公司和安装师傅而设。OPK Korea坚持保护合作伙伴的客户与价格。"
+ },
+ "관심 있는 문 방식": {
+  "en": "Opening methods of interest",
+  "zh": "感兴趣的开启方式"
+ },
+ "교육 자료": {
+  "en": "Training materials",
+  "zh": "培训资料"
+ },
+ "교육받은 기사가 책임 시공합니다. 교육 과정 · 자격 · 신청 방법은 정리되는 대로 이곳에 안내합니다.": {
+  "en": "Trained installers take full responsibility for installation. Training courses, qualifications and how to apply will be posted here once finalized.",
+  "zh": "经过培训的师傅负责安装到底。培训课程、资格及申请方式整理完成后将在此公布。"
+ },
+ "교육을 받은 OPK 마스터가 책임지고 설치합니다.": {
+  "en": "Trained OPK Masters take full responsibility for installation.",
+  "zh": "经过培训的OPK大师负责安装。"
+ },
+ "규격": {
+  "en": "Specifications",
+  "zh": "规格"
+ },
+ "그다음": {
+  "en": "Next",
+  "zh": "之后"
+ },
+ "그레이 미스트": {
+  "en": "Grey Mist",
+  "zh": "Grey Mist（雾灰）"
+ },
+ "기타": {
+  "en": "Other",
+  "zh": "其他"
+ },
+ "끝까지 책임": {
+  "en": "Responsible to the end",
+  "zh": "负责到底"
+ },
+ "끝까지 책임 | OPK": {
+  "en": "Care to the end | OPK",
+  "zh": "负责到底 | OPK"
+ },
+ "끝까지 책임지는 문": {
+  "en": "A door we stand behind to the end",
+  "zh": "负责到底的门"
+ },
+ "끝에서 *천천히*": {
+  "en": "*Slowly* at the end",
+  "zh": "末端*缓缓*停"
+ },
+ "나만의 문으로": {
+  "en": "Make it yours",
+  "zh": "定制我的门"
+ },
+ "나만의 문으로 바꾸기": {
+  "en": "Make it your own",
+  "zh": "定制我的门"
+ },
+ "나머지는 담당자가 연락드려 함께 정합니다.": {
+  "en": "Our team will contact you to arrange the rest together.",
+  "zh": "其余事项由专人联系您共同确定。"
+ },
+ "남기는 것": {
+  "en": "What's left behind",
+  "zh": "留下什么"
+ },
+ "내 공간에 맞는 문을 정합니다": {
+  "en": "and choose the door that fits your space",
+  "zh": "选定适合你空间的门"
+ },
+ "내가 고른 구성": {
+  "en": "My configuration",
+  "zh": "我的配置"
+ },
+ "내년 1월 (계획)": {
+  "en": "January next year (planned)",
+  "zh": "明年1月（计划）"
+ },
+ "내년 중반 (계획)": {
+  "en": "Mid next year (planned)",
+  "zh": "明年年中（计划）"
+ },
+ "내려받기": {
+  "en": "Download",
+  "zh": "下载"
+ },
+ "넓은 거실 입구를 문 여러 짝으로 나누되, 열면 한쪽으로 깔끔하게 모입니다.": {
+  "en": "Divide a wide living room entrance into several panels that gather neatly to one side when open.",
+  "zh": "用多扇门分隔宽敞的客厅入口，打开时整齐收拢到一侧。"
+ },
+ "넓은 입구와 높은 천장에 잘 어울립니다.": {
+  "en": "Suits wide entrances and high ceilings.",
+  "zh": "非常适合宽敞的入口和挑高的天花板。"
+ },
+ "네 단계로 진행됩니다": {
+  "en": "in four steps",
+  "zh": "分四步完成"
+ },
+ "네 단계로 책임집니다": {
+  "en": "we stand behind it in four steps",
+  "zh": "我们分四个步骤负责"
+ },
+ "네 부품을 하나의 규격으로": {
+  "en": "Four components, one standard",
+  "zh": "四大部件，统一规格"
+ },
+ "네이버 지도에서 보기": {
+  "en": "View on Naver Map",
+  "zh": "在Naver地图中查看"
+ },
+ "년": {
+  "en": "yrs",
+  "zh": "年"
+ },
+ "누가": {
+  "en": "Who",
+  "zh": "谁"
+ },
+ "다른 방식도 보기": {
+  "en": "See other methods",
+  "zh": "查看其他开启方式"
+ },
+ "다른 이름": {
+  "en": "Also known as",
+  "zh": "其他名称"
+ },
+ "다크 브라운": {
+  "en": "Dark brown",
+  "zh": "深棕色"
+ },
+ "단계": {
+  "en": "steps",
+  "zh": "个步骤"
+ },
+ "닫으면 다시 두 공간으로 나뉩니다.": {
+  "en": "Close it, and it becomes two spaces again.",
+  "zh": "关上后，又分成两个空间。"
+ },
+ "닫힐 때 감속": {
+  "en": "Soft-close on closing",
+  "zh": "关闭时缓冲"
+ },
+ "달고 나서도,": {
+  "en": "Even after installation,",
+  "zh": "安装之后，"
+ },
+ "달고 나서도, 끝까지": {
+  "en": "Even after installation, to the end",
+  "zh": "安装之后，也负责到底"
+ },
+ "달고 난 뒤에도 OPK 코리아가 끝까지 책임집니다.": {
+  "en": "Even after installation, OPK Korea stands behind your door all the way.",
+  "zh": "安装之后，OPK Korea依然负责到底。"
+ },
+ "달고 싶은 문": {
+  "en": "Door you'd like",
+  "zh": "想安装的门"
+ },
+ "달기 전부터 달고 난 뒤까지": {
+  "en": "From before installation to long after",
+  "zh": "从安装前到安装后"
+ },
+ "달기 전에 실물로 열고 닫아 보고 고릅니다.": {
+  "en": "Open and close the real thing before you choose.",
+  "zh": "安装之前，先亲手开关实物再做选择。"
+ },
+ "달기 전에, 먼저 열어 보세요": {
+  "en": "Before you install, open one first",
+  "zh": "安装之前，先亲手打开看看"
+ },
+ "담당자": {
+  "en": "Contact person",
+  "zh": "负责人"
+ },
+ "담당자 연락": {
+  "en": "From our team",
+  "zh": "负责人联系"
+ },
+ "담당자 이름": {
+  "en": "Contact person's name",
+  "zh": "负责人姓名"
+ },
+ "담당자 이름을 적어 주세요.": {
+  "en": "Please enter the contact person's name.",
+  "zh": "请填写负责人姓名。"
+ },
+ "담당자가 방문 일정을 확인해 연락드립니다.": {
+  "en": "Our team will confirm your visit and get in touch.",
+  "zh": "负责人确认参观日程后会与您联系。"
+ },
+ "담당자가 확인 후 연락드립니다. (시안 화면 · 실제 접수는 연결 전입니다)": {
+  "en": "Our team will review it and get in touch. (Mock-up screen · submissions are not yet connected)",
+  "zh": "负责人确认后会与您联系。（演示页面 · 实际提交尚未接通）"
+ },
+ "대칭이 살아 있어 거실 입구가 한층 넓고 반듯해 보입니다.": {
+  "en": "Its symmetry makes the living room entrance look wider and more composed.",
+  "zh": "对称之美让客厅入口显得更宽敞、更规整。"
+ },
+ "더는 신경 쓰지 않는 문": {
+  "en": "and never think about it again",
+  "zh": "从此不再操心的门"
+ },
+ "도면 첨부": {
+  "en": "Attach drawings",
+  "zh": "附上图纸"
+ },
+ "도어": {
+  "en": "Doors",
+  "zh": "门款"
+ },
+ "도어 | OPK": {
+  "en": "Doors | OPK",
+  "zh": "门 | OPK"
+ },
+ "도어 더 보기": {
+  "en": "See more doors",
+  "zh": "查看更多门"
+ },
+ "도어 먼저 보기": {
+  "en": "Browse doors first",
+  "zh": "先看门款"
+ },
+ "도어 보기": {
+  "en": "View doors",
+  "zh": "查看门"
+ },
+ "도어 시스템 설계와 소재 연출": {
+  "en": "Door system design and material styling",
+  "zh": "门系统设计与材质呈现"
+ },
+ "동의를 거부할 수 있으며, 이 경우 상담 · 문의 접수가 어렵습니다.": {
+  "en": "You may refuse consent; in that case, we may be unable to accept your consultation or inquiry.",
+  "zh": "您可以拒绝同意，但在此情况下将无法受理咨询 · 问询。"
+ },
+ "두 디자인을 나란히": {
+  "en": "Two designs side by side",
+  "zh": "两款设计并排对比"
+ },
+ "두 문짝이 엇갈려 열리는 정면도": {
+  "en": "Front view: two door panels sliding past each other",
+  "zh": "正视图：两扇门扇交错打开"
+ },
+ "두 짝이 엇갈려 움직이고, 양쪽 끝에서 천천히 멈춥니다.": {
+  "en": "Two panels glide past each other and slow to a gentle stop at both ends.",
+  "zh": "两扇门交错移动，在两端缓缓停下。"
+ },
+ "두 짝이 엇갈려 좌우로 움직입니다": {
+  "en": "Two panels glide past each other, left and right",
+  "zh": "两扇门交错左右移动"
+ },
+ "드레스룸": {
+  "en": "Dressing room",
+  "zh": "衣帽间"
+ },
+ "디자인": {
+  "en": "Design",
+  "zh": "设计款式"
+ },
+ "라이트 그레이": {
+  "en": "Light grey",
+  "zh": "浅灰色"
+ },
+ "라이트 그레이 프레임과 안개처럼 흐린 유리로 은은하게 가리는 문": {
+  "en": "A light grey frame and misty glass that softly screen the view",
+  "zh": "浅灰门框配雾面玻璃，含蓄地遮挡视线"
+ },
+ "레일 · 롤러 · 댐퍼 · 연동 장치. 문의 움직임을 만듭니다.": {
+  "en": "Rails · rollers · dampers · linkage. They create the door's motion.",
+  "zh": "轨道 · 滑轮 · 阻尼器 · 联动装置。成就门的每一次移动。"
+ },
+ "레일 · 문짝 조합 규격표": {
+  "en": "Rail and door panel combination specs",
+  "zh": "轨道 · 门扇组合规格表"
+ },
+ "레일 · 문짝 조합 표는 자료실의 규격표로 제공합니다(준비 중).": {
+  "en": "Rail and door panel combination tables will be provided as spec sheets in Resources (coming soon).",
+  "zh": "轨道与门扇组合表将以规格表形式在资料库中提供（筹备中）。"
+ },
+ "레일과 롤러는 천장 속에. 보이는 것은 문뿐입니다.": {
+  "en": "Rails and rollers hide in the ceiling. All you see is the door.",
+  "zh": "轨道和滑轮藏于顶部，映入眼帘的只有门。"
+ },
+ "레일과 롤러를 천장 안에 숨겨, 바닥은 문턱 없이 이어집니다. 천장 홈은 18mm면 충분합니다.": {
+  "en": "The rail and rollers hide in the ceiling, so the floor flows on without a threshold. An 18mm ceiling recess is all it takes.",
+  "zh": "轨道与滑轮藏于天花板内，地面无门槛连续延伸。天花槽只需18mm即可。"
+ },
+ "레일은 천장 안으로, 보이는 것은 문뿐입니다.": {
+  "en": "The rail goes into the ceiling; all you see is the door.",
+  "zh": "轨道藏进天花板，眼前只有门。"
+ },
+ "로고는 동의 확인 후 게재합니다.": {
+  "en": "Logos are shown only with consent.",
+  "zh": "标志经确认同意后展示。"
+ },
+ "롤러 · 댐퍼 · 레일 단면 샘플": {
+  "en": "Roller, damper and rail cross-section samples",
+  "zh": "滑轮 · 阻尼器 · 轨道截面样品"
+ },
+ "롤러 · 댐퍼 부품 회사로 시작": {
+  "en": "Started as a roller and damper parts maker",
+  "zh": "以滑轮 · 阻尼器零部件公司起步"
+ },
+ "롤러 · 레일 · 댐퍼를 하나의 시스템으로 설계합니다.": {
+  "en": "We design rollers, rails and dampers as one system.",
+  "zh": "将滑轮 · 轨道 · 阻尼器作为一个系统来设计。"
+ },
+ "롤러가 문의 무게를 받아 레일 위를 구르기 때문에, 손에는 무게가 거의 전해지지 않습니다.": {
+  "en": "The rollers carry the door's weight along the rail, so your hand barely feels it.",
+  "zh": "滑轮承载门的重量在轨道上滚动，手上几乎感觉不到重量。"
+ },
+ "리모컨": {
+  "en": "Remote control",
+  "zh": "遥控器"
+ },
+ "마음에 드는 디자인을 찾으셨나요?": {
+  "en": "Found a design you like?",
+  "zh": "找到喜欢的设计了吗？"
+ },
+ "만드는 과정": {
+  "en": "How it's made",
+  "zh": "制造流程"
+ },
+ "맞춤": {
+  "en": "Custom",
+  "zh": "定制"
+ },
+ "맞춤 고급 중문 「OPK 시스템」을 한국 소비자에게 처음 선보입니다.": {
+  "en": "Introducing “OPK System” custom premium interior doors to Korean customers for the first time.",
+  "zh": "首次向韩国消费者推出定制高端室内门「OPK系统」。"
+ },
+ "맞춤 범위": {
+  "en": "Customization",
+  "zh": "定制范围"
+ },
+ "맞춤 옵션": {
+  "en": "Custom options",
+  "zh": "定制选项"
+ },
+ "맞춤 옵션 닫기": {
+  "en": "Close custom options",
+  "zh": "关闭定制选项"
+ },
+ "맞춤입니다": {
+  "en": "is made to measure",
+  "zh": "都是定制的"
+ },
+ "매립 손잡이": {
+  "en": "Recessed handle",
+  "zh": "嵌入式把手"
+ },
+ "명함 첨부": {
+  "en": "Attach business card",
+  "zh": "附上名片"
+ },
+ "명함과 도면을 함께 보내 주시면 더 빠르게 안내드릴 수 있습니다.": {
+  "en": "Sending your business card and drawings helps us respond faster.",
+  "zh": "同时发送名片和图纸，我们能更快为您答复。"
+ },
+ "모든 OPK 문은": {
+  "en": "Every OPK door",
+  "zh": "每一扇OPK门"
+ },
+ "모래색 프레임과 물결 유리로 빛을 부드럽게 나누는 문": {
+  "en": "A sand-colored frame and fluted glass that gently diffuse the light",
+  "zh": "沙色门框配波纹玻璃，柔和地分散光线"
+ },
+ "모션 센서": {
+  "en": "Motion sensor",
+  "zh": "动作感应器"
+ },
+ "무거운 유리문인데 가벼워요": {
+  "en": "A heavy glass door that feels light",
+  "zh": "沉重的玻璃门，推起来却很轻"
+ },
+ "무엇을": {
+  "en": "What",
+  "zh": "做什么"
+ },
+ "문 가운데 축을 기준으로 돌아 열립니다": {
+  "en": "Rotates open around a central axis",
+  "zh": "以门中轴为中心旋转打开"
+ },
+ "문 높이": {
+  "en": "Door height",
+  "zh": "门高"
+ },
+ "문 방식": {
+  "en": "Opening methods",
+  "zh": "开启方式"
+ },
+ "문 방식 보기": {
+  "en": "See opening methods",
+  "zh": "查看开启方式"
+ },
+ "문 방식 실물": {
+  "en": "Every opening method, in person",
+  "zh": "各类开启方式实物"
+ },
+ "문 방식 전체": {
+  "en": "All door types",
+  "zh": "全部门型"
+ },
+ "문 제작 공장": {
+  "en": "Door manufacturers",
+  "zh": "门制造工厂"
+ },
+ "문 폭": {
+  "en": "Door width",
+  "zh": "门宽"
+ },
+ "문 한 짝은 네 가지로": {
+  "en": "A door is made of four parts",
+  "zh": "一扇门由四部分组成"
+ },
+ "문에 QR — 설치 기사 · 구성 정보": {
+  "en": "QR on the door — installer · configuration info",
+  "zh": "门上的QR码 — 安装师傅 · 配置信息"
+ },
+ "문에 QR 하나": {
+  "en": "One QR code on the door",
+  "zh": "门上一枚二维码"
+ },
+ "문에 붙은 QR로 바로": {
+  "en": "Directly via the QR on your door",
+  "zh": "通过门上的QR码直接联系"
+ },
+ "문을 달 공간 (여러 개 선택)": {
+  "en": "Where the door will go (select all that apply)",
+  "zh": "安装空间（可多选）"
+ },
+ "문을 만듭니다": {
+  "en": "now making doors",
+  "zh": "如今来做门"
+ },
+ "문을 움직이는 부품은 눈에 보이지 않지만, 매일 손에 닿는 느낌을 결정합니다. OPK는 롤러 · 레일 · 댐퍼를 하나의 시스템으로 설계하고, 금형부터 조립까지 직접 만듭니다.": {
+  "en": "The parts that move a door are invisible, but they shape how it feels in your hand every day. OPK designs rollers, rails and dampers as one system and makes everything from tooling to assembly in-house.",
+  "zh": "驱动门的部件虽然看不见，却决定着每天手上的感受。OPK将滑轮 · 轨道 · 阻尼器作为一个系统来设计，从模具到组装全部亲自制造。"
+ },
+ "문을 지나면,\n공간이 이어집니다": {
+  "en": "Step through the door,\nand spaces connect",
+  "zh": "穿过门，\n空间相连"
+ },
+ "문의 내용": {
+  "en": "Inquiry details",
+  "zh": "咨询内容"
+ },
+ "문의 보내기": {
+  "en": "Send inquiry",
+  "zh": "提交咨询"
+ },
+ "문의 처리 후 지체 없이 파기": {
+  "en": "Deleted promptly once the inquiry is handled",
+  "zh": "咨询处理完毕后立即销毁"
+ },
+ "문의 후 진행": {
+  "en": "Available after inquiry",
+  "zh": "咨询后进行"
+ },
+ "문이 끝에 닿기 전, 숨어 있는 댐퍼가 속도를 줄여 천천히 멈추게 합니다.": {
+  "en": "Before the door reaches the end, a hidden damper slows it to a gentle stop.",
+  "zh": "在门到达末端之前，隐藏的阻尼器会减速，让它缓缓停下。"
+ },
+ "문이 열릴 자리가 필요 없어 좁은 곳에서도 씁니다.": {
+  "en": "It needs no swing space, so it works even in tight spots.",
+  "zh": "无需预留开门空间，狭窄处也能使用。"
+ },
+ "문이 접히면서 크게 열립니다": {
+  "en": "The door folds to open wide",
+  "zh": "门折叠后大幅敞开"
+ },
+ "문짝 폭": {
+  "en": "Panel width",
+  "zh": "门扇宽度"
+ },
+ "문짝 하중": {
+  "en": "Panel weight",
+  "zh": "门扇承重"
+ },
+ "문짝을 이루는 알루미늄 프로파일. 색 · 두께 · 간살을 고릅니다.": {
+  "en": "The aluminium profiles that form the door panel. Choose colour, thickness and muntins.",
+  "zh": "构成门扇的铝型材。可选择颜色、厚度和格条。"
+ },
+ "문짝을 접어서 여는 정면도": {
+  "en": "Front view: door panels folding open",
+  "zh": "正视图：门扇折叠打开"
+ },
+ "문짝이 벽 안으로 들어가 숨습니다": {
+  "en": "The door panel slides into the wall and disappears",
+  "zh": "门扇滑入墙内隐藏"
+ },
+ "문짝이 벽 안으로 들어가는 정면도": {
+  "en": "Front view: door panel sliding into the wall",
+  "zh": "正视图：门扇滑入墙内"
+ },
+ "문틀 설치": {
+  "en": "Frame-mounted",
+  "zh": "门框安装"
+ },
+ "미서기 도어": {
+  "en": "Bypass sliding door",
+  "zh": "交错推拉门"
+ },
+ "밀고 당겨서 여닫습니다": {
+  "en": "Opens and closes with a push or pull",
+  "zh": "推拉即可开合"
+ },
+ "밀면 미끄러지고, 끝에서는 천천히 멈춥니다. 그 부드러움은 눈에 보이지 않는 레일 · 롤러 · 댐퍼에서 만들어집니다.": {
+  "en": "Push it and it glides, then slows to a gentle stop at the end. That smoothness comes from the rail, rollers and damper you never see.",
+  "zh": "轻推即滑行，到尽头缓缓停下。这份顺滑来自看不见的轨道 · 滑轮 · 阻尼器。"
+ },
+ "밀크 라인": {
+  "en": "Milk Line",
+  "zh": "Milk Line（奶白线条）"
+ },
+ "밀크 화이트": {
+  "en": "Milk white",
+  "zh": "奶白色"
+ },
+ "바닥에 레일이 없어 문턱 없이 이어집니다.": {
+  "en": "No floor rail, so floors flow through without a threshold.",
+  "zh": "地面无轨道，地板无门槛连续延伸。"
+ },
+ "바닥에 레일이 없어요": {
+  "en": "No rail on the floor",
+  "zh": "地面没有轨道"
+ },
+ "바로 상담하고 싶다면": {
+  "en": "Want to talk right away?",
+  "zh": "想立即咨询？"
+ },
+ "받기": {
+  "en": "Get",
+  "zh": "获取"
+ },
+ "밝은 밀크 톤에 가는 일자 프레임, 문과 벽이 하나로 이어지는 느낌": {
+  "en": "A bright milk tone with a slim straight frame, so door and wall feel like one",
+  "zh": "明亮奶白色调配纤细直线门框，门与墙仿佛融为一体"
+ },
+ "방 사이": {
+  "en": "Between rooms",
+  "zh": "房间之间"
+ },
+ "방문 · 상담 신청": {
+  "en": "Book a visit · consultation",
+  "zh": "预约参观 · 咨询"
+ },
+ "방문 · 상담 신청 | OPK": {
+  "en": "Book a visit · consultation | OPK",
+  "zh": "预约参观 · 咨询 | OPK"
+ },
+ "방문 날짜만 남겨 주세요": {
+  "en": "Just leave your preferred date",
+  "zh": "只需留下参观日期"
+ },
+ "방문 상담(실측)": {
+  "en": "Home visit (on-site measurement)",
+  "zh": "上门咨询（测量）"
+ },
+ "방식": {
+  "en": "Method",
+  "zh": "方式"
+ },
+ "방식별 규격": {
+  "en": "Specs by method",
+  "zh": "各开启方式规格"
+ },
+ "방식별 규격 전체": {
+  "en": "All specs by method",
+  "zh": "全部开启方式规格"
+ },
+ "방식별 문을 나란히 열고 닫아 보고, 공간에 맞는 문을 함께 정합니다.": {
+  "en": "Open and close each type side by side, and we'll choose the right door for your space together.",
+  "zh": "并排开合各种方式的门，与我们一起选出适合您空间的门。"
+ },
+ "방식별 문을 나란히 열고 닫아 봅니다.": {
+  "en": "Open and close each type of door side by side.",
+  "zh": "并排开关各种方式的门。"
+ },
+ "번호": {
+  "en": "No.",
+  "zh": "序号"
+ },
+ "번호 확인 중": {
+  "en": "Number TBC",
+  "zh": "号码待确认"
+ },
+ "법인명": {
+  "en": "Legal name",
+  "zh": "法人名称"
+ },
+ "벽 속 미닫이": {
+  "en": "In-wall sliding door",
+  "zh": "墙内推拉门"
+ },
+ "벽 안에서도 레일과 롤러가 흔들림 없이 문을 잡아 줍니다.": {
+  "en": "Even inside the wall, the rail and rollers hold the door steady.",
+  "zh": "即使在墙内，轨道与滑轮也能稳稳托住门扇。"
+ },
+ "보기": {
+  "en": "View",
+  "zh": "查看"
+ },
+ "보유 기간": {
+  "en": "Retention period",
+  "zh": "保留期限"
+ },
+ "보이지 않는 곳까지": {
+  "en": "Right down to what you can't see",
+  "zh": "连看不见的地方也不放过"
+ },
+ "보이지 않는 곳까지 만든 사람이,": {
+  "en": "Made by people who perfect even what you can't see —",
+  "zh": "连看不见的地方都精心打造的人，"
+ },
+ "보증 기간 · 범위": {
+  "en": "Warranty period · coverage",
+  "zh": "保修期限 · 范围"
+ },
+ "본격 영업 · 파트너 확대": {
+  "en": "Full-scale sales · partner expansion",
+  "zh": "全面营业 · 扩大合作伙伴"
+ },
+ "본사": {
+  "en": "Headquarters",
+  "zh": "总部"
+ },
+ "본사 자료 수령 후 공개": {
+  "en": "Details coming once received from HQ",
+  "zh": "待总部资料到位后公布"
+ },
+ "본사에서 추가한 시스템입니다": {
+  "en": "A system added by HQ",
+  "zh": "总部新增的系统"
+ },
+ "부드러운 움직임": {
+  "en": "Smooth motion",
+  "zh": "顺滑的移动"
+ },
+ "부드럽지?": {
+  "en": "so smooth?",
+  "zh": "这么顺滑？"
+ },
+ "부품 금형을 직접 만들어 개발과 품질을 한곳에서 관리합니다.": {
+  "en": "We make our own part molds, managing development and quality in one place.",
+  "zh": "自主制作零部件模具，在同一处管理开发与品质。"
+ },
+ "분류": {
+  "en": "Category",
+  "zh": "分类"
+ },
+ "브랜드": {
+  "en": "Brand",
+  "zh": "品牌"
+ },
+ "브랜드 · 공장 · 건설사 · 하드웨어 구매처까지, 함께하는 방식에 맞춰 시스템 구성과 공급을 정합니다.": {
+  "en": "From brands and factories to construction companies and hardware buyers, we tailor system configuration and supply to how we work together.",
+  "zh": "从品牌、工厂、建筑公司到五金采购方，我们根据合作方式确定系统配置与供应。"
+ },
+ "브론즈 리브": {
+  "en": "Bronze Rib",
+  "zh": "Bronze Rib（古铜竖纹）"
+ },
+ "브론즈 빛 유리에 세로 결이 살아 있는 차분한 문": {
+  "en": "A calm door of bronze-tinted glass with distinct vertical ribs",
+  "zh": "古铜色玻璃带有鲜明竖纹，沉静内敛"
+ },
+ "브론즈 유리": {
+  "en": "Bronze glass",
+  "zh": "古铜玻璃"
+ },
+ "블랙": {
+  "en": "Black",
+  "zh": "黑色"
+ },
+ "블랙 슬림": {
+  "en": "Black Slim",
+  "zh": "Black Slim（黑色细框）"
+ },
+ "비싼 문일수록 걱정은 달고 난 다음입니다. OPK는 설치한 사람과 회사가 끝까지 책임지는 구조로 그 걱정을 덜어 드립니다.": {
+  "en": "The pricier the door, the more the worry comes after it's installed. OPK eases that worry with a structure where the installer and the company stay responsible to the end.",
+  "zh": "门越贵，担心越在安装之后。OPK让安装的人与公司负责到底，为您减轻这份担心。"
+ },
+ "사진 또는 PDF": {
+  "en": "Photo or PDF",
+  "zh": "照片或PDF"
+ },
+ "상관없음": {
+  "en": "Any time",
+  "zh": "均可"
+ },
+ "상담 · 문의가 끝나면 지체 없이 파기합니다. 법령에 따라 보관해야 하는 경우에는 그 기간 동안 보관합니다. (기간 확인 중)": {
+  "en": "Information is destroyed promptly once the consultation or inquiry ends. Where the law requires retention, it is kept for that period. (Period TBC)",
+  "zh": "咨询 · 问询结束后立即销毁。依法须保存的，在规定期限内保存。（期限待确认）"
+ },
+ "상담 방법": {
+  "en": "Consultation type",
+  "zh": "咨询方式"
+ },
+ "상담 신청": {
+  "en": "Book a consultation",
+  "zh": "预约咨询"
+ },
+ "상담 일정 확인과 연락": {
+  "en": "Confirming consultation schedules and contacting you",
+  "zh": "确认咨询日程并与您联系"
+ },
+ "상담 후 안내": {
+  "en": "Quoted after consultation",
+  "zh": "咨询后告知"
+ },
+ "상담이 끝나면 지체 없이 파기": {
+  "en": "Destroyed promptly once the consultation ends",
+  "zh": "咨询结束后立即销毁"
+ },
+ "상부 레일을 숨긴 행거도어 정면도": {
+  "en": "Front view: hidden hanger door with concealed top rail",
+  "zh": "正视图：隐藏上轨的吊轨门"
+ },
+ "상생 원칙": {
+  "en": "Mutual growth",
+  "zh": "共赢原则"
+ },
+ "상태": {
+  "en": "Status",
+  "zh": "状态"
+ },
+ "새 방식 {0}": {
+  "en": "New type {0}",
+  "zh": "新门型 {0}"
+ },
+ "색 · 유리 · 손잡이 · 간살 · 스마트 기능을 바꿔 보세요. 고른 구성은 상담 신청서에 그대로 담깁니다.": {
+  "en": "Try changing the color, glass, handle, muntins and smart features. Your configuration carries straight into the consultation request.",
+  "zh": "试着更换颜色、玻璃、把手、格条和智能功能。您选好的配置会直接带入咨询申请。"
+ },
+ "색 · 유리 · 손잡이를 손으로 만져 보고 고릅니다.": {
+  "en": "Touch colours, glass and handles before you choose.",
+  "zh": "亲手触摸颜色、玻璃和把手后再做选择。"
+ },
+ "샌드 베이지": {
+  "en": "Sand beige",
+  "zh": "沙米色"
+ },
+ "샌드 플루트": {
+  "en": "Sand Flute",
+  "zh": "Sand Flute（沙色波纹）"
+ },
+ "샘플": {
+  "en": "Samples",
+  "zh": "样品"
+ },
+ "샘플 박스 신청 (업체 확인 후 발송)": {
+  "en": "Request a sample box (shipped after business verification)",
+  "zh": "申请样品箱（确认企业信息后寄送）"
+ },
+ "샘플 박스는 업체 확인 후 발송합니다.": {
+  "en": "Sample boxes are shipped after business verification.",
+  "zh": "样品箱在确认企业信息后寄送。"
+ },
+ "샤틴(불투명) 유리": {
+  "en": "Satin (frosted) glass",
+  "zh": "缎面（磨砂）玻璃"
+ },
+ "선택 안 함 · 여러 개 고를 수 있어요": {
+  "en": "None selected · choose as many as you like",
+  "zh": "未选择 · 可多选"
+ },
+ "설립": {
+  "en": "Founded",
+  "zh": "成立"
+ },
+ "설치 방식": {
+  "en": "Installation",
+  "zh": "安装方式"
+ },
+ "설치한 기사가, QR로 끝까지": {
+  "en": "The installer, reachable to the end via QR",
+  "zh": "安装师傅，凭QR负责到底"
+ },
+ "설치한 기사와 구성 정보가 QR에 남습니다. 문제가 생기면 QR로 바로 연락합니다.": {
+  "en": "The QR code records your installer and door configuration. If anything goes wrong, reach us straight from the QR.",
+  "zh": "二维码记录安装师傅和配置信息。如有问题，扫码即可直接联系。"
+ },
+ "세게 밀어도 끝에서 천천히 멈추는 걸 직접 느껴 봅니다.": {
+  "en": "Feel how it slows to a gentle stop at the end, even when pushed hard.",
+  "zh": "亲身感受即使用力推，门在末端也会缓缓停下。"
+ },
+ "세게 밀어도 쾅 닫히지 않아요": {
+  "en": "Push hard, and it still won’t slam",
+  "zh": "用力推也不会砰地关上"
+ },
+ "세로 간살 3개": {
+  "en": "3 vertical muntins",
+  "zh": "3根竖向格条"
+ },
+ "소요": {
+  "en": "Takes",
+  "zh": "用时"
+ },
+ "손님을 맞는 공간에 잘 어울립니다.": {
+  "en": "A natural fit for spaces where you welcome guests.",
+  "zh": "非常适合迎接客人的空间。"
+ },
+ "손잡이": {
+  "en": "Handle",
+  "zh": "把手"
+ },
+ "손잡이 없음": {
+  "en": "No handle",
+  "zh": "无把手"
+ },
+ "쇼룸": {
+  "en": "Showroom",
+  "zh": "展厅"
+ },
+ "쇼룸 방문": {
+  "en": "Showroom visit",
+  "zh": "展厅参观"
+ },
+ "쇼룸 방문 · 상담 신청": {
+  "en": "Book a showroom visit · consultation",
+  "zh": "预约展厅参观 · 咨询"
+ },
+ "쇼룸 방문 · 상담 신청: 이름, 연락처, 지역, 희망 일정, 관심 공간 · 문 방식": {
+  "en": "Showroom visit · consultation requests: name, phone number, region, preferred schedule, spaces and opening methods of interest",
+  "zh": "展厅参观 · 咨询申请：姓名、联系电话、地区、希望日程、感兴趣的空间 · 开启方式"
+ },
+ "쇼룸 방문 · 상담 일정 안내": {
+  "en": "Scheduling showroom visits and consultations",
+  "zh": "展厅参观 · 咨询日程通知"
+ },
+ "쇼룸 상담": {
+  "en": "Showroom consultation",
+  "zh": "展厅咨询"
+ },
+ "쇼룸 안내": {
+  "en": "Showroom info",
+  "zh": "展厅介绍"
+ },
+ "쇼룸에서 보는 것": {
+  "en": "What you’ll see at the showroom",
+  "zh": "在展厅能看到什么"
+ },
+ "쇼룸에서 실물로 열고 닫아 보고 고릅니다. 날짜만 남겨 주시면 담당자가 연락드립니다.": {
+  "en": "Open and close the real thing at our showroom before you choose. Just leave a date and our team will get in touch.",
+  "zh": "在展厅亲手开合实物后再挑选。只需留下日期，负责人会与您联系。"
+ },
+ "쇼룸에서 실물을 보고, 공간에 맞는 디자인을 함께 정합니다.": {
+  "en": "See it in person at our showroom and choose the design that fits your space together.",
+  "zh": "在展厅看实物，与我们一起选出适合您空间的设计。"
+ },
+ "쇼룸에서 실물을 보고, 내 공간에 맞게 함께 정해 드립니다.": {
+  "en": "See it in person at our showroom, and we'll help you tailor it to your space.",
+  "zh": "在展厅看实物，我们与您一起按您的空间来确定。"
+ },
+ "쇼룸에서 직접 확인": {
+  "en": "See it in the showroom",
+  "zh": "在展厅亲自体验"
+ },
+ "쇼룸은 예약제로 운영합니다. 원하시는 날짜가 어려우면 가까운 날로 다시 안내드립니다.": {
+  "en": "The showroom is by appointment only. If your preferred date isn't available, we'll suggest the nearest alternative.",
+  "zh": "展厅实行预约制。如您希望的日期无法安排，我们会为您另约相近日期。"
+ },
+ "수집 항목": {
+  "en": "Items collected",
+  "zh": "收集项目"
+ },
+ "스마트 기능": {
+  "en": "Smart features",
+  "zh": "智能功能"
+ },
+ "스윙 도어": {
+  "en": "Swing door",
+  "zh": "平开式门"
+ },
+ "슬라이딩 도어 롤러 · 댐퍼 부품 회사로 설립": {
+  "en": "Founded as a maker of sliding door rollers and damper components",
+  "zh": "作为推拉门滑轮 · 阻尼器部件企业成立"
+ },
+ "슬라이딩과 같은 프레임으로, 여닫이 문까지 맞춥니다.": {
+  "en": "The same frame as our sliding doors, extended to swing doors.",
+  "zh": "采用与推拉门相同的门框，平开门也能统一搭配。"
+ },
+ "시공 기사 (OPK 마스터)": {
+  "en": "Installer (OPK Master)",
+  "zh": "安装师傅（OPK大师）"
+ },
+ "시공 방법": {
+  "en": "Installation",
+  "zh": "施工方法"
+ },
+ "시스템 구성 (출처: OPK 2025 카탈로그)": {
+  "en": "System configuration (source: OPK 2025 catalog)",
+  "zh": "系统配置（来源：OPK 2025产品目录）"
+ },
+ "시스템 단위로 조립하고 출고 전에 검수합니다.": {
+  "en": "Assembled as complete systems and inspected before shipping.",
+  "zh": "以系统为单位组装，出厂前逐一检验。"
+ },
+ "신청": {
+  "en": "Request",
+  "zh": "申请"
+ },
+ "신청부터 설치까지": {
+  "en": "From request to installation,",
+  "zh": "从预约到安装，"
+ },
+ "신청을 받았습니다": {
+  "en": "Request received",
+  "zh": "已收到您的申请"
+ },
+ "신청하기": {
+  "en": "Submit",
+  "zh": "提交申请"
+ },
+ "실물로 고르는 곳": {
+  "en": "a place to choose in person",
+  "zh": "在实物面前挑选"
+ },
+ "실물을 보며 공간 · 디자인 · 맞춤 옵션을 정합니다.": {
+  "en": "Decide on space, design and custom options with the real doors in front of you.",
+  "zh": "对照实物确定空间、设计和定制选项。"
+ },
+ "실버": {
+  "en": "Silver",
+  "zh": "银色"
+ },
+ "실버 미니멀": {
+  "en": "Silver Minimal",
+  "zh": "Silver Minimal（银色极简）"
+ },
+ "실버 프레임과 손잡이 없는 면으로 가장 단정하게": {
+  "en": "A silver frame and handle-free surface, at its most understated",
+  "zh": "银色门框配无把手的平整门面，极致简洁"
+ },
+ "실제 움직임": {
+  "en": "How it actually moves",
+  "zh": "实际运动效果"
+ },
+ "실측 · 설치": {
+  "en": "On-site measurement · installation",
+  "zh": "上门测量 · 安装"
+ },
+ "실측부터 설치까지 책임 시공": {
+  "en": "Full responsibility from on-site measurement to installation",
+  "zh": "从上门测量到安装负责到底"
+ },
+ "실측이 필요한 방문 상담은 지역에 따라 일정이 달라질 수 있습니다.": {
+  "en": "For home consultations with on-site measurement, scheduling may vary by region.",
+  "zh": "需要上门测量的咨询，日程可能因地区而异。"
+ },
+ "아래 일정은 계획 예시이며 확정되지 않았습니다.": {
+  "en": "The schedule below is an example plan and has not been finalized.",
+  "zh": "以下日程为计划示例，尚未确定。"
+ },
+ "아래로 스크롤해 보세요": {
+  "en": "Scroll down",
+  "zh": "请向下滚动"
+ },
+ "아이보리": {
+  "en": "Ivory",
+  "zh": "象牙白"
+ },
+ "아이보리 아트": {
+  "en": "Ivory Art",
+  "zh": "Ivory Art（象牙艺术）"
+ },
+ "아직 모르겠어요": {
+  "en": "Not sure yet",
+  "zh": "还不确定"
+ },
+ "알루미늄 · 금속 부품을 직접 가공해 치수를 맞춥니다.": {
+  "en": "We machine aluminum and metal parts ourselves to exact dimensions.",
+  "zh": "自行加工铝材 · 金属零部件，精准控制尺寸。"
+ },
+ "약 1분": {
+  "en": "About 1 minute",
+  "zh": "约1分钟"
+ },
+ "얇은 블랙 프레임으로 공간에 선 하나를 긋는 문": {
+  "en": "A slim black frame that draws a single line through the space",
+  "zh": "纤细黑框，在空间中勾勒出一道线条"
+ },
+ "양개 슬라이딩 도어": {
+  "en": "Bi-parting Sliding Door",
+  "zh": "对开推拉门"
+ },
+ "양개 중문": {
+  "en": "Bi-parting interior door",
+  "zh": "对开室内门"
+ },
+ "양방향 감속": {
+  "en": "Two-way soft-close",
+  "zh": "双向缓冲"
+ },
+ "양방향 감속으로, 세게 밀어도 끝에서 부드럽게 멈춥니다.": {
+  "en": "With two-way soft-close, it stops gently at the end even when pushed hard.",
+  "zh": "双向缓冲，即使用力推动，也会在末端柔和停下。"
+ },
+ "양쪽 문이 같은 속도로 움직이도록 맞물려 돌아갑니다.": {
+  "en": "Both panels are linked to move at the same speed.",
+  "zh": "两侧门联动啮合，以相同速度移动。"
+ },
+ "어떻게 상담받으실까요?": {
+  "en": "How would you like to consult?",
+  "zh": "您希望以哪种方式咨询？"
+ },
+ "어울리는 공간": {
+  "en": "Spaces it suits",
+  "zh": "适合的空间"
+ },
+ "업체 유형": {
+  "en": "Business type",
+  "zh": "企业类型"
+ },
+ "업체 유형과 연락처, 명함 · 도면을 남겨 주시면 담당자가 연락드립니다.": {
+  "en": "Leave your business type, contact details, business card and drawings, and our team will get in touch.",
+  "zh": "请留下企业类型、联系方式、名片和图纸，负责人会与您联系。"
+ },
+ "업체 유형을 골라 주세요.": {
+  "en": "Please choose a business type.",
+  "zh": "请选择企业类型。"
+ },
+ "업체 정보": {
+  "en": "Business details",
+  "zh": "企业信息"
+ },
+ "업체 확인 후 발송": {
+  "en": "Sent after business verification",
+  "zh": "确认企业信息后寄送"
+ },
+ "없음": {
+  "en": "None",
+  "zh": "无"
+ },
+ "엔터프라이즈": {
+  "en": "Enterprise",
+  "zh": "企业合作"
+ },
+ "엔터프라이즈 | OPK": {
+  "en": "Enterprise | OPK",
+  "zh": "企业合作 | OPK"
+ },
+ "엔터프라이즈로": {
+  "en": "Back to Enterprise",
+  "zh": "返回企业合作"
+ },
+ "여는 방식": {
+  "en": "Opening method",
+  "zh": "开启方式"
+ },
+ "여는 방식으로 고르는 문": {
+  "en": "Doors, chosen by how they open",
+  "zh": "按开启方式挑选门"
+ },
+ "여는 방식으로 먼저 고르기": {
+  "en": "Choose by opening method",
+  "zh": "按开启方式挑选"
+ },
+ "여닫이도어": {
+  "en": "Swing Door",
+  "zh": "平开门"
+ },
+ "여러 문짝이 한쪽으로 겹쳐 열리는 정면도": {
+  "en": "Front view: multiple door panels stacking open to one side",
+  "zh": "正视图：多扇门扇向一侧重叠打开"
+ },
+ "여러 짝이 한쪽으로 겹쳐 열립니다": {
+  "en": "Multiple panels stack open to one side",
+  "zh": "多扇门向一侧重叠打开"
+ },
+ "역할": {
+  "en": "Role",
+  "zh": "职能"
+ },
+ "연구 · 금형 · 가공 · 조립": {
+  "en": "R&D · tooling · machining · assembly",
+  "zh": "研发 · 模具 · 加工 · 组装"
+ },
+ "연구개발 · 설계": {
+  "en": "R&D · design",
+  "zh": "研发 · 设计"
+ },
+ "연동 장치가 문짝을 서로 이어, 한 짝을 밀면 나머지가 함께 따라옵니다.": {
+  "en": "A linking mechanism connects the panels, so when you push one, the rest follow.",
+  "zh": "联动装置将门扇相连，推动一扇，其余随之而来。"
+ },
+ "연동 장치가 문짝을 함께 끌고, 끝에서는 속도를 줄여 천천히 멈춥니다.": {
+  "en": "A linking mechanism draws the panels together, then slows them to a gentle stop at the end.",
+  "zh": "联动装置带动门扇一起移动，到末端减速缓缓停下。"
+ },
+ "연동 장치가 문짝을 함께 끌고, 끝에서는 천천히 멈춥니다.": {
+  "en": "The linkage pulls the panels along together, then slows them to a gentle stop at the end.",
+  "zh": "联动装置带动门扇一起移动，在末端缓缓停下。"
+ },
+ "연락": {
+  "en": "Contact",
+  "zh": "联系"
+ },
+ "연락받을 번호를 숫자로 적어 주세요.": {
+  "en": "Please enter a contact number (digits only).",
+  "zh": "请以数字填写联系电话。"
+ },
+ "연락받을 번호를 숫자로 적어 주세요. 예: 010-1234-5678": {
+  "en": "Please enter a contact number in digits. e.g. 010-1234-5678",
+  "zh": "请用数字填写联系电话。例：010-1234-5678"
+ },
+ "연락받을 분": {
+  "en": "Contact person",
+  "zh": "联系人"
+ },
+ "연락처": {
+  "en": "Phone number",
+  "zh": "联系电话"
+ },
+ "연락처 ·": {
+  "en": "Contact ·",
+  "zh": "联系方式 ·"
+ },
+ "연출 이미지": {
+  "en": "Staged image",
+  "zh": "效果图"
+ },
+ "연출 이미지 · 실제 제품과 다를 수 있습니다": {
+  "en": "Staged image · may differ from the actual product",
+  "zh": "效果图 · 可能与实际产品有所不同"
+ },
+ "열면 문이 벽 안으로 사라집니다.": {
+  "en": "Open it, and the door disappears into the wall.",
+  "zh": "打开时，门便隐入墙中。"
+ },
+ "열어 두면 두 공간이 하나가 되고, 닫으면 다시 나뉩니다.": {
+  "en": "Open, two spaces become one; closed, they divide again.",
+  "zh": "打开时两个空间合而为一，关上时又重新分开。"
+ },
+ "열어 두면 문이 보이지 않아 두 공간이 하나처럼 이어집니다.": {
+  "en": "Left open, the door is out of sight and two spaces flow as one.",
+  "zh": "打开后看不到门，两个空间连成一体。"
+ },
+ "영상": {
+  "en": "Video",
+  "zh": "视频"
+ },
+ "예: 서울 마포구": {
+  "en": "e.g. Mapo-gu, Seoul",
+  "zh": "例：首尔麻浦区"
+ },
+ "예약제": {
+  "en": "By appointment",
+  "zh": "预约制"
+ },
+ "예약제 · 운영 시간 확인 중": {
+  "en": "By appointment · Hours TBC",
+  "zh": "预约制 · 营业时间待确认"
+ },
+ "오른쪽": {
+  "en": "Right",
+  "zh": "右"
+ },
+ "오시는 길": {
+  "en": "Directions",
+  "zh": "交通指南"
+ },
+ "오전": {
+  "en": "Morning",
+  "zh": "上午"
+ },
+ "오픈 준비 중": {
+  "en": "Opening soon",
+  "zh": "筹备开业中"
+ },
+ "오후": {
+  "en": "Afternoon",
+  "zh": "下午"
+ },
+ "옵션 종류는 확정 전입니다. 실제 색 · 유리는 쇼룸 샘플로 확인해 주세요.": {
+  "en": "Options are not yet final. Please check actual colors and glass with samples at the showroom.",
+  "zh": "选项尚未最终确定。实际颜色和玻璃请以展厅样品为准。"
+ },
+ "왜 이렇게": {
+  "en": "Why is it",
+  "zh": "为什么"
+ },
+ "왜 이렇게 부드럽지?": {
+  "en": "Why is it so smooth?",
+  "zh": "为什么这么顺滑？"
+ },
+ "왼쪽": {
+  "en": "Left",
+  "zh": "左"
+ },
+ "욕실": {
+  "en": "Bathroom",
+  "zh": "浴室"
+ },
+ "욕실 · 파우더룸 같은 작은 공간에 잘 맞습니다.": {
+  "en": "Well suited to small spaces like bathrooms and powder rooms.",
+  "zh": "很适合浴室 · 化妆间等小空间。"
+ },
+ "운영": {
+  "en": "Hours",
+  "zh": "开放"
+ },
+ "움직임": {
+  "en": "Movement",
+  "zh": "运动方式"
+ },
+ "원하는 날짜와 관심 있는 문을 남겨 주세요.": {
+  "en": "Tell us your preferred date and the doors you're interested in.",
+  "zh": "请留下您希望的日期和感兴趣的门。"
+ },
+ "위 내용에 동의합니다.": {
+  "en": "I agree to the above.",
+  "zh": "我同意以上内容。"
+ },
+ "유리": {
+  "en": "Glass",
+  "zh": "玻璃"
+ },
+ "유리 · 프레임 샘플": {
+  "en": "Glass · frame samples",
+  "zh": "玻璃 · 门框样品"
+ },
+ "유리 두께": {
+  "en": "Glass thickness",
+  "zh": "玻璃厚度"
+ },
+ "유리 박스": {
+  "en": "Glass box",
+  "zh": "玻璃样品箱"
+ },
+ "유리 종류별 조각 샘플": {
+  "en": "Glass swatches by type",
+  "zh": "各类玻璃小样"
+ },
+ "이 공간에 맞는 항목을 준비 중입니다.": {
+  "en": "We're preparing options for this space.",
+  "zh": "适合此空间的款式正在筹备中。"
+ },
+ "이 구성으로 상담 신청": {
+  "en": "Book a consultation with this setup",
+  "zh": "以此配置预约咨询"
+ },
+ "이 디자인의 구성": {
+  "en": "This design's configuration",
+  "zh": "此款设计的配置"
+ },
+ "이 문의 사양": {
+  "en": "Specs for this door",
+  "zh": "此门规格"
+ },
+ "이런 문입니다": {
+  "en": "This is the door",
+  "zh": "就是这样一扇门"
+ },
+ "이렇게 진행됩니다": {
+  "en": "How it works",
+  "zh": "服务流程"
+ },
+ "이름": {
+  "en": "Name",
+  "zh": "姓名"
+ },
+ "이름 · 연락처 · 지역 (필수: 이름 · 연락처)": {
+  "en": "Name · phone number · region (required: name · phone number)",
+  "zh": "姓名 · 联系电话 · 地区（必填：姓名 · 联系电话）"
+ },
+ "이름을 입력해 주세요": {
+  "en": "Enter your name",
+  "zh": "请输入姓名"
+ },
+ "이름을 적어 주세요.": {
+  "en": "Please enter your name.",
+  "zh": "请填写姓名。"
+ },
+ "이메일": {
+  "en": "Email",
+  "zh": "邮箱"
+ },
+ "이야기보다, 한 번 열어 보는 게 빠릅니다": {
+  "en": "Opening one is quicker than any story",
+  "zh": "与其听故事，不如亲手打开一次"
+ },
+ "이용 목적": {
+  "en": "Purpose",
+  "zh": "使用目的"
+ },
+ "인테리어 · 설계": {
+  "en": "Interior design · architecture",
+  "zh": "室内设计 · 建筑设计"
+ },
+ "일자 · 매립 · 손잡이 없는 문까지.": {
+  "en": "Bar, recessed, and even handle-free doors.",
+  "zh": "直条、嵌入式，乃至无把手的门。"
+ },
+ "일자 손잡이": {
+  "en": "Straight bar handle",
+  "zh": "一字把手"
+ },
+ "자료": {
+  "en": "Resource",
+  "zh": "资料"
+ },
+ "자료 요청하기": {
+  "en": "Request materials",
+  "zh": "申请资料"
+ },
+ "자료실": {
+  "en": "Resources",
+  "zh": "资料库"
+ },
+ "자료실 | OPK 엔터프라이즈": {
+  "en": "Resources | OPK Enterprise",
+  "zh": "资料库 | OPK企业合作"
+ },
+ "자료실 · 샘플 박스": {
+  "en": "Resources · Sample box",
+  "zh": "资料库 · 样品箱"
+ },
+ "자료실 보기": {
+  "en": "View resources",
+  "zh": "查看资料库"
+ },
+ "자석식 충돌 방지로 문이 세게 부딪히지 않습니다.": {
+  "en": "Magnetic anti-slam keeps the door from banging shut.",
+  "zh": "磁吸式防撞设计，门不会重重撞上。"
+ },
+ "자체 금형": {
+  "en": "In-house tooling",
+  "zh": "自有模具"
+ },
+ "자체 브랜드로 문을 만들고, 안에는 OPK 시스템을 씁니다. 여러 회사가 OPK 코리아와 함께하고 있습니다.": {
+  "en": "They make doors under their own brands, with the OPK system inside. Many companies work with OPK Korea.",
+  "zh": "他们以自有品牌制造门，内部采用OPK系统。众多企业正与OPK Korea合作。"
+ },
+ "장기 A/S": {
+  "en": "Long-term after-sales service",
+  "zh": "长期售后服务"
+ },
+ "전체": {
+  "en": "All",
+  "zh": "全部"
+ },
+ "전체 자료": {
+  "en": "All resources",
+  "zh": "全部资料"
+ },
+ "전화": {
+  "en": "Phone",
+  "zh": "电话"
+ },
+ "전화 상담": {
+  "en": "Phone consultation",
+  "zh": "电话咨询"
+ },
+ "접이식 도어": {
+  "en": "Folding door",
+  "zh": "折叠式门"
+ },
+ "접히는 마디마다 롤러가 무게를 나눠 가볍게 움직입니다.": {
+  "en": "Rollers at every fold share the weight, so it moves lightly.",
+  "zh": "每个折叠节点都有滑轮分担重量，移动轻盈。"
+ },
+ "접히며 *넓어지는*": {
+  "en": "Folds to open *wide*",
+  "zh": "折叠后*更开阔*"
+ },
+ "접히면서, 벽 하나가 통째로 열립니다.": {
+  "en": "As it folds, an entire wall opens up.",
+  "zh": "折叠之间，整面墙随之打开。"
+ },
+ "정밀 가공": {
+  "en": "Precision machining",
+  "zh": "精密加工"
+ },
+ "제조사": {
+  "en": "Manufacturer",
+  "zh": "制造商"
+ },
+ "조립 · 검수": {
+  "en": "Assembly · inspection",
+  "zh": "组装 · 检验"
+ },
+ "좌우 어느 쪽으로도 열 수 있어 동선이 자유롭습니다.": {
+  "en": "Opens to either side, so you can move freely.",
+  "zh": "左右皆可开启，动线更自由。"
+ },
+ "주방": {
+  "en": "Kitchen",
+  "zh": "厨房"
+ },
+ "주소": {
+  "en": "Address",
+  "zh": "地址"
+ },
+ "주차": {
+  "en": "Parking",
+  "zh": "停车"
+ },
+ "준비 중": {
+  "en": "Coming soon",
+  "zh": "筹备中"
+ },
+ "중국에서 OPK는 문을 움직이는 하드웨어로 알려진 회사입니다. 수많은 문 회사가 OPK 부품으로 문을 만들어 왔습니다.": {
+  "en": "In China, OPK is known as a maker of the hardware that moves doors. Countless door companies have built their doors with OPK components.",
+  "zh": "在中国，OPK是以驱动门的五金而闻名的公司。众多门企一直使用OPK部件来制造门。"
+ },
+ "중앙 회전문": {
+  "en": "Center-pivot door",
+  "zh": "中轴旋转门"
+ },
+ "지금": {
+  "en": "Now",
+  "zh": "现在"
+ },
+ "지도": {
+  "en": "Map",
+  "zh": "地图"
+ },
+ "지도에서 보기": {
+  "en": "View on map",
+  "zh": "在地图上查看"
+ },
+ "지역": {
+  "en": "Region",
+  "zh": "地区"
+ },
+ "직접 만들어 온 시간": {
+  "en": "of making it ourselves",
+  "zh": "亲手制造的岁月"
+ },
+ "직접 만들어 온 회사": {
+  "en": "a company that makes it all itself",
+  "zh": "坚持亲自制造的公司"
+ },
+ "직접 열어 보고 고르는 곳": {
+  "en": "Where you open and choose in person",
+  "zh": "亲手开合、亲自挑选的地方"
+ },
+ "직접 열어 보고,": {
+  "en": "Open it yourself,",
+  "zh": "亲手打开，"
+ },
+ "직접 열어 보는 게 빠릅니다": {
+  "en": "Opening one yourself is quicker",
+  "zh": "亲手打开一次更直观"
+ },
+ "집 안의 다른 문과 같은 프레임 · 유리로 통일감을 줍니다.": {
+  "en": "Matching frames and glass create harmony with the other doors in your home.",
+  "zh": "与家中其他门采用相同门框 · 玻璃，营造统一感。"
+ },
+ "차콜": {
+  "en": "Charcoal",
+  "zh": "炭灰色"
+ },
+ "차콜 그리드": {
+  "en": "Charcoal Grid",
+  "zh": "Charcoal Grid（炭灰格栅）"
+ },
+ "차콜 프레임의 격자로 단단한 인상을 주는 문": {
+  "en": "A charcoal-framed grid that gives a solid, grounded look",
+  "zh": "炭灰门框的格栅，给人坚实稳重之感"
+ },
+ "찾는 자료가 없나요? 파트너 문의에 적어 주시면 보내 드립니다.": {
+  "en": "Can't find what you need? Let us know in a partner inquiry and we'll send it.",
+  "zh": "没有找到所需资料？请在合作咨询中注明，我们会发送给您。"
+ },
+ "채널 준비 중": {
+  "en": "Channel coming soon",
+  "zh": "频道筹备中"
+ },
+ "책임": {
+  "en": "Responsibility",
+  "zh": "负责"
+ },
+ "천장": {
+  "en": "Ceiling",
+  "zh": "天花板"
+ },
+ "천장 노출 · 천장 매립": {
+  "en": "Ceiling-mounted · ceiling-recessed",
+  "zh": "天花明装 · 天花暗装"
+ },
+ "천장 높이 그대로의 공간에서 문을 실제 크기로 열고 닫아 봅니다. 방문은 예약제로 운영합니다.": {
+  "en": "Open and close doors at full size, in a space with real ceiling height. Visits are by appointment only.",
+  "zh": "在保留真实层高的空间里，按实际尺寸开合每一扇门。参观实行预约制。"
+ },
+ "천장 안에 하드웨어를 숨겨 마감이 깔끔합니다.": {
+  "en": "Hardware is hidden in the ceiling for a clean finish.",
+  "zh": "五金藏于天花板内，收口干净利落。"
+ },
+ "천장 홈 *18mm*": {
+  "en": "Ceiling recess *18mm*",
+  "zh": "顶部槽口 *18mm*"
+ },
+ "천장 홈 18mm 안에 레일을 숨기고, 문은 매달린 채 미끄러집니다.": {
+  "en": "The rail hides in an 18mm ceiling recess, and the door glides as it hangs.",
+  "zh": "轨道隐藏在18mm的天花槽内，门悬挂着顺滑移动。"
+ },
+ "천장 홈 폭": {
+  "en": "Ceiling recess width",
+  "zh": "天花槽宽度"
+ },
+ "천장에 매달려 움직이고, 레일이 보이지 않습니다": {
+  "en": "Hangs from the ceiling, with no visible rail",
+  "zh": "悬挂于天花板移动，看不见轨道"
+ },
+ "첨부 · 샘플": {
+  "en": "Attachments · Samples",
+  "zh": "附件 · 样品"
+ },
+ "초안입니다. 법률 검토 후 확정본으로 바꿉니다.": {
+  "en": "This is a draft. It will be finalised after legal review.",
+  "zh": "此为草案，经法律审核后将更新为正式版本。"
+ },
+ "축에 무게가 모여, 큰 문도 손끝으로 돌아가고 닫힐 때 천천히 멈춥니다.": {
+  "en": "With the weight centered on the axis, even a large door turns at a fingertip and slows gently as it closes.",
+  "zh": "重量集中在轴上，大门也能指尖转动，关闭时缓缓停下。"
+ },
+ "출처: OPK 2025 카탈로그 · 옵션에 따라 다를 수 있습니다": {
+  "en": "Source: OPK 2025 catalog · may vary by option",
+  "zh": "来源：OPK 2025产品目录 · 可能因选项而异"
+ },
+ "카카오톡": {
+  "en": "KakaoTalk",
+  "zh": "KakaoTalk"
+ },
+ "카탈로그": {
+  "en": "Catalogue",
+  "zh": "产品目录"
+ },
+ "카탈로그 · 시공 방법 · 교육 자료를 로그인 없이 받을 수 있습니다. 자료는 준비되는 대로 올립니다.": {
+  "en": "Download catalogs, installation guides and training materials without signing in. We'll add materials as they're ready.",
+  "zh": "无需登录即可下载产品目录、安装方法和培训资料。资料将陆续上线。"
+ },
+ "큰 문 한 장이 천천히 돌아 열리는 모습 자체가 공간의 장면이 됩니다.": {
+  "en": "A single large door slowly turning open becomes a scene in itself.",
+  "zh": "一扇大门缓缓转开，本身就成为空间中的一道风景。"
+ },
+ "투명 유리": {
+  "en": "Clear glass",
+  "zh": "透明玻璃"
+ },
+ "파일 선택": {
+  "en": "Choose file",
+  "zh": "选择文件"
+ },
+ "파주": {
+  "en": "Paju",
+  "zh": "坡州"
+ },
+ "파주 쇼룸": {
+  "en": "Paju showroom",
+  "zh": "坡州展厅"
+ },
+ "파주 쇼룸 | OPK": {
+  "en": "Paju showroom | OPK",
+  "zh": "坡州展厅 | OPK"
+ },
+ "파주 쇼룸 보기": {
+  "en": "Visit the Paju showroom",
+  "zh": "查看坡州展厅"
+ },
+ "파주 직영 쇼룸 준비": {
+  "en": "Preparing the Paju flagship showroom",
+  "zh": "筹备坡州直营展厅"
+ },
+ "파주 직영 쇼룸에서 OPK 시스템을 직접 밀어 보세요.": {
+  "en": "Push the OPK system yourself at our Paju flagship showroom.",
+  "zh": "欢迎到坡州直营展厅亲手推一推OPK系统。"
+ },
+ "파주 직영 쇼룸에서 OPK 시스템을 직접 밀어 보세요. 끝에서 천천히 멈춥니다.": {
+  "en": "Push the OPK system yourself at our Paju flagship showroom. It slows to a gentle stop at the end.",
+  "zh": "欢迎到坡州直营展厅亲手推一推OPK系统。到尽头会缓缓停下。"
+ },
+ "파트너 {0}": {
+  "en": "Partner {0}",
+  "zh": "合作伙伴 {0}"
+ },
+ "파트너 문의": {
+  "en": "Partner inquiry",
+  "zh": "合作咨询"
+ },
+ "파트너 문의 | OPK 엔터프라이즈": {
+  "en": "Partner inquiry | OPK Enterprise",
+  "zh": "合作咨询 | OPK企业合作"
+ },
+ "파트너 문의 응대 · 자료 · 샘플 발송": {
+  "en": "Responding to partner inquiries · sending materials and samples",
+  "zh": "答复合作咨询 · 寄送资料与样品"
+ },
+ "파트너 문의 응대, 자료 · 샘플 박스 발송": {
+  "en": "Responding to partner inquiries and sending resources · sample boxes",
+  "zh": "答复合作咨询，寄送资料 · 样品箱"
+ },
+ "파트너 문의: 회사 이름, 담당자, 연락처, 이메일, 명함 · 도면 첨부 파일": {
+  "en": "Partner inquiries: company name, contact person, phone number, email, attached business card · drawings",
+  "zh": "合作咨询：公司名称、负责人、联系电话、电子邮箱、名片 · 图纸附件"
+ },
+ "파트너 문의를 받았습니다": {
+  "en": "We've received your partner inquiry",
+  "zh": "已收到您的合作咨询"
+ },
+ "파트너 문의에서 「시공 기사」 고르기": {
+  "en": "Choose “Installer” in a partner inquiry",
+  "zh": "在合作咨询中选择「安装师傅」"
+ },
+ "파트너 문의하기": {
+  "en": "Send a partner inquiry",
+  "zh": "提交合作咨询"
+ },
+ "파트너의 고객을 침범하지 않습니다": {
+  "en": "We never approach our partners' customers",
+  "zh": "我们不侵犯合作伙伴的客户"
+ },
+ "퍼펙트 슬라이딩": {
+  "en": "Perfect Sliding",
+  "zh": "完美推拉门"
+ },
+ "퍼펙트 슬라이딩 도어": {
+  "en": "Perfect Sliding Door",
+  "zh": "完美推拉门"
+ },
+ "퍼펙트 슬라이딩 도어 시공 가이드": {
+  "en": "Perfect Sliding door installation guide",
+  "zh": "完美推拉门施工指南"
+ },
+ "평일 09:00 – 18:00": {
+  "en": "Weekdays 09:00 – 18:00",
+  "zh": "工作日 09:00 – 18:00"
+ },
+ "포켓도어": {
+  "en": "Pocket Door",
+  "zh": "隐藏式口袋门"
+ },
+ "폴딩도어": {
+  "en": "Folding Door",
+  "zh": "折叠门"
+ },
+ "표시는 꼭 적어 주세요": {
+  "en": "fields are required",
+  "zh": "为必填项"
+ },
+ "프레임": {
+  "en": "Frame",
+  "zh": "门框"
+ },
+ "프레임 색": {
+  "en": "Frame color",
+  "zh": "门框颜色"
+ },
+ "프레임 색 · 단면 샘플": {
+  "en": "Frame colour and cross-section samples",
+  "zh": "门框颜色 · 截面样品"
+ },
+ "프레임 색 · 유리 · 손잡이 · 간살 · 스마트 기능": {
+  "en": "Frame color · glass · handle · muntins · smart features",
+  "zh": "门框颜色 · 玻璃 · 把手 · 格条 · 智能功能"
+ },
+ "플루트(물결) 유리": {
+  "en": "Fluted (reeded) glass",
+  "zh": "长虹（波纹）玻璃"
+ },
+ "피벗도어": {
+  "en": "Pivot Door",
+  "zh": "枢轴门"
+ },
+ "하고 싶은 말": {
+  "en": "Message",
+  "zh": "留言"
+ },
+ "하드웨어": {
+  "en": "Hardware",
+  "zh": "五金"
+ },
+ "하드웨어 구매": {
+  "en": "Hardware purchase",
+  "zh": "五金采购"
+ },
+ "하드웨어 박스": {
+  "en": "Hardware box",
+  "zh": "五金样品箱"
+ },
+ "하이엔드 문을, 우리 집에. 1996년부터 문을 움직이는 부품을 만들어 온 OPK가 한국에서 문 브랜드가 되려 합니다.": {
+  "en": "High-end doors, for your home. OPK has been making the parts that move doors since 1996, and now aims to become a door brand in Korea.",
+  "zh": "把高端门带回家。自1996年起一直制造驱动门的部件的OPK，正努力在韩国成为一个门品牌。"
+ },
+ "하이엔드 문을, 우리 집에. 오래 쓰는 문의 기준이 되겠습니다.": {
+  "en": "High-end doors, for your home. We aim to set the standard for doors that last.",
+  "zh": "把高端门带进你家。我们要成为经久耐用之门的标准。"
+ },
+ "하이엔드 중문을, 우리 집에. 맞춤 고급 중문 OPK 시스템 · 파주 쇼룸 · 엔터프라이즈.": {
+  "en": "High-end interior doors, for your home. OPK System premium custom interior doors · Paju showroom · Enterprise.",
+  "zh": "高端室内门，走进您的家。定制高端室内门OPK系统 · 坡州展厅 · 企业合作。"
+ },
+ "한 번 달면,": {
+  "en": "Install it once,",
+  "zh": "装一次，"
+ },
+ "한 번 달면,\n더는 신경 쓰지 않는 문": {
+  "en": "Install it once,\nand never think about it again",
+  "zh": "装一次，\n从此不再操心的门"
+ },
+ "한 번 달면, 더는 신경 쓰지 않는 문": {
+  "en": "Install it once, and never think about it again",
+  "zh": "装好一次，便无需再操心的门"
+ },
+ "한 짝만 밀면,\n세 짝이 하나처럼": {
+  "en": "Push one panel,\nand three move as one",
+  "zh": "只推一扇，\n三扇如一"
+ },
+ "한 짝만 밀면, 여러 짝이 하나처럼 한쪽으로 겹쳐 열립니다.": {
+  "en": "Push just one panel, and the rest stack open to one side as one.",
+  "zh": "只推一扇，多扇门便如一体般向一侧重叠打开。"
+ },
+ "한 짝만 밀었는데 다 열려요": {
+  "en": "Push one panel, and they all open",
+  "zh": "只推一扇，全部打开"
+ },
+ "한 짝을 밀면 나머지가 따라오니 힘이 거의 들지 않습니다.": {
+  "en": "Push one panel and the others follow, so it takes almost no effort.",
+  "zh": "推动一扇，其余随之而动，几乎不费力。"
+ },
+ "한곳에서 만듭니다": {
+  "en": "Made in one place",
+  "zh": "在一处完成制造"
+ },
+ "한국": {
+  "en": "Korea",
+  "zh": "韩国"
+ },
+ "한국 대표 중문 브랜드": {
+  "en": "Korea’s leading interior door brand",
+  "zh": "韩国代表性室内门品牌"
+ },
+ "한국 법인 OPK 코리아 설립 · 파주 직영 쇼룸 준비": {
+  "en": "Korean subsidiary OPK Korea founded · Paju flagship showroom in preparation",
+  "zh": "成立韩国法人OPK Korea · 筹备坡州直营展厅"
+ },
+ "한국 직영 쇼룸": {
+  "en": "Flagship showroom in Korea",
+  "zh": "韩国直营展厅"
+ },
+ "한국에서 OPK가 가려는 길": {
+  "en": "The road ahead for OPK in Korea",
+  "zh": "OPK在韩国的发展之路"
+ },
+ "한국에서 OPK는 소비자가 알아보는 문 브랜드가 되려 합니다. 그 약속을 지키려고 레일부터 손잡이까지 하나의 「OPK 시스템」으로 만듭니다.": {
+  "en": "In Korea, OPK aims to become a door brand consumers recognize. To keep that promise, we build everything from rail to handle as one “OPK System.”",
+  "zh": "在韩国，OPK希望成为消费者认得出的门品牌。为了兑现这一承诺，我们将从轨道到把手的一切打造成一套「OPK系统」。"
+ },
+ "한국에서 가려는 길": {
+  "en": "Where we're going in Korea",
+  "zh": "在韩国要走的路"
+ },
+ "한쪽 경첩을 중심으로 여는 문 정면도": {
+  "en": "Front view: door swinging on side hinges",
+  "zh": "正视图：以一侧合页为轴开启的门"
+ },
+ "한쪽만 열어도, 가운데에서 양쪽이 함께 열립니다.": {
+  "en": "Open just one side, and both sides part from the center together.",
+  "zh": "只开一侧，两侧便从中间一同打开。"
+ },
+ "한쪽으로 겹쳐 열리는 연동 중문부터 가운데로 도는 피벗 도어까지. 모든 OPK 문은 공간에 맞춰 만들어집니다.": {
+  "en": "From linked interior doors that slide open in overlapping panels to pivot doors that turn on a central axis — every OPK door is made to fit its space.",
+  "zh": "从向一侧叠合开启的联动室内门，到绕中轴旋转的枢轴门。每一扇OPK门都按空间量身打造。"
+ },
+ "함께하는 네 가지 길": {
+  "en": "Four ways to work with us",
+  "zh": "四种合作方式"
+ },
+ "행거도어": {
+  "en": "Hidden Hanger",
+  "zh": "隐藏吊轨门"
+ },
+ "행거도어 천장 매립 시공 가이드": {
+  "en": "Hidden Hanger door ceiling-recessed installation guide",
+  "zh": "隐藏吊轨门顶部嵌入施工指南"
+ },
+ "현관": {
+  "en": "Entrance",
+  "zh": "玄关"
+ },
+ "현장 규모, 필요한 문 방식 · 수량, 받고 싶은 자료 등을 적어 주세요.": {
+  "en": "Tell us the project size, door types and quantities you need, and any materials you'd like.",
+  "zh": "请填写项目规模、所需门的开启方式与数量、希望获取的资料等。"
+ },
+ "현장 규모에 맞춰 시스템 구성과 시공 방법을 함께 정합니다.": {
+  "en": "We work out the system setup and installation method together to fit the scale of each project.",
+  "zh": "根据项目规模，共同确定系统配置和施工方式。"
+ },
+ "현재 위치": {
+  "en": "You are here",
+  "zh": "当前位置"
+ },
+ "형식": {
+  "en": "Format",
+  "zh": "格式"
+ },
+ "홈으로": {
+  "en": "Back to home",
+  "zh": "返回首页"
+ },
+ "확인 연락": {
+  "en": "Confirmation call",
+  "zh": "确认联系"
+ },
+ "확인 중": {
+  "en": "TBC",
+  "zh": "待确认"
+ },
+ "확인된 숫자만 싣습니다": {
+  "en": "We only publish verified numbers",
+  "zh": "只刊登经过确认的数字"
+ },
+ "확인된 연혁만 싣습니다. 나머지 연혁은 확인 후 추가합니다.": {
+  "en": "We only list verified milestones. Others will be added once confirmed.",
+  "zh": "只刊登经过确认的历程。其余历程确认后补充。"
+ },
+ "확정되면 안내합니다": {
+  "en": "Announced once finalized",
+  "zh": "确定后公布"
+ },
+ "활짝 열면 벽이 사라진 듯 공간이 넓어집니다.": {
+  "en": "Open it fully, and the space widens as if the wall were gone.",
+  "zh": "完全打开，空间宽敞得仿佛墙壁消失了。"
+ },
+ "회사": {
+  "en": "Company",
+  "zh": "公司"
+ },
+ "회사 | OPK": {
+  "en": "Company | OPK",
+  "zh": "公司 | OPK"
+ },
+ "회사 이름": {
+  "en": "Company name",
+  "zh": "公司名称"
+ },
+ "회사 이름 · 담당자 · 연락처 · 이메일 · 첨부 파일": {
+  "en": "Company name · contact person · phone · email · attachments",
+  "zh": "公司名称 · 负责人 · 联系电话 · 邮箱 · 附件"
+ },
+ "회사 이름을 적어 주세요.": {
+  "en": "Please enter your company name.",
+  "zh": "请填写公司名称。"
+ },
+ "회신": {
+  "en": "Reply",
+  "zh": "回复"
+ },
+ "희망 날짜": {
+  "en": "Preferred date",
+  "zh": "希望日期"
+ },
+ "희망 시간": {
+  "en": "Preferred time",
+  "zh": "希望时间"
+ },
+ "히든 도어": {
+  "en": "Hidden door",
+  "zh": "隐藏门"
+ },
+ "보이는 곳은 단정하게.": {
+  "en": "Restrained where seen.",
+  "zh": "看得见的地方，简洁。"
+ },
+ "보이지 않는 곳은 정밀하게.": {
+  "en": "Precise where unseen.",
+  "zh": "看不见的地方，精密。"
+ },
+ "부드러움이": {
+  "en": "Smoothness",
+  "zh": "顺滑"
+ },
+ "보는 사람은 디자인을 기억하고, 쓰는 사람은 움직임을 기억합니다. OPK는 둘 다 남기려고, 한 번 더 재고 한 번 더 밀어 봅니다.": {
+  "en": "Those who look remember the design; those who use it remember the motion. To leave both, OPK measures once more and pushes once more.",
+  "zh": "看的人记住设计，用的人记住动作。为了两者都留下，OPK多量一次，多推一次。"
+ },
+ "설명보다,": {
+  "en": "Rather than explaining,",
+  "zh": "与其解释，"
+ },
+ "만듭니다.": {
+  "en": "ten quiet years.",
+  "zh": "安静。"
+ },
+ "전체 메뉴": {
+  "en": "Full menu",
+  "zh": "全部菜单"
+ },
+ "기업 · 파트너": {
+  "en": "Business · partners",
+  "zh": "企业 · 合作伙伴"
+ },
+ "Copyright © 2026 (주)오피케이코리아 All Rights Reserved.": {
+  "en": "Copyright © 2026 OPK Korea Co., Ltd. All Rights Reserved.",
+  "zh": "Copyright © 2026 OPK韩国株式会社 All Rights Reserved."
+ },
+ "주 메뉴": {
+  "en": "Main menu",
+  "zh": "主菜单"
+ },
+ "메뉴 열기": {
+  "en": "Open menu",
+  "zh": "打开菜单"
+ },
+ "메뉴 닫기": {
+  "en": "Close menu",
+  "zh": "关闭菜单"
+ },
+ "재고,": {
+  "en": "measures,",
+  "zh": "测量，"
+ },
+ "깎고,": {
+  "en": "machines,",
+  "zh": "切削，"
+ },
+ "밀어 보고,": {
+  "en": "pushes,",
+  "zh": "推一推，"
+ },
+ "닫아 봅니다.": {
+  "en": "and closes.",
+  "zh": "再关一关。"
+ },
+ "치수가 먼저": {
+  "en": "Dimensions first",
+  "zh": "尺寸优先"
+ },
+ "부품이 기초": {
+  "en": "Parts are the base",
+  "zh": "部件是基础"
+ },
+ "디테일이 기준": {
+  "en": "Detail is the standard",
+  "zh": "细节是标准"
+ },
+ "조용함이 결과": {
+  "en": "Quiet is the result",
+  "zh": "安静是结果"
+ },
+ "문을 정합니다.": {
+  "en": "defines the door.",
+  "zh": "决定一扇门。"
+ },
+ "처음부터,": {
+  "en": "From the start,",
+  "zh": "从一开始，"
+ },
+ "하나의 시스템으로.": {
+  "en": "as one system.",
+  "zh": "就是一套系统。"
+ },
+ "한 번 열어 보는 게 빠릅니다.": {
+  "en": "opening it once says more.",
+  "zh": "不如亲手打开一次。"
+ },
+ "미끄러지고, 멈추고, 닫히는": {
+  "en": "Sliding, stopping, closing —",
+  "zh": "滑动、停止、关上，"
+ },
+ "그 짧은 순간을 위해": {
+  "en": "for that brief moment,",
+  "zh": "为了那短短一瞬，"
+ },
+ "OPK는 보이지 않는 곳까지": {
+  "en": "OPK builds even where no one looks —",
+  "zh": "OPK连看不见的地方"
+ },
+ "✦ 좋은 문은 한 겹, 한 겹 알게 됩니다.": {
+  "en": "✦ A good door reveals itself layer by layer.",
+  "zh": "✦ 好门，要一层一层才懂。"
+ },
+ "© 2026 (주)오피케이코리아 ·": {
+  "en": "© 2026 OPK Korea Co., Ltd. ·",
+  "zh": "© 2026 OPK Korea 株式会社 ·"
+ },
+ "천장 높이와 벽 사이 폭을 실측하고 나서야 문을 그립니다.": {
+  "en": "We measure the ceiling height and wall gap before we draw a door.",
+  "zh": "先实测天花板高度与墙间宽度，再画门。"
+ },
+ "레일 · 롤러 · 댐퍼를 금형부터 직접 만듭니다.": {
+  "en": "We make rails, rollers and dampers ourselves, from the mould up.",
+  "zh": "轨道 · 滑轮 · 阻尼器，从模具开始亲手制作。"
+ },
+ "이음새 · 틈 · 맞춤은 설치 전에 정해 둡니다.": {
+  "en": "Joints, gaps and fits are settled before installation.",
+  "zh": "接缝 · 缝隙 · 对位，在安装前就已定好。"
+ },
+ "무거운 유리문이 손끝 하나로, 소리 없이 멈춥니다.": {
+  "en": "A heavy glass door moves with a fingertip and stops without a sound.",
+  "zh": "沉重的玻璃门，一根手指推动，无声停下。"
+ },
+ "OUR APPROACH — OPK는 문 하나를 이렇게 만듭니다": {
+  "en": "OUR APPROACH — this is how OPK makes a door",
+  "zh": "OUR APPROACH — OPK 这样做一扇门"
+ },
+ "문": {
+  "en": "door",
+  "zh": "门"
+ }
+}

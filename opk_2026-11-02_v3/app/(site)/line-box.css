@@ -1,0 +1,33 @@
+/* ─────────────────────────────────────────────────────────────
+ * 1px 칸 틀 (2026-10-28). r-base.css 뒤에 불러와 덮어쓴다.
+ * 초록(OPK 로고 #6EB92B) · 검정 · 흰색 세 가지만, 1px 검은 선 상자, 모서리 없음, 큰 글자는 400~500.
+ * 세로 띠: 오른쪽 = 다른 묶음들, 왼쪽 = 지금 묶음(+ ← 홈). 본문 · 검정 상담 띠는 띠 사이에, 초록 푸터는 화면 끝까지 띠를 덮는다.
+ * ───────────────────────────────────────────────────────────── */
+:root {
+  --g: #6eb92b; --ink: #111;
+  --sw: clamp(44px, 3.4vw, 60px); /* 띠 하나 폭 */
+  --sl: 0px; --sr: calc(var(--sw) * 4);
+  --mt: clamp(14px, 2vw, 32px); /* 위 상자 높이 · 위치 */
+  --mb: 56px;
+  --hh: calc(var(--mt) + var(--mb) + 12px);
+}
+@media (max-width: 900px) { :root { --sw: 0px; --sl: 0px; --sr: 0px; --mb: 46px; } }
+
+.c-main { margin-left: var(--sl); margin-right: var(--sr); }
+.c-main { background: #fff; }
+/* 서브페이지의 예전 알약 버튼 · 칩도 네모로 */
+html body :is(.cm-cta, .sbx-btn, .cf-submit .btn, .cf-done-acts .btn, .pth-btn, .sbx-more, .dac-more, .dl-chips button, .cf-chips span, .bd-cat) { border-radius: 0 !important; }
+
+/* 사진 카드 호버 — 사진이 흑백으로 가라앉고 아래에서 초록 그라데이션이 차오른다, ↗ 칸도 초록.
+ * 홈 문 방식 줄(.mh-row) · 서브 끝 띠(.mbd-row) · 서브 카드(.sbx-cards · .dl-grid) 공통 */
+:is(.mh-row-img, .mbd-img, .sbx-cards figure:not(.sbx-movie), .dl-grid figure) { position: relative; }
+:is(.mh-row-img, .mbd-img, .sbx-cards figure:not(.sbx-movie), .dl-grid figure)::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(0deg, var(--g) 0%, color-mix(in srgb, var(--g) 70%, transparent) 30%, color-mix(in srgb, var(--g) 18%, transparent) 70%, transparent 100%);
+  mix-blend-mode: hard-light; opacity: 0; transform: translateY(40%); transition: opacity .6s ease, transform .8s cubic-bezier(.2, .7, .2, 1);
+}
+:is(.mh-row-img, .mbd-img, .sbx-cards figure, .dl-grid figure) img { transition: transform 1s cubic-bezier(.2, .7, .2, 1), filter .6s ease !important; }
+@media (hover: hover) {
+  :is(.mh-row, .mbd-row, .sbx-cards li, .dl-grid li):hover :is(.mh-row-img, .mbd-img, figure:not(.sbx-movie))::after { opacity: 1; transform: none; }
+  :is(.mh-row, .mbd-row, .sbx-cards li, .dl-grid li):hover :is(.mh-row-img, .mbd-img, figure:not(.sbx-movie)) img { filter: grayscale(.85) contrast(1.05); }
+}

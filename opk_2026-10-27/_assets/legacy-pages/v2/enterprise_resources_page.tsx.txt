@@ -1,0 +1,28 @@
+import type { Metadata } from "next";
+import { resources } from "@/content/site";
+import { Ga } from "@/components/site/ui";
+import { WdHero, WdCta, WdDisplay, WdLabels, WdRows } from "@/components/site/wide";
+import ScrollFx from "@/components/site/ScrollFx";
+
+export const metadata: Metadata = { title: "자료실 | OPK 엔터프라이즈" };
+
+/** 자료실 — 와이드 레이아웃(wide.tsx). 큰 제목 → 분류별 번호 목록 → 큰 CTA. 예전 페이지: _assets/legacy-pages */
+export default function ResourcesPage() {
+  const cats = Array.from(new Set(resources.map((r) => r.cat)));
+  return (
+    <div className="wd">
+      <ScrollFx />
+      <WdHero img="/media/doors/pocket-2.jpg" small="Enterprise · 자료실" en="Resources" lines={["카탈로그 · 시공 방법 · 교육 자료,", "로그인 없이 받을 수 있습니다"]} left="자료 준비 중 (가)" right={`${resources.length} files`} />
+      {cats.map((c) => (
+        <WdRows
+          key={c}
+          title={c}
+          rows={resources
+            .filter((r) => r.cat === c)
+            .map((r) => ({ name: r.title, value: `${r.format} · ${r.size} · ${r.ready ? "내려받기 →" : "준비 중"}` }))}
+        />
+      ))}
+      <WdCta eyebrow="찾는 자료가 없나요?" title={<>필요한 자료를<br />알려 주세요</>} desc="파트너 문의에 적어 주시면 보내 드립니다." cta="자료 요청하기" img="/media/doors/pocket-2.jpg" href="/enterprise/contact" secondary={{ label: "엔터프라이즈로", href: "/enterprise" }} />
+    </div>
+  );
+}

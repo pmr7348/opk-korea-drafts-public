@@ -1,0 +1,158 @@
+/* ─────────────────────────────────────────────────────────────
+ * 서브페이지 본문 — 메인 컨셉 (2026-11-03 v2)
+ * 미색 바탕 · 먹색 큰 한국어(굵고 또렷한 제목) · 섹션 번호 앞 초록 「o」 · 사진은 제 색 · 둥근 모서리 8px · 가는 1px 선
+ * 바탕 규칙은 globals.css / base.css(예전 흰 바탕), 여기서 .sub 안을 메인 컨셉으로 덮는다.
+ * 예전 추적 카메라 검은 서브 테마는 sub-track.css (지금은 불러오지 않음).
+ * ───────────────────────────────────────────────────────────── */
+.sub { --ink: var(--st-ink); --line: var(--st-line); --muted: var(--st-dim); background: var(--st-bg); color: var(--st-ink); counter-reset: sx; display: flow-root; }
+.sub p, .sub dd, .sub li { color: inherit; }
+
+/* ── 머리 ── */
+.subh { padding-top: clamp(20px, 3vh, 36px); }
+.subh-top { padding-bottom: 14px; border-bottom: 1px solid var(--st-line); }
+.sub-crumbs { font-size: 13.5px; font-weight: 600; color: var(--st-dim); }
+.sub-crumbs a:hover { color: var(--st-ink); }
+.sub-crumbs [aria-current] { color: var(--st-ink); }
+.subh-k { margin-top: clamp(40px, 7vh, 80px); }
+.subh-main { margin-top: 20px; padding: 0 0 clamp(36px, 6vh, 64px); border: 0; background: none; align-items: end; gap: clamp(24px, 4vw, 80px); }
+.subh-main h1 { margin: 0; font-size: clamp(38px, 4.6vw, 80px); font-weight: 700; line-height: 1.18; letter-spacing: -0.055em; color: var(--st-ink); word-break: keep-all; }
+.subh-desc { font-size: clamp(16px, 1.2vw, 19px); line-height: 1.75; color: var(--st-dim); word-break: keep-all; }
+.subh-meta { margin-top: 26px; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0 20px; }
+.subh-meta div { display: grid; gap: 6px; padding: 14px 0 0; border-top: 1px solid var(--st-line); }
+.subh-meta dt { font-size: 12.5px; font-weight: 600; color: var(--st-dim); }
+.subh-meta dd { font-size: 16px; font-weight: 700; color: var(--st-ink); }
+.subh-img { border-radius: 8px; margin-top: 0; }
+
+/* ── 사진 — 둥근 모서리, 제 색 ── */
+.sub figure { border-radius: 8px; overflow: hidden; }
+.sbx-photo, .sbx-cam { background: #e6e3dc; }
+.sbx-cam img, .sbx-split-cam img, .sbx-band-cam img, .sbx-card-cam img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1.2s var(--e); }
+.sbx-cam, .sbx-photo.sbx-cam { position: relative; margin: clamp(24px, 4vw, 48px) 0 0; height: auto; aspect-ratio: 21 / 9; max-height: 78vh; }
+.sbx-split-cam { position: relative; margin: 28px 0 0; width: min(420px, 100%); aspect-ratio: 4 / 3; }
+.sbx-band-cam { position: relative; margin: 0; aspect-ratio: 16 / 10; }
+.sbx-card-cam { background: #e6e3dc; }
+.sbx-cards a:hover .sbx-card-cam img, .dl-grid a:hover .sbx-card-cam img { transform: scale(1.05); }
+.sbx-card-n { position: absolute; left: 12px; top: 12px; z-index: 2; display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 999px; background: rgba(22, 23, 22, .55); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); color: #fff; font-family: var(--f-disp), sans-serif; font-size: 12px; font-weight: 600; }
+.sbx-image-note { z-index: 4; font-size: 11px; font-weight: 600; color: rgba(255, 255, 255, .85); text-shadow: 0 1px 6px rgba(0, 0, 0, .4); }
+.sub .sbx-badge { top: auto; bottom: 12px; left: 12px; z-index: 3; }
+.sub .door-sketch-card { background: #fbfaf7 !important; outline: 1px solid var(--st-line); outline-offset: -1px; }
+.sub a:hover .door-sketch-card { outline-color: var(--opk-g); }
+.sbx-cap { font-size: 12.5px; color: var(--st-dim); }
+
+/* ── 섹션 머리 — 초록 「o」 + 01 · 02 … ── */
+.sbx-head h2, .sbx-split-l h2 { color: var(--st-ink); font-size: clamp(28px, 2.6vw, 46px); font-weight: 700; line-height: 1.25; letter-spacing: -0.05em; word-break: keep-all; }
+.sbx-head h2::before, .sbx-split-l h2::before { counter-increment: sx; content: counter(sx, decimal-leading-zero); display: block; width: fit-content; margin-bottom: 16px; padding-left: 22px;
+  background: url(/media/opk-o-g.svg) left center / 14px no-repeat; font-family: var(--f-disp), sans-serif; font-size: 13px; font-weight: 600; letter-spacing: .02em; color: var(--st-ink); }
+.sbx-note { font-size: 14px; color: var(--st-dim); }
+
+/* 숫자 줄 */
+.sbx-stats li { background: none !important; border-top: 1px solid var(--st-ink); padding-top: 20px; }
+.sbx-stats .l { font-size: 13.5px; font-weight: 600; color: var(--st-dim); }
+.sbx-stats .v, .sbx-stats .v.v-text { font-family: var(--f-disp), sans-serif; font-weight: 600; letter-spacing: -0.05em; color: var(--st-ink); }
+.sbx-stats .v { font-size: clamp(48px, 5vw, 92px); line-height: 1.05; }
+.sbx-stats .v.v-text { font-family: inherit; font-size: clamp(26px, 2.2vw, 40px); font-weight: 700; line-height: 1.3; }
+.sbx-stats .v small { font-family: inherit; font-size: 15px; font-weight: 700; letter-spacing: 0; color: var(--opk-g); margin-left: 6px; }
+.sbx-stats .s { color: var(--st-dim); }
+.sbx-stats ul > li:nth-child(even) { margin-top: 0; }
+
+/* 왼쪽 제목 · 오른쪽 정보 줄 */
+.sbx-split { border-top: 1px solid var(--st-line); background: none; }
+.sbx-split-r > p { color: var(--st-dim); line-height: 1.8; }
+.sub .sbx-split-r { gap: 0; }
+.sub .sbx-split-r > p + p { margin-top: 14px; }
+.sub .sbx-split-r > p + .sbx-box, .sub .sbx-split-r > .sbx-box:first-child { margin-top: 28px; }
+.sub .sbx-box, .sub .sbx-split-r > .sbx-box:first-of-type, .sub .sbx-split-r > p + .sbx-box { position: relative; background: none !important; background-image: none !important; border: 0; border-top: 1px solid var(--st-line); padding: 24px 0 26px; }
+.sub .sbx-split-r > .sbx-box:first-of-type, .sub .sbx-split-r > p + .sbx-box { border-top-color: var(--st-ink); }
+.sub .sbx-split-r > .sbx-box:last-of-type { border-bottom: 1px solid var(--st-line); }
+.sub .sbx-box::before { content: ""; position: absolute; left: 0; top: -1px; width: 0; height: 2px; background: var(--opk-g); transition: width .5s var(--e); }
+.sub .sbx-box:hover::before { width: 100%; }
+.sbx-box h3 { font-size: 19px; font-weight: 700; letter-spacing: -0.03em; color: var(--st-ink); }
+.sbx-box-body, .sbx-box dd { color: var(--st-dim); }
+.sbx-box dl > div { background: none !important; border-top: 1px solid var(--st-line); }
+.sbx-box dt { font-size: 14px; font-weight: 700; color: var(--st-ink); }
+.sbx-box b { color: var(--st-ink); }
+.sbx-link { color: var(--st-ink); text-decoration: underline; text-decoration-color: var(--opk-g); text-underline-offset: 4px; }
+.tag-ga { display: inline-flex; align-items: center; height: 22px; padding: 0 8px; margin-left: 6px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--st-ink) 30%, transparent); background: none; font-size: 11.5px; font-weight: 600; color: var(--st-dim); vertical-align: middle; }
+
+/* 카드 */
+.sbx-cards { border-top: 1px solid var(--st-line); background: none; }
+.sbx-cards h3, .dl-grid h3 { margin-top: 14px; color: var(--st-ink); font-size: 18px; font-weight: 700; letter-spacing: -0.03em; transition: color .2s; }
+.sbx-cards li p, .dl-grid p { color: var(--st-dim); }
+.sbx-cards a:hover h3, .dl-grid a:hover h3 { color: color-mix(in srgb, var(--st-ink) 70%, var(--opk-g)); }
+.sbx-movie { border: 1px solid var(--st-line); }
+
+/* 비교 */
+.cmp, .sbx-compare .cmp { background: none; }
+.cmp-side select { border-radius: 10px; }
+
+/* 마지막 띠 — 큰 한 줄 + 둥근 사진, 위에 「o」 Visit 라벨 */
+.c-main .sbx-band { background: none; color: var(--st-ink); border-top: 1px solid var(--st-line); background-image: none; }
+.c-main .sbx-band h2 { font-size: clamp(34px, 3.8vw, 66px); font-weight: 700; line-height: 1.2; letter-spacing: -0.055em; word-break: keep-all; }
+.c-main .sbx-band h2::before { content: "VISIT — 파주 직영 쇼룸"; display: block; width: fit-content; margin-bottom: 20px; padding-left: 22px; background: url(/media/opk-o-g.svg) left center / 14px no-repeat;
+  font-family: var(--f-disp), sans-serif; font-size: 13px; font-weight: 600; letter-spacing: .02em; color: var(--st-ink); }
+.c-main .sbx-band p { color: var(--st-dim); }
+
+/* 이전 · 다음 */
+.sbx-pager { border-top: 1px solid var(--st-line); background: none; }
+.sbx-pager a { color: var(--st-ink); font-weight: 700; letter-spacing: -0.03em; }
+.sbx-pager a span { font-size: 13px; font-weight: 600; color: var(--opk-g); }
+.sbx-pager a:hover { color: var(--st-dim); text-decoration: none; }
+
+/* ── 도어 목록 ── */
+.dl-bar { border-color: var(--st-line); }
+.dl-tabs button { color: color-mix(in srgb, var(--st-ink) 35%, transparent); font-weight: 700; letter-spacing: -0.04em; }
+.dl-tabs button.on { color: var(--st-ink); background: none; box-shadow: inset 0 -2px 0 var(--opk-g); }
+.dl-tabs small { font-family: var(--f-disp), sans-serif; color: var(--opk-g); }
+.dl-count { color: var(--st-dim); font-size: 13.5px; font-weight: 600; }
+.dl-count b { color: var(--opk-g); }
+.dl-empty { color: var(--st-dim); }
+.dl-grid figure { border-radius: 8px; }
+
+/* ── 신청서 · 표 · 안내 ── */
+.sub-info { border-color: var(--st-line); }
+.sub-info dt { color: var(--st-ink); font-weight: 700; }
+.sub-info dd { color: var(--st-dim); }
+.sub-notice { background: color-mix(in srgb, var(--st-ink) 4%, transparent) !important; border: 0; border-radius: 10px; padding: clamp(18px, 2vw, 28px) clamp(20px, 2.4vw, 34px); }
+.sub-notice li { color: var(--st-dim); }
+.sub-notice li::before { border-radius: 50%; background: var(--opk-g); }
+.cf, .cf-sec, .cf-table, .cf-done { background: none !important; }
+.cf { border-top: 1px solid var(--st-ink); }
+.cf-sec { border-bottom: 1px solid var(--st-line); }
+.cf-sec h2, .cf-sec h3, .cf legend, .cf label, .cf-label { color: var(--st-ink); }
+.cf-req, .cf .req { color: var(--opk-g); }
+.cf-hint, .cf small, .cf-help { color: var(--st-dim); }
+.sub input[type="text"], .sub input[type="tel"], .sub input[type="email"], .sub input[type="date"], .sub input[type="number"], .sub input:not([type]), .sub select, .sub textarea {
+  background: #fbfaf7; color: var(--st-ink); border: 1px solid color-mix(in srgb, var(--st-ink) 18%, transparent); border-radius: 10px; color-scheme: light; transition: border-color .2s, box-shadow .2s; }
+.sub input:focus, .sub select:focus, .sub textarea:focus { outline: none; border-color: var(--opk-g); box-shadow: 0 0 0 3px color-mix(in srgb, var(--opk-g) 22%, transparent); }
+.sub input::placeholder, .sub textarea::placeholder { color: color-mix(in srgb, var(--st-ink) 35%, transparent); }
+.sub input[type="radio"], .sub input[type="checkbox"] { accent-color: var(--opk-g); }
+.cf-table th, .cf-table td { color: var(--st-dim); border-color: var(--st-line); background-image: none !important; border-bottom: 1px solid var(--st-line) !important; }
+.cf-table th { color: var(--st-ink); font-size: 14px; font-weight: 700; }
+.cf-table { border-top: 1px solid var(--st-ink); }
+.cf-done h2, .cf-done h3 { color: var(--st-ink); }
+.cf-done p { color: var(--st-dim); }
+.sub .file, .sub .cf-file { color: var(--st-dim); border-color: color-mix(in srgb, var(--st-ink) 18%, transparent); background: #fbfaf7; border-radius: 10px; }
+
+/* 자료실 표 */
+.bd-table thead th { color: var(--st-dim); font-size: 13px; font-weight: 600; }
+.bd-table td { color: var(--st-ink); }
+.bd-table tbody tr:hover td { background-color: color-mix(in srgb, var(--st-ink) 3%, transparent); }
+.bd-table tbody tr:hover td:first-child, .bd-table td a:hover { color: color-mix(in srgb, var(--st-ink) 60%, var(--opk-g)); }
+.sub .bd-cat { color: var(--st-ink); border-color: color-mix(in srgb, var(--st-ink) 25%, transparent); background: none; }
+.sub .bd-table td.n { font-family: var(--f-disp), sans-serif; font-size: 13px; color: var(--st-dim); }
+.sub .bd-wait { font-size: 12.5px; color: var(--st-dim); }
+
+/* 개인정보 같은 긴 글 */
+.sbx-prose, .sbx-prose p, .sbx-prose li { color: var(--st-dim); }
+.sbx-prose h2, .sbx-prose h3, .sbx-prose strong { color: var(--st-ink); }
+
+/* 맞춤 패널(디자인 페이지) */
+.czp-fixed, .czp-body { background: var(--st-bg); color: var(--st-ink); }
+
+@media (max-width: 900px) {
+  .sbx-cam, .sbx-photo.sbx-cam { aspect-ratio: 4 / 3; }
+  .subh-main h1 { font-size: clamp(32px, 8vw, 44px); }
+}
+
+/* 사진 둘 · 넷 칸도 둥글게 */
+.sbx-pair img, .sbx-grid4 img, .sub .media img { border-radius: 8px; }

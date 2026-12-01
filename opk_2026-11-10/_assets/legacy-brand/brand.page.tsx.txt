@@ -1,0 +1,75 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { brandFacts, TAGLINE, vision } from "@/content/site";
+import { Closing, Ga, Img, PageHero, SectionHead, SubTabs } from "@/components/site/ui";
+import { brandTabs } from "@/components/site/brandTabs";
+
+export const metadata: Metadata = { title: "OPK 이야기 | OPK" };
+
+export default function BrandPage() {
+  return (
+    <>
+      <PageHero
+        en="Our Story"
+        crumbs={[{ label: "브랜드" }]}
+        eyebrow="The OPK story"
+        title={<>{TAGLINE}</>}
+        lead="하이엔드 문을, 우리 집에. OPK는 1996년부터 문을 움직이는 부품을 직접 만들어 온 회사입니다. 그 시간을 이제 한국의 집 안 문 한 짝에 담습니다."
+      >
+        <p style={{ marginTop: 14 }}><Ga /> <span style={{ fontSize: 14, color: "var(--muted)" }}>사이트 한 문장은 확정 전입니다</span></p>
+      </PageHero>
+      <SubTabs items={brandTabs} current="/brand" />
+
+      <section className="mhero" style={{ height: "min(72vh, 720px)" }} aria-label="OPK 브랜드 영상">
+        <video src="/media/de/perfect-europe.mp4" poster="/media/de/perfect-europe-hw.jpg" muted loop playsInline autoPlay />
+      </section>
+
+      <section className="sec-pad">
+        <div className="wrap">
+          <div className="bigfacts">
+            {brandFacts.map((f) => (
+              <div key={f.label}>
+                <b>{f.value}</b>
+                <span>{f.label}</span>
+                <small>{f.note}</small>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="sec-pad sec-grey">
+        <div className="wrap split">
+          <Img src="/media/de/system-opk.jpg" alt="OPK 문이 달린 거실" staged />
+          <div>
+            <p className="eyebrow">Why OPK</p>
+            <h2>보이지 않는 곳까지 만든 사람이, 문을 만듭니다</h2>
+            <p>중국에서 OPK는 문을 움직이는 하드웨어로 알려진 회사입니다. 수많은 문 회사가 OPK 부품으로 문을 만들어 왔습니다.</p>
+            <p>한국에서 OPK는 하드웨어가 아니라, 소비자가 알아보는 문 브랜드가 되려 합니다. 한 번 달면 더는 신경 쓰지 않아도 되는 문. 그 약속을 지키려고 레일부터 손잡이까지 하나의 「OPK 시스템」으로 만듭니다.</p>
+            <div className="acts">
+              <Link href="/brand/system" className="btn btn-dark">왜 이렇게 부드럽지?</Link>
+              <Link href="/brand/company" className="btn btn-line">회사 보기</Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="sec-pad">
+        <div className="wrap wrap-narrow" style={{ marginLeft: "auto", marginRight: "auto" }}>
+          <SectionHead eyebrow="Vision in Korea" title="한국에서 OPK가 가려는 길" desc="아래 일정은 계획 예시이며 확정되지 않았습니다." />
+          <ol className="tl">
+            {vision.map((v, i) => (
+              <li key={v.title} className={i === 0 ? "now" : ""}>
+                <p className="when">{v.when}</p>
+                <h3>{v.title}</h3>
+                <p>{v.desc}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <Closing title="이야기보다, 한 번 열어 보는 게 빠릅니다" desc="파주 직영 쇼룸에서 OPK 시스템을 직접 경험해 보세요." secondary={{ label: "도어 보기", href: "/doors" }} />
+    </>
+  );
+}

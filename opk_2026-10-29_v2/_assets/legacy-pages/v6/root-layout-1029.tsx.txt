@@ -1,0 +1,24 @@
+import type { Metadata, Viewport } from "next";
+import { Instrument_Serif } from "next/font/google";
+import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
+import "./globals.css";
+
+/** v4 세리프 — Instrument Serif (보통 · 이탤릭), --f-is 로 (site)/e.css 의 --serif 가 받는다. 산세리프 Satoshi는 public/fonts */
+const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], variable: "--f-is", display: "swap" });
+
+export const metadata: Metadata = {
+  title: "OPK | 한 번 달면, 더는 신경 쓰지 않는 문",
+  description: "하이엔드 중문을, 우리 집에. 맞춤 고급 중문 OPK 시스템 · 파주 쇼룸 · 엔터프라이즈.",
+};
+
+export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#ffffff" };
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="ko" className={serif.variable} suppressHydrationWarning>
+      <body>
+        {children}
+      </body>
+    </html>
+  );
+}

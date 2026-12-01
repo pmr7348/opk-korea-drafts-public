@@ -1,0 +1,51 @@
+/* 11-18 dasom-v2: 홈 「왜 이렇게 부드럽지?」 — gak 사진 카드가 옆으로 흐르는 구간(RSmoothCards · home-r.css 11-17 블록). 제목은 다솜 홈 구간 제목 규칙(48 · 모바일 28 · 400) */
+.rsc { --fs-14: clamp(14px, 0.972vw, 15px); --fs-16: clamp(16px, 1.111vw, 17px); --fs-18: clamp(18px, 1.25vw, 19px); --fs-22: clamp(19px, 1.528vw, 24px); --fs-48: clamp(32px, 3.333vw, 52px); }
+/* ── 11-17: 왜 이렇게 부드럽지? — 고정 + 옆으로 흐르는 사진 카드 (RSmoothCards · 레퍼런스 toss.im) ── */
+.rsc { position: relative; z-index: 2; background: #f5f5f5; }
+.rsc-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; display: flex; flex-direction: column; justify-content: center; gap: clamp(28px, 4.4vh, 52px); padding: calc(var(--hh) + 2vh) 0 4vh; }
+.rsc-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; padding: 0 var(--sx); }
+.rsc-label { display: inline-block; font-size: var(--fs-14); font-weight: 600; color: var(--opk-color-palette-green-700); padding-bottom: 4px; border-bottom: 1px solid currentColor; }
+.rsc-head { margin-top: clamp(14px, 2vh, 22px); }
+.rsc-head span { display: block; font-size: var(--fs-18); font-weight: 400; color: var(--opk-color-fg-neutral-muted); letter-spacing: -0.03em; }
+.rsc-head b { display: block; margin-top: 6px; font-size: var(--fs-48); font-weight: 600; line-height: 1.25; letter-spacing: -0.045em; color: var(--opk-color-fg-neutral); }
+.rsc-more { flex: none; font-size: var(--fs-16); font-weight: 600; color: var(--opk-color-fg-neutral); border-bottom: 1px solid var(--opk-color-stroke-neutral-contrast); padding-bottom: 4px; }
+.rsc-more span { display: inline-block; transition: transform .3s; } .rsc-more:hover span { transform: translateX(4px); }
+.rsc-track { --cw: clamp(280px, calc(50svh * .8), 500px); display: flex; gap: clamp(16px, 1.6vw, 28px); margin: 0; padding: 0 var(--sx); list-style: none; width: max-content; will-change: transform; }
+.rsc-track::after { content: ""; flex: 0 0 calc(var(--sx) - clamp(16px, 1.6vw, 28px)); }
+.rsc-track > li { flex: 0 0 var(--cw); display: flex; flex-direction: column; background: #fff; padding: 10px 10px 0; transition: box-shadow .5s; }
+.rsc-track > li.on { box-shadow: 0 18px 50px rgba(21, 23, 21, .08); }
+.rsc-track figure { position: relative; margin: 0; aspect-ratio: 4 / 5; overflow: hidden; background: var(--opk-color-bg-neutral-weak); }
+.rsc-track figure img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.4s cubic-bezier(.2, .7, .2, 1); }
+.rsc-track > li:hover figure img { transform: scale(1.04); }
+.rsc-no { position: absolute; left: 14px; top: 12px; padding: 5px 9px; background: var(--opk-glass-card-bg); font-size: var(--fs-14); font-weight: 600; color: var(--opk-color-fg-neutral); line-height: 1; }
+.rsc-txt { padding: clamp(18px, 2.2vh, 26px) clamp(10px, 1vw, 16px) clamp(22px, 2.8vh, 30px); }
+.rsc-en { font-size: 12px; font-weight: 600; letter-spacing: 0; color: #6eb92b; }
+.rsc-txt h3 { margin-top: 8px; font-size: var(--fs-22); font-weight: 600; line-height: 1.35; letter-spacing: -0.04em; color: var(--opk-color-fg-neutral); word-break: keep-all; }
+.rsc-a { margin-top: 10px; font-size: var(--fs-14); line-height: 1.7; color: var(--opk-color-fg-neutral-muted); word-break: keep-all; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.rsc-ticks { position: absolute; left: var(--sx); bottom: 4vh; display: flex; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.rsc-ticks li { width: 18px; height: 2px; background: var(--opk-color-bg-neutral-weak); transition: width .4s, background-color .4s; }
+.rsc-ticks li.on { width: 40px; background: var(--opk-color-bg-neutral-inverted); }
+@media (max-width: 900px) {
+  .rsc-stage { position: static; height: auto; padding: clamp(72px, 10vh, 96px) 0; }
+  .rsc-top { flex-direction: column; align-items: flex-start; }
+  .rsc-head b { font-size: 30px; }
+  .rsc-track { --cw: 72vw; width: auto; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--sx); scrollbar-width: none; transform: none !important; }
+  .rsc-track::-webkit-scrollbar { display: none; }
+  .rsc-track > li { scroll-snap-align: start; }
+  .rsc-ticks { display: none; }
+}
+html body .rsc .rsc-head b:not(#_) { font-size: clamp(28px, 2.778vw, 48px); font-weight: 400; line-height: 1.25; letter-spacing: -0.025em; }
+
+/* 11-18: 카드 번호 표지도 사이트 태그 크기 13px */
+html body .rsc .rsc-no { font-size: 13px; }
+/* 11-19: 머리 표지 「왜 이렇게 부드럽지?」 밑줄 뺌 */
+html body .rsc .rsc-label:not(#_) { padding-bottom: 0; border-bottom: 0; }
+/* 11-19: 카드 상자(흰 바탕 · 안쪽 여백 · 그림자) 없앰 → 사진이 칸을 꽉 채우고, 글은 사진 아래 바탕 위에 바로 */
+html body .rsc .rsc-track > li:not(#_) { padding: 0; background: none; box-shadow: none; }
+html body .rsc .rsc-track figure { aspect-ratio: 4 / 5; }
+html body .rsc .rsc-txt:not(#_) { padding: clamp(16px, 2vh, 22px) 0 0; }
+
+
+/* 11-27 a-2 D-75: 「왜 이렇게 부드럽지?」 바탕 회색 → 흰색 (다솜님 요청) */
+html body .rsc:not(#_):not(#a1) { background: #fff; }
+html body .rsc .rsc-ticks li:not(.on):not(#_) { background: #e1e1e1; } /* 흰 바탕에서 안 보이던 진행 눈금 */

@@ -1,0 +1,211 @@
+/**
+ * 11-06 서브 개편 이식 — 이 시안(액자 · 10-28 홈 결) 공통 규칙. sub-port-parts.css(이식 부품 레이아웃) 뒤에 불러와 덮는다.
+ * 원칙(r-base.css 와 같음): 흰 바탕 · 1px 선 · 회색 바탕 없음 · 각진 모서리 · 버튼은 .btn2 알약(검정 채움 / 선) · 초록은 평면도 표시처럼 아주 작게만.
+ * 앞머리: .px-* (이 이식에서 새로 만든 겉 클래스). 부품 클래스(.fc · .mcmp · .cp · .df · .ctg · .ctray · .cb · .eph …)는 부품 이름 그대로.
+ */
+
+/* ── 구간 · 등장 ── */
+.sub .px-sec { padding: clamp(56px, 9vh, 110px) 0; border-top: 1px solid #e3e4e5; }
+.sub .px-sec .px-sec { padding: 0; border-top: 0; }
+.sub .px-head { align-items: flex-end; }
+.sub .px-head .sbx-note { max-width: 720px; margin-top: 12px; font-size: 16px; line-height: 1.7; color: #6b6f73; word-break: keep-all; }
+.sub .px-head > .btn2 { flex: none; }
+@media (max-width: 900px) { .sub .px-head { flex-direction: column; align-items: flex-start; gap: 18px; } }
+
+.sub [data-rv] { opacity: 0; transform: translateY(36px); transition: opacity .9s cubic-bezier(.2, .75, .2, 1) var(--d, 0s), transform .9s cubic-bezier(.2, .75, .2, 1) var(--d, 0s); }
+.sub [data-rv].in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .sub [data-rv] { opacity: 1; transform: none; transition: none; } }
+
+/* ── 머리 CTA (SubHead) ── */
+.sub .px-head-cta { margin-top: 26px; }
+.sub .subh-side .sr-badge { display: flex; width: max-content; margin-bottom: 14px; }
+
+/* ── 버튼: 이식 부품 안의 작은 버튼도 .btn2 결로 ── */
+.sub :is(.fc, .mcmp, .cp, .df, .cb, .sr-hv, .eph, .ep, .ip, .msx, .mw, .rl, .ekr, .ems-side) .btn2 { height: 44px; padding: 0 18px 0 20px; font-size: 14px; }
+html body :is(.cb-cta, a.ep-cta, .sr-hv-cta, .ctray-go) {
+  display: inline-flex; align-items: center; gap: 10px; height: 44px; padding: 0 20px; border: 1px solid #151715; border-radius: 999px; background: #151715; color: #fff !important;
+  font: 600 14px var(--font); letter-spacing: -0.02em; white-space: nowrap; transition: background-color .35s, color .35s;
+}
+html body :is(.cb-cta, a.ep-cta, .sr-hv-cta, .ctray-go):hover { background: #fff; color: #151715 !important; }
+html body :is(.cb-cta, a.ep-cta, .sr-hv-cta)::after { content: "→"; font-weight: 400; }
+html body .ep-go, html body .rc-go {
+  display: inline-flex; align-items: center; gap: 8px; width: max-content; height: 38px; padding: 0 16px; border: 1px solid #151715; border-radius: 999px; background: #fff;
+  font-size: 14px; font-weight: 600; color: #151715 !important; transition: background-color .35s, color .35s;
+}
+html body :is(.ep-go, .rc-go):hover { background: #151715; color: #fff !important; border-color: #151715; }
+html body .rc-go em { color: inherit; opacity: .55; }
+:is(.er-go, .df-go) { border-bottom: 0; padding-bottom: 0; color: #151715; }
+:is(.er-go, .df-go) i { color: #151715; }
+.sr-dr-go { border-radius: 999px; background: #151715; }
+.sr-dr-map:hover .sr-dr-go { background: #fff; color: #151715; }
+
+/* ── 열고 닫는 정보 줄 (SubBox → details) ── */
+.sub .px-box > summary { display: flex; justify-content: space-between; align-items: center; gap: 16px; cursor: pointer; list-style: none; }
+.sub .px-box > summary::-webkit-details-marker { display: none; }
+.sub .px-box > summary h3 { margin: 0; }
+.px-plus { position: relative; flex: none; width: 14px; height: 14px; }
+.px-plus::before, .px-plus::after { content: ""; position: absolute; left: 0; top: 6.3px; width: 14px; height: 1.4px; background: #151715; transition: transform .35s cubic-bezier(.6, 0, .2, 1); }
+.px-plus::after { transform: rotate(90deg); }
+.px-box[open] .px-plus::after { transform: none; }
+.sub .px-box[open] > .sbx-box-body { margin-top: 12px; }
+.sub .px-box > summary:hover h3 { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+
+/* ── 영상 · 사진 둘 · 캡션 ── */
+.px-movie { margin: 0 0 clamp(36px, 5vh, 56px); aspect-ratio: 16 / 9; overflow: hidden; background: #111; }
+.px-movie :is(.media, video, img) { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sub .px-pair { margin-top: clamp(14px, 1.6vw, 28px); }
+.sub .px-cap { margin-top: 10px; font-size: 14px; color: #8a8f96; }
+
+/* ── 비교 담기 · 비교함 ── */
+.ctg { height: 32px; padding: 0 13px 0 10px; border: 1px solid #151715; border-radius: 999px; background: #fff; color: #151715; box-shadow: none; font: 600 12px var(--font); letter-spacing: -0.01em; cursor: pointer; transition: background-color .3s, color .3s; }
+.ctg:hover { transform: none; background: #151715; color: #fff; }
+.ctg.on { border-color: #151715; background: #151715; color: #fff; }
+.ctg.inline { margin-left: 12px; height: 44px; padding: 0 18px; font-size: 14px; border-color: #151715; }
+.ctg.inline.on { background: #151715; color: #fff; }
+.ctray { border: 1px solid #151715; border-radius: 999px; background: #fff; box-shadow: 0 10px 30px rgba(0, 0, 0, .12); }
+.ctray-items li { border-radius: 50%; }
+.ctray-n em { color: #151715; }
+.ctray-go { height: 42px; }
+@media (max-width: 900px) { .ctray { border-radius: 28px; } }
+
+/* ── 모바일 고정 상담 바 (DetailBar) ── */
+@media (max-width: 900px) {
+  .dbar { border: 1px solid #151715; box-shadow: 0 8px 28px rgba(0, 0, 0, .12); font-family: var(--font); }
+  html body .dbar a { background: #151715; font-weight: 600; }
+}
+
+/* ── 상세 블록: 둥근 회색 상자 대신 선 ── */
+.sub .fc-plan { border: 0; border-top: 1px solid #151715; padding: 26px 8px 18px; }
+.ok .fc-pill { background: none; border: 1px solid var(--px-acc); color: var(--px-acc-ink); }
+.fc-alt a { border: 1px solid #e3e4e5; background: #fff; }
+.fc-alt a:hover { background: #fff; border-color: #151715; }
+.fc-tog:hover { color: #151715; border-color: #151715; text-decoration: none; }
+.sub .cp-cols { gap: 0; border-top: 1px solid #151715; }
+.sub .cp-cols > li { border: 0; border-right: 1px solid #e3e4e5; padding: clamp(26px, 2.4vw, 38px) clamp(20px, 2.2vw, 36px) clamp(26px, 2.4vw, 38px) 0; }
+.sub .cp-cols > li + li { padding-left: clamp(20px, 2.2vw, 36px); }
+.sub .cp-cols > li:last-child { border-right: 0; padding-right: 0; }
+.cp-k em, .fc-k em, .mfeel-k em { color: #9a9ca0; }
+@media (max-width: 1100px) {
+  .sub .cp-cols > li:nth-child(2) { border-right: 0; padding-right: 0; }
+  .sub .cp-cols > li:last-child { padding-left: 0; border-top: 1px solid #e3e4e5; }
+}
+@media (max-width: 600px) { .sub .cp-cols > li, .sub .cp-cols > li + li { padding: 26px 0; border-right: 0; } .sub .cp-cols > li + li { border-top: 1px solid #e3e4e5; } }
+.sub .mfeel-list .fi { border: 0; padding: 8px 0; }
+a.mcmp-row:hover { background: #fafafa; }
+
+/* 안이 보이는 정도 — 머리 정보 줄 안 */
+.subh-meta .gv { font-weight: 700; }
+
+/* ── 도어 목록 · 맞춤 찾기 ── */
+.sub .dl-grid li { position: relative; }
+.sub .df { margin: clamp(40px, 6vh, 72px) 0 0; padding: clamp(56px, 9vh, 110px) 0; border: 0; border-top: 1px solid #e3e4e5; border-radius: 0; background: #fff; }
+.sub .df-seg { border: 1px solid #e3e4e5; background: #fff; }
+.sub .df-seg button[aria-pressed="true"] { background: #151715; color: #fff; box-shadow: none; }
+.sub .df-ph { background: #f2f2f2; }
+
+/* ── 브랜드 ── */
+.sub .htl .now { color: #151715; }
+
+/* ── 쇼룸 ── */
+.sr-badge { border-radius: 999px; border: 1px solid var(--px-acc); background: #fff; }
+
+/* ── 엔터프라이즈 요약 카드(사진 위) — 이 시안 「오시는 길」 흰 상자처럼 각지게 ── */
+html body .eph-card { box-shadow: none; border: 1px solid #151715; background: #fff; -webkit-backdrop-filter: none; backdrop-filter: none; }
+html body .eph-card a { border-radius: 999px; background: #151715; }
+html body .eph-card a:hover { background: #fff; color: #151715; box-shadow: inset 0 0 0 1px #151715; }
+.stx-track { border: 1px solid #e3e4e5; background: rgba(255, 255, 255, .96); }
+html body .stx a[aria-current] { background: #151715; color: #fff !important; box-shadow: none; }
+.stx a[aria-current] em { color: rgba(255, 255, 255, .6); }
+.stx { top: calc(var(--hh) + 12px); }
+
+/* ════════ 헤더 · 전체 메뉴 · 푸터 (11-06 메뉴 구성) ════════ */
+.ch-logo { display: inline-flex; align-items: center; gap: 12px; }
+.ch-ent-tag { padding-left: 12px; border-left: 1px solid #d4d6d9; font-size: 16px; font-weight: 500; letter-spacing: .01em; color: #555a60; }
+.ch-back { font-size: 14px; font-weight: 500; color: #6b6f73; white-space: nowrap; transition: color .25s; }
+.ch-back:hover { color: #151715; }
+html.hd-dark body .ch:not(.dropping) :is(.ch-back, .ch-ent-tag) { color: rgba(255, 255, 255, .8); }
+.ch-drop ul { flex-wrap: nowrap; }
+@media (max-width: 1240px) { .ch-drop a { font-size: 16px; } .ch-drop ul { gap: 8px 22px; } }
+@media (max-width: 900px) { .ch-back { display: none; } .ch-ent-tag { font-size: 14px; padding-left: 10px; } }
+.cm-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; margin-top: 56px; padding-top: 28px; border-top: 1px solid #e3e4e5; }
+.cm-foot .cm-cta { margin-top: 0; }
+.cm-sub { font-size: 16px; font-weight: 600; text-decoration: underline; text-underline-offset: 5px; }
+.cm-meta { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px; color: #6b6f73; }
+.cm-meta a:hover { color: #151715; }
+.cm-ent .cm-grid { grid-template-columns: minmax(0, 1fr); }
+.cm-ent .cm-grid ul { grid-template-columns: repeat(2, minmax(0, max-content)); gap: 14px 64px; }
+.cm-ent .cm-grid li a { font-size: clamp(20px, 1.944vw, 28px); font-weight: 600; color: #151715; }
+.cf2-links { display: inline-flex; flex-wrap: wrap; gap: 8px 22px; }
+@media (max-width: 900px) { .cm-ent .cm-grid ul { grid-template-columns: 1fr; } }
+.sub .df-k { display: block; font: 400 18px var(--font); letter-spacing: .02em; color: #151715; }
+
+/* 작은 꼬리표 — 초록 바탕 대신 이 시안 선 알약 (지금 보는 방식 · 언제 · 단계 시기) */
+html body :is(.mcmp-name em, .sr-vf-tags span + span, .epr-when, .ent-step small) { background: #151715; border: 1px solid #151715; color: #fff; }
+.sr-vf-tags span { border-color: #d4d6d9; color: #555a60; }
+
+/* 엔터프라이즈 첫 사진(EntPhoto) — 이 시안 첫 사진(SubHero)처럼: 넓은 사진 · 아래 그늘 · 흰 영문(Satoshi 400) · 오른쪽 아래 흰 상자 */
+.sub .eph { margin: clamp(32px, 4vw, 56px) 0 0; }
+.sub .eph-in { position: relative; aspect-ratio: 16 / 8; }
+.sub .eph-in::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(10, 10, 9, .5), transparent 45%); pointer-events: none; }
+.sub .eph-w { left: clamp(24px, 3vw, 48px); bottom: clamp(28px, 5vh, 60px); font: 400 clamp(56px, 8vw, 150px)/1 var(--font); letter-spacing: .01em; mix-blend-mode: normal; }
+.sub .eph .sbx-image-note { top: 14px; bottom: auto; left: auto; right: 18px; }
+html body .eph-card { border: 1px solid #151715; box-shadow: none; background: #fff; }
+html body .eph-card-t::before { background: #151715; }
+@media (max-width: 900px) { .sub .eph-in { aspect-ratio: 4 / 3.4; } html body .eph-card { border: 1px solid #151715; } }
+
+/* 초록은 그림(평면도 · 체감 · 원리 · 약도) 안의 움직임 표시에만 — 버튼 · 강조 칸 · 번호 원은 이 시안 검정 */
+html body :is(.ctray-go, .cb-cta, .sr-hv-cta, a.ep-cta):hover { background: #fff; }
+html body .eph-card a:hover { background: #fff; }
+.sr-dr-map:hover .sr-dr-go { background: #fff; }
+.rc-go:hover { color: #fff; border-color: #151715; }
+.fc-tog:hover { color: #151715; border-color: #151715; }
+:is(.eps li:last-child .eps-n i, .msx-steps li:last-child .msx-n) { border-color: #151715; background: #151715; color: #fff; }
+.epr li:last-child::before { background: #151715; }
+.htl li.now > i { background: #151715; border-color: #151715; box-shadow: 0 0 0 5px rgba(21, 23, 21, .1); }
+.vc-list li.on .vc-dot { background: #151715; border-color: #151715; }
+.vch-list li[data-me] { border-color: #151715; background: #fff; box-shadow: none; }
+.vch-list li[data-me] .vch-tag { background: #151715; }
+.mb b { background: #151715; }
+.mox-list li:hover { border-color: #151715; }
+:is(.evx li:hover .evx-fig, .eps li:hover .eps-card) { background: #fff; border-color: #151715; }
+:is(.st, .ct) thead th { background: #fff; color: #9a9ca0; border-bottom: 1px solid #151715; }
+.st tbody tr:hover, .ct tr.hot { background: #fafafa; }
+.sub :is(.rc, .ekr) :is(.rc-cat, .ekr-cat, .rc-k) { color: #6b6f73; }
+.sub :is(.ekr-cat, .rc-cat) { color: #6b6f73; }
+.ip-k { color: #151715; }
+
+/* 신청서 — 이메일 칸도 다른 칸과 같게, 파일 칸 글은 한 줄 */
+.cf input[type="email"] { width: 100%; height: 60px; padding: 0 20px; border: 1px solid #d4d6d9; border-radius: 0; background: #fff; font: inherit; font-size: 18px; }
+.cf-file span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cf-file b { flex: none; white-space: nowrap; }
+/* 단계 시기 꼬리표(문의 옆 목록)는 가볍게 */
+html body .ent-step small { background: #fff; border-color: #d4d6d9; color: #555a60; }
+@media (max-width: 600px) { .cf input[type="email"] { height: 54px; font-size: 16px; } }
+.sub-info a.btn2 { text-decoration: none; height: 40px; margin-top: 8px; padding: 0 16px 0 18px; font-size: 14px; }
+.ctg.inline { height: 50px; padding: 0 20px; font-size: 16px; }
+.gv-dots { margin-right: 8px; }
+@media (max-width: 900px) { .ch-right { margin-left: auto; } } /* 폰에서 메뉴 버튼이 로고 옆에 붙던 것 → 오른쪽 끝 (가운데 메뉴가 숨으면 밀어 줄 것이 없어서) */
+/* 맞춤 찾기 선택지 — 도어 목록 공간 칩과 같은 선 알약 */
+.sub .df-seg { gap: 8px; padding: 0; border: 0; border-radius: 0; background: none; }
+.sub .df-seg button { min-height: 46px; border: 1px solid #d4d6d9; border-radius: 999px; background: #fff; color: #555a60; box-shadow: none; transition: background-color .3s, color .3s, border-color .3s; }
+.sub .df-seg button:hover { border-color: #151715; color: #151715; }
+.sub .df-seg button[aria-pressed="true"] { background: #151715; border-color: #151715; color: #fff; }
+/* 머리 탭 — 탭이 많은 묶음(도어 9 · 엔터프라이즈 6)은 낱말이 끊기지 않게 한 줄, 폰은 옆으로 밀어 봄 */
+.sub .subh-tabs a { white-space: nowrap; }
+@media (max-width: 900px) {
+  .sub .subh-top { flex-wrap: wrap; }
+  .sub .subh-tabs { flex-wrap: nowrap; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+  .sub .subh-tabs::-webkit-scrollbar { display: none; }
+  .sub .subh-tabs li { flex: none; }
+}
+
+/* 11-10: 방식 상세 — AI 제품 사진 줄 */
+.mshots { padding-top: clamp(48px, 7vh, 88px); }
+.mshots-h { font-size: clamp(22px, 1.944vw, 30px); font-weight: 700; letter-spacing: -0.03em; margin-bottom: 24px; }
+.mshots-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.mshots-row img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; background: #f1efec; }
+
+@media (min-width: 901px) { .mshots-row { grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); } }
+@media (max-width: 900px) { .mshots-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* 11-10: 서브 맨 위 위치 표시(홈 › …) · 탭 줄 없앰 */
+.subh-top { display: none !important; }

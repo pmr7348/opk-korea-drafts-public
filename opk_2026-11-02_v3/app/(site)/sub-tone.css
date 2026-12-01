@@ -1,0 +1,142 @@
+/**
+ * 서브페이지 머리 · 띠 · 버튼 — sub-base.css · sub-parts.css 를 덮음. 마크업은 SubHead · sub.tsx · 각 부품 그대로.
+ * 종이색 바탕(#f4f4f2) · 검은 글 · 강조는 로고 초록(#40af39) · 작은 모노 라벨(JetBrains Mono) · 숫자 · 영문은 Bricolage · 네모 사진(둥근 모서리 없음)
+ * 머리 = 옅은 초록 도면 모눈 + 네 귀 좌표 + 왼쪽 큰 한글 제목(초록 점) + 검은 알약 버튼, 끝 CTA = 홈 상담 판처럼 초록 판
+ * 앞머리 html body .sub.sm 로 예전 규칙과 같은 세기 + 이 파일이 뒤에 와서 이김.
+ */
+html body .sub.sm {
+  --paper: #f4f4f2;
+  --ink: #111;
+  --green: #40af39;
+  --g2: #2e8a2a;
+  --sub: #6b6b67;
+  --line: #deded9;
+  --mono: var(--f-mono), "Pretendard Variable", Pretendard, ui-monospace, monospace;
+  --bgf: var(--f-bg), "Pretendard Variable", Pretendard, sans-serif;
+  background: var(--paper) !important;
+  color: var(--ink);
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+html:has(.sub.sm) body, html:has(.sub.sm) .site-main { background: #f4f4f2 !important; }
+html body .sub.sm img { border-radius: 0 !important; }
+html body .sub.sm :is(figure, .sm-photo-in, .sm-cards figure, .sm-split-l figure, .sm-band-ph) { border-radius: 0 !important; }
+
+/* ───── 머리 ───── */
+html body .sub.sm .sm-head { position: relative; isolation: isolate; min-height: 88svh; display: flex; flex-direction: column; padding: 130px var(--sm-side) 44px; overflow: hidden; }
+/* 옅은 도면 모눈 — 오른쪽 위에서 진하고 왼쪽 아래로 사라짐(홈 렌즈 속 모눈과 같은 초록) */
+html body .sub.sm .sm-head > .sm-grid { position: absolute; z-index: -1; } /* 예전 .sm-head > :not(.sm-corner) { position: relative } 이기기 */
+.sm-grid {
+  position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    linear-gradient(rgba(46, 138, 42, .16) 1px, transparent 1px) 0 0 / 160px 160px,
+    linear-gradient(90deg, rgba(46, 138, 42, .16) 1px, transparent 1px) 0 0 / 160px 160px,
+    linear-gradient(rgba(46, 138, 42, .07) 1px, transparent 1px) 0 0 / 40px 40px,
+    linear-gradient(90deg, rgba(46, 138, 42, .07) 1px, transparent 1px) 0 0 / 40px 40px;
+  -webkit-mask-image: radial-gradient(120% 110% at 100% 0, #000 20%, transparent 70%);
+  mask-image: radial-gradient(120% 110% at 100% 0, #000 20%, transparent 70%);
+}
+html body .sub.sm .sm-top { margin-bottom: 0; }
+html body .sub.sm .sm-crumbs { font: 400 12px var(--mono); letter-spacing: 0; color: var(--sub); }
+html body .sub.sm .sm-crumbs a + a::before { color: #c9c9c4; }
+html body .sub.sm .sm-crumbs a[aria-current] { color: var(--ink); }
+html body .sub.sm .sm-tabs { gap: 4px 22px; }
+html body .sub.sm .sm-tabs a { padding: 4px 0; font: 600 14px var(--kr); color: #9a9a95; border-bottom: 1.5px solid transparent; }
+html body .sub.sm .sm-tabs em { font: 400 11px var(--mono); font-style: normal; margin-right: 4px; letter-spacing: 0; color: inherit; }
+html body .sub.sm .sm-tabs a:hover { color: var(--ink); }
+html body .sub.sm .sm-tabs a.on { color: var(--ink); font-weight: 700; border-bottom-color: var(--green); }
+html body .sub.sm .sm-tabs a.on em { color: var(--green); }
+html body .sub.sm .sm-center { flex: 1; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; text-align: left; padding: 60px 0 0; }
+html body .sub.sm .sm-cap { margin: 0 0 22px; font: 400 12px var(--mono); letter-spacing: 0; text-transform: none; color: var(--sub); }
+html body .sub.sm .sm-cap span { color: var(--g2); }
+html body .sub.sm .sm-big { display: none; } /* 예전 화면 폭 크롬 영문 — 홈 결엔 없음 */
+html body .sub.sm .sm-h1 { margin: 0; max-width: 15em; font: 700 clamp(44px, 5.6vw, 100px)/1.08 var(--kr); letter-spacing: -.055em; color: var(--ink); }
+html body .sub.sm .sm-h1::after { content: "."; color: var(--green); }
+html body .sub.sm .sm-desc { max-width: 36em; margin: 28px 0 0; font-size: clamp(16px, 1.2vw, 20px); font-weight: 500; line-height: 1.75; color: #4a4a47; text-wrap: balance; }
+html body .sub.sm .sm-cta { margin-top: 34px; }
+/* 머리 버튼 = 홈 검은 알약 + 초록 원 화살표 */
+html body .sub.sm .sm-cta .sm-link { display: inline-flex; align-items: center; gap: 14px; height: 54px; padding: 0 7px 0 24px; border: 0; border-radius: 999px; background: var(--ink); color: #fff; font: 600 15px var(--kr); }
+html body .sub.sm .sm-cta .sm-link span { display: grid; place-items: center; width: 40px; height: 40px; margin: 0; border-radius: 50%; background: var(--green); color: #fff; transform: rotate(-45deg); transition: transform .45s var(--sm-ease); }
+html body .sub.sm .sm-cta .sm-link:hover { color: #fff; }
+html body .sub.sm .sm-cta .sm-link:hover span { transform: none; }
+html body .sub.sm .sm-meta { margin: 56px 0 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+html body .sub.sm .sm-meta > div { display: grid; gap: 8px; padding: 20px 24px 6px 0; border-bottom: 0; }
+html body .sub.sm .sm-meta dt { font: 400 12px var(--mono); letter-spacing: 0; text-transform: none; color: var(--sub); }
+html body .sub.sm .sm-meta dd { margin: 0; font-size: 17px; font-weight: 600; color: var(--ink); }
+html body .sub.sm .sm-meta dd i { display: none; }
+html body .sub.sm .sm-down { position: absolute; right: var(--sm-side); bottom: 44px; display: flex; align-items: center; gap: 8px; font: 400 11px var(--mono); letter-spacing: 0; color: var(--sub); }
+html body .sub.sm .sm-down svg { width: 10px; fill: var(--green); }
+
+/* ───── 넓은 사진 — 작게 들어와 화면 폭으로(--r, SubFx) · 네모 ───── */
+html body .sub.sm .sm-photo { margin: 0 var(--sm-side); }
+html body .sub.sm .sm-photo-in { aspect-ratio: 16 / 7.4; background: #e8e8e4; transform: scale(calc(.86 + var(--r, 1) * .14)); transform-origin: 50% 100%; }
+html body .sub.sm .sm-photo-w { font: 700 clamp(54px, 9vw, 170px)/.8 var(--bgf); letter-spacing: -.05em; color: #fff; mix-blend-mode: normal; }
+html body .sub.sm .sm-note { border-radius: 0; font: 400 10px var(--mono); }
+
+/* ───── 구간 제목 ───── */
+html body .sub.sm .sm-h2 { font: 700 clamp(32px, 3.3vw, 56px)/1.15 var(--kr); letter-spacing: -.05em; }
+html body .sub.sm .sm-sec-note { font-size: 15px; color: var(--sub); }
+
+/* 숫자 칸 — 숫자는 Bricolage, 라벨 번호는 모노 초록 */
+html body .sub.sm .sm-stat-l em, html body .sub.sm .sm-meta dt em { font: 400 12px var(--mono); color: var(--green); }
+html body .sub.sm .sm-stat-v { font: 700 clamp(56px, 5.4vw, 96px)/.95 var(--bgf); letter-spacing: -.05em; }
+html body .sub.sm .sm-stat-v.t { font: 700 clamp(28px, 2.4vw, 40px)/1.25 var(--kr); }
+html body .sub.sm .sm-stats li::before { background: var(--ink); }
+
+/* 왼쪽 제목 | 오른쪽 글 */
+html body .sub.sm .sm-split-r > p { color: #3d3d3a; }
+html body .sub.sm .sm-box { border-color: var(--line); }
+html body .sub.sm .sm-box + .sm-box, html body .sub.sm .sm-box:last-child { border-color: var(--line); }
+html body .sub.sm .sm-box summary:hover h3, html body .sub.sm .sm-box[open] h3 { color: var(--ink); }
+html body .sub.sm .sm-box[open] .sm-plus::before, html body .sub.sm .sm-box[open] .sm-plus::after { background: var(--green); }
+html body .sub.sm .sm-box dl > div { border-top-color: var(--line); }
+html body .sub.sm .sm-box dt { font: 400 12px/1.9 var(--mono); color: var(--sub); }
+
+/* 카드 — 네모 사진 · 모노 초록 라벨 */
+html body .sub.sm .sm-cards figure { background: #e8e8e4; }
+html body .sub.sm .sm-card-k { font: 400 12px var(--mono); letter-spacing: 0; color: var(--g2); }
+html body .sub.sm .sm-cards a:hover h3 { color: var(--ink); }
+html body .sub.sm .sm-card-go { border-radius: 50%; background: var(--ink); color: #fff; }
+html body .sub.sm .sm-cards a:hover .sm-card-go { background: var(--green); }
+
+/* 본문 링크 — 밑줄 글자, 올리면 초록 밑줄 */
+html body .sub.sm .sm-link:hover { color: var(--ink); border-bottom-color: var(--green); }
+
+/* ───── 끝 CTA — 홈 상담 판처럼 화면 가득 초록 · 흰 글 · 흰 알약 ───── */
+html body .sub.sm .sm-band { position: relative; isolation: isolate; overflow: hidden; margin-top: clamp(120px, 15vh, 180px); border: 0; background: var(--green); color: #fff; padding: clamp(110px, 16vh, 180px) var(--sm-side); }
+html body .sub.sm .sm-band::before { content: ""; position: absolute; z-index: -1; left: 72%; top: 60%; width: max(110vh, 90%); aspect-ratio: 1; border-radius: 50%; background: rgba(255, 255, 255, .12); transform: translate(-50%, -50%); }
+html body .sub.sm .sm-pager + .sm-band { margin-top: 0; }
+html body .sub.sm .sm-band-k { font: 400 12px var(--mono); color: rgba(255, 255, 255, .85); }
+html body .sub.sm .sm-band-k b { font-size: 1.2em; }
+html body .sub.sm .sm-band-k em { color: #fff; }
+html body .sub.sm .sm-band h2 { color: #fff; font-size: clamp(36px, 4vw, 70px); line-height: 1.15; letter-spacing: -.05em; }
+html body .sub.sm .sm-band-d { color: rgba(255, 255, 255, .88); }
+html body .sub.sm .sm-band .sm-link { color: #fff; border-bottom-color: rgba(255, 255, 255, .6); }
+html body .sub.sm .sm-band .sm-link:hover { border-bottom-color: #fff; }
+html body .sub.sm .sm-band-acts > .sm-link:first-child { display: inline-flex; align-items: center; gap: 14px; height: 54px; padding: 0 7px 0 24px; border: 0; border-radius: 999px; background: #fff; color: var(--ink); }
+html body .sub.sm .sm-band-acts > .sm-link:first-child span { display: grid; place-items: center; width: 40px; height: 40px; margin: 0; border-radius: 50%; background: var(--ink); color: #fff; transform: rotate(-45deg); transition: transform .45s var(--sm-ease); }
+html body .sub.sm .sm-band-acts > .sm-link:first-child:hover span { transform: none; }
+html body .sub.sm .sm-band-ph { box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .35); }
+
+/* 이전 | 다음 — 종이 · 가는 선, 올리면 초록 판 + 흰 글 */
+html body .sub.sm .sm-pager { background: var(--paper); border-color: var(--line); }
+html body .sub.sm .sm-pager a.next { border-left-color: var(--line); }
+html body .sub.sm .sm-pager small { font: 400 12px var(--mono); color: var(--sub); }
+html body .sub.sm .sm-pager a:hover { background: var(--green); color: #fff; }
+html body .sub.sm .sm-pager a:hover small { color: rgba(255, 255, 255, .8); }
+
+/* 남은 예전 칸들 */
+html body .sub.sm .sg-grid4 img { border-radius: 0 !important; }
+html body .sub.sm .sg-movie { border-radius: 0; }
+
+@media (max-width: 900px) {
+  html body .sub.sm .sm-head { min-height: 0; padding-top: 110px; }
+  html body .sub.sm .sm-down { display: none; }
+  html body .sub.sm .sm-band::before { left: 80%; top: 85%; }
+}
+
+/* 상담 · 문의 폼 — 칸은 네모(홈 결), 고른 칩은 검은 알약 그대로 */
+html body .sub.sm :is(input:not([type="checkbox"]):not([type="radio"]), select, textarea) { border-radius: 0 !important; background: #fff; }
+/* 끝 초록 판에서 바로 푸터로 — 사이 빈 종이 띠 없앰 */
+html body .sub.sm { padding-bottom: 0 !important; margin-bottom: 0 !important; }
+html body .sub.sm > :last-child { margin-bottom: 0 !important; }

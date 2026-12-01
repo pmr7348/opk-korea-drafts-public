@@ -1,0 +1,239 @@
+import Link from "next/link";
+import { careSteps, designs, designsOf, liveMethods, manufacturing, showroom, smoothStory, SPACES, vision } from "@/content/site";
+import ScrollStage from "@/components/story/ScrollStage";
+import StorySteps from "@/components/story/StorySteps";
+import StoryNav from "@/components/story/StoryNav";
+import HTrack from "@/components/story/HTrack";
+import MakeO from "@/components/story/MakeO";
+import StoryTheme from "@/components/story/StoryTheme";
+import VideoGrid from "@/components/story/VideoGrid";
+import "./home-st.css";
+
+/**
+ * 홈 — 스크롤리텔링 (11-03 v2). 스크롤을 내리면 OPK 이야기가 한 장씩 펼쳐진다.
+ *  프롤로그  선명한 사진이 오른쪽 액자로 줄어들고, 왼쪽 선언문이 낱말마다 칠해짐 (ScrollStage --p)
+ *  1장 1996  (프롤로그와 한 무대) 사진 「o」 고리가 그대로 도면이 되어, 롤러(로고 o) 하나가 설계 · 금형 · 가공 · 검수를 거쳐 만들어지는 도면 (MakeO)
+ *  2장       왜 이렇게 부드럽지? — 실제 쇼룸 영상 카드 2×2, 스크롤 연출 없음: 댐퍼 · 연동 · 천장 매립 · 롤러 (VideoGrid)
+ *  3장       여는 방식 8 — 세로 스크롤로 가로로 흐르는 카드 (HTrack)
+ *  4장       우리 집 어디에 — 공간 넷 (StorySteps, 사진 오른쪽)
+ *  5장       달고 난 뒤에도 — 책임 네 단계, 선이 차오름 (ScrollStage)
+ *  에필로그  파주 쇼룸 — 작은 사진이 화면 가득 커지며 상담 (ScrollStage)
+ * 모티프: 로고 opk 의 「o」 — 두꺼운 고리 + 아래 가운데 틈(열쇠구멍). 사진 창 · 진행 표시 · 커서 · 버튼이 전부 이 고리
+ * 예전 추적 카메라 · 아스키 · 리플 홈은 git 기록에
+ */
+const n2 = (v: number) => String(v).padStart(2, "0");
+/** 2장 장면 — 실제 쇼룸 영상과 재생 구간(영상 길이 비율) */
+const SMOOTH_CLIP = [
+  { src: "/media/sys-1-door.mp4", from: 0.5, to: 0.98 },
+  { src: "/media/sys-3-doors.mp4", from: 0.5, to: 0.78 },
+  { src: "/media/sys-pocket-hidden.mp4", from: 0.28, to: 0.5 },
+  { src: "/media/hero.mp4", from: 0.1, to: 0.5 },
+];
+const SMOOTH_TAG = ["소프트 클로징 댐퍼 · 끝에서 천천히", "연동 장치 · 3~6연동", "천장 매립 레일 · 천장 홈 18mm", "정밀 롤러 · 8~11mm 유리"];
+/** 프롤로그 선언문 — 낱말 단위로 칠해짐 */
+const MANIFESTO = "OPK는 1996년부터 문을 움직이는 부품을 직접 만들어 왔습니다. 밀면 미끄러지고, 끝에서는 천천히 멈추는 문. 그 부드러움은 보이지 않는 곳에서 만들어집니다.".split(" ");
+const CHAPTERS = [
+  { id: "ch-1996", label: "1996" },
+  { id: "ch-smooth", label: "부드러움" },
+  { id: "ch-doors", label: "여는 방식" },
+  { id: "ch-space", label: "우리 집" },
+  { id: "ch-care", label: "끝까지" },
+  { id: "ch-visit", label: "쇼룸" },
+];
+
+/** 장 머리 — Chapter 01 · 큰 제목 · 한 줄 */
+function Chap({ no, en, title, lead }: { no: string; en: string; title: React.ReactNode; lead?: React.ReactNode }) {
+  return (
+    <header className="st-chap">
+      <p className="st-chap-k">
+        Chapter {no} <span>— {en}</span>
+      </p>
+      <h2>{title}</h2>
+      {lead && <p className="st-chap-lead">{lead}</p>}
+    </header>
+  );
+}
+
+export default function Home() {
+  const bySpace = SPACES.slice(0, 4).map((s) => designs.find((d) => d.space === s)!).filter(Boolean);
+
+  return (
+    <div className="st">
+      <StoryNav items={CHAPTERS} />
+      <StoryTheme />
+
+      {/* 프롤로그 — 선명한 사진이 오른쪽 액자로 줄어들고, 왼쪽에 선언문이 한 낱말씩 칠해짐 */}
+      <ScrollStage
+        height="760vh"
+        className="st-pro"
+        outside={<div id="ch-1996" data-chapter className="st-pro-ch1" aria-hidden="true" />}
+      >
+        <div className="st-pro-img">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/media/home/space.jpg" alt="OPK 문이 달린 거실" />
+        </div>
+        {/* 사진이 로고 o 고리가 되면 가운데 구멍에 */}
+        <p className="st-pro-hole" aria-hidden="true">
+          <b>1996</b>
+          <span>since</span>
+        </p>
+        <div className="st-pro-t1">
+          <p className="st-pro-k">OPK — Since 1996</p>
+          <h1>
+            한 번 달면,
+            <br />
+            더는 신경 쓰지 않는 문
+          </h1>
+          <p className="st-pro-hint">
+            <span className="st-pro-roll o-ring" aria-hidden="true" /> 스크롤하면 이야기가 시작됩니다
+          </p>
+        </div>
+        <div className="st-pro-man">
+          <p className="st-pro-k st-pro-k-d">Prologue</p>
+          <p className="st-pro-words" style={{ ["--n" as string]: MANIFESTO.length }}>
+            {MANIFESTO.map((w, i) => (
+              <span key={i} style={{ ["--i" as string]: i }}>
+                {w}{" "}
+              </span>
+            ))}
+          </p>
+          <p className="st-pro-en">Open slowly. Close softly.</p>
+        </div>
+        {/* 1장 — 사진 「o」가 그 자리에서 도면 선으로 바뀌고, 롤러 하나가 설계 → 금형 → 가공 → 검수 */}
+        <MakeO steps={manufacturing} />
+      </ScrollStage>
+
+      {/* 2장 — 스크롤 연출 없이 편하게: 실제 쇼룸 영상 카드 2×2 (댐퍼 · 연동 · 천장 매립 · 롤러) */}
+      <VideoGrid
+        id="ch-smooth"
+        head={
+          <>
+            <p className="st-chap-k">
+              Chapter 02 <span>— Why so smooth?</span>
+            </p>
+            <h2>
+              밀면 미끄러지고,{" "}
+              <br />
+              끝에서는 천천히
+            </h2>
+          </>
+        }
+        cards={smoothStory.map((s, i) => ({ ...SMOOTH_CLIP[i], q: s.q, a: s.a, tag: SMOOTH_TAG[i] }))}
+      />
+
+      {/* 3장 — 여는 방식 (가로로 흐름) */}
+      <ScrollStage height={`${100 + liveMethods.length * 18}vh`} className="st-doors" id="ch-doors" chapter="">
+        <div className="st-doors-head">
+          <p className="st-chap-k">
+            Chapter 03 <span>— Doors in motion</span>
+          </p>
+          <h2>여는 방식으로 고르는 문</h2>
+          <p className="st-doors-count">
+            <b>{n2(liveMethods.length)}</b> 가지 방식 <span className="st-doors-ring o-ring" aria-hidden="true" />
+          </p>
+        </div>
+        <HTrack className="st-doors-track">
+          {liveMethods.map((m, i) => (
+            <Link key={m.slug} href={`/doors/${m.slug}`} className="st-door">
+              <span className="st-door-m">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={designsOf(m.slug)[0]?.image.src ?? m.media?.poster ?? "/media/home/space.jpg"} alt="" loading="lazy" decoding="async" />
+              </span>
+              <span className="st-door-n">{n2(i + 1)}</span>
+              <span className="st-door-en">{m.en}</span>
+              <span className="st-door-t">{m.name}</span>
+              <span className="st-door-s">{m.how}</span>
+            </Link>
+          ))}
+          <Link href="/doors" className="st-door st-door-all">
+            <i className="o-ring" aria-hidden="true" />
+            <span>문 방식 전체 보기</span>
+            <span aria-hidden="true">→</span>
+          </Link>
+        </HTrack>
+        {/* 레일 위를 구르는 롤러 — 로고 o */}
+        <div className="st-rail" aria-hidden="true">
+          <i className="st-roller o-ring" />
+        </div>
+      </ScrollStage>
+
+      {/* 4장 — 우리 집 어디에 */}
+      <section id="ch-space" data-chapter className="st-sec">
+        <Chap no="04" en="Every space" title={<>거실에서 드레스룸까지,<br />공간마다 맞는 문</>} lead="같은 OPK 시스템도 공간에 따라 다르게 짭니다." />
+        <StorySteps
+          label="공간"
+          steps={bySpace.map((d) => ({
+            k: d.space,
+            title: d.name,
+            body: (
+              <>
+                <p>{d.mood}</p>
+                <p>
+                  <Link href={`/doors/${d.method}/${d.slug}`} className="st-link">
+                    이 디자인 보기 →
+                  </Link>
+                </p>
+              </>
+            ),
+            img: d.image.src,
+          }))}
+        />
+      </section>
+
+      {/* 5장 — 달고 난 뒤에도 (선이 차오름) */}
+      <ScrollStage height="240vh" className="st-care" id="ch-care">
+        <div className="st-care-in">
+          <p className="st-chap-k">
+            Chapter 05 <span>— Care</span>
+          </p>
+          <h2>
+            달고 난 뒤에도,
+            <br />
+            끝까지 책임집니다
+          </h2>
+          <ol className="st-care-l">
+            <span className="st-care-line" aria-hidden="true">
+              <i />
+            </span>
+            {careSteps.map((c, i) => (
+              <li key={c.title} style={{ ["--i" as string]: i }}>
+                <span className="st-care-n o-ring">{n2(i + 1)}</span>
+                <h3>{c.title}</h3>
+                <p>{c.desc}</p>
+              </li>
+            ))}
+          </ol>
+          <Link href="/brand/care" className="st-more">
+            끝까지 책임 자세히 →
+          </Link>
+        </div>
+      </ScrollStage>
+
+      {/* 에필로그 — 쇼룸 */}
+      <ScrollStage height="230vh" className="st-visit" id="ch-visit">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="st-visit-img" src="/media/generated/gallery-wide.webp" alt="OPK 파주 쇼룸" />
+        <div className="st-visit-c">
+          <p className="st-pro-k">Epilogue — {showroom.name}</p>
+          <p className="st-visit-en">See it move.</p>
+          <p className="st-visit-ko">설명보다, 한 번 열어 보는 게 빠릅니다.</p>
+          <div className="st-visit-a">
+            <Link href="/showroom/consult" className="st-btn st-btn-w">
+              쇼룸 방문 · 상담 신청
+            </Link>
+            <Link href="/showroom" className="st-btn st-btn-line">
+              쇼룸 안내
+            </Link>
+          </div>
+          <ul className="st-visit-next">
+            {vision.slice(0, 3).map((v) => (
+              <li key={v.title}>
+                <b>{v.when}</b> {v.title}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </ScrollStage>
+    </div>
+  );
+}

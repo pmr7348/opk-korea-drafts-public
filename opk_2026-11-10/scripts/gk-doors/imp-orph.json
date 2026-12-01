@@ -1,0 +1,2012 @@
+[
+ [
+  "html body, html body :not(code):not(pre)",
+  "font-family",
+  true
+ ],
+ [
+  "html body .subh-meta:not(#_) :is(dt, dd)",
+  "font-size",
+  true
+ ],
+ [
+  "html body .subh-meta:not(#_) :is(dt, dd)",
+  "line-height",
+  false
+ ],
+ [
+  "html body .c-main > :not(.rh) :is(p, dd, li, figcaption, td):not([class*=\"-k\"]):not([class*=\"kicker\"])",
+  "line-height",
+  false
+ ],
+ [
+  "html body :is(.btn2, .btn, .ts-cta, .cf2-cta, .cm-cta, .sbx-btn, .sbx-more, .pth-btn, .dac-more, .cb-cta, a.ep-cta, .ep-go, .rc-go, .sr-hv-cta, .sr-dr-go, .ctray-go, .eph-card a, .stx a, .dbar a, .wd-btn, .rise-cta, .tsc-cta, .copy-cta, .rmb-lb-go, .cf-submit .btn, .cf-done-acts .btn):not(#_)",
+  "min-height",
+  true
+ ],
+ [
+  "html body :is(.btn2, .btn, .ts-cta, .cf2-cta, .cm-cta, .sbx-btn, .sbx-more, .pth-btn, .dac-more, .cb-cta, a.ep-cta, .ep-go, .rc-go, .sr-hv-cta, .sr-dr-go, .ctray-go, .eph-card a, .stx a, .dbar a, .wd-btn, .rise-cta, .tsc-cta, .copy-cta, .rmb-lb-go, .cf-submit .btn, .cf-done-acts .btn):not(#_)",
+  "line-height",
+  true
+ ],
+ [
+  ".btn2",
+  "border-top-style",
+  false
+ ],
+ [
+  ".btn2",
+  "border-top-width",
+  false
+ ],
+ [
+  ".btn2",
+  "border-right-style",
+  false
+ ],
+ [
+  ".btn2",
+  "border-right-width",
+  false
+ ],
+ [
+  ".btn2",
+  "border-bottom-style",
+  false
+ ],
+ [
+  ".btn2",
+  "border-bottom-width",
+  false
+ ],
+ [
+  ".btn2",
+  "border-left-style",
+  false
+ ],
+ [
+  ".btn2",
+  "border-left-width",
+  false
+ ],
+ [
+  ".btn2",
+  "border-image-source",
+  false
+ ],
+ [
+  ".btn2",
+  "border-image-slice",
+  false
+ ],
+ [
+  ".btn2",
+  "border-image-width",
+  false
+ ],
+ [
+  ".btn2",
+  "border-image-outset",
+  false
+ ],
+ [
+  ".btn2",
+  "border-image-repeat",
+  false
+ ],
+ [
+  "html body :is(.btn2, .ts-cta, .sr-hv-cta, .cb-cta, .cf2-cta) :is(.btn2-t, span):not(.btn2-a):not(#_)",
+  "font-size",
+  true
+ ],
+ [
+  "html body :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "outline-color",
+  false
+ ],
+ [
+  "html body :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "outline-style",
+  false
+ ],
+ [
+  "html body :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "outline-width",
+  false
+ ],
+ [
+  "html body :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "min-height",
+  true
+ ],
+ [
+  "html body :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "line-height",
+  true
+ ],
+ [
+  "html body .sub .sub-rm .rm-cards li",
+  "flex-grow",
+  true
+ ],
+ [
+  "html body .sub .sub-rm .rm-cards li",
+  "flex-shrink",
+  true
+ ],
+ [
+  ":where(div, section, article, li):not(.ch-right):has(> :is(.btn2, .ts-cta, .cf2-cta, .sbx-btn, .cb-cta, .ep-cta)) > :not(.btn2, .ts-cta, .cf2-cta, .sbx-btn, .cb-cta, .ep-cta, a, button, img, figure, svg, ul, ol)",
+  "padding-inline-start",
+  false
+ ],
+ [
+  ":where(div, section, article, li):not(.ch-right):has(> :is(.btn2, .ts-cta, .cf2-cta, .sbx-btn, .cb-cta, .ep-cta)) > :not(.btn2, .ts-cta, .cf2-cta, .sbx-btn, .cb-cta, .ep-cta, a, button, img, figure, svg, ul, ol)",
+  "padding-inline-end",
+  false
+ ],
+ [
+  ".btn2",
+  "border-top-color",
+  false
+ ],
+ [
+  ".btn2",
+  "border-right-color",
+  false
+ ],
+ [
+  ".btn2",
+  "border-bottom-color",
+  false
+ ],
+ [
+  ".btn2",
+  "border-left-color",
+  false
+ ],
+ [
+  ".sub [data-rv]",
+  "transition-property",
+  false
+ ],
+ [
+  ".sub [data-rv]",
+  "transition-duration",
+  false
+ ],
+ [
+  ".sub [data-rv]",
+  "transition-timing-function",
+  false
+ ],
+ [
+  ".sub [data-rv]",
+  "transition-delay",
+  false
+ ],
+ [
+  ".sub [data-rv]",
+  "transition-behavior",
+  false
+ ],
+ [
+  "html body .dl-cmp:not(#_) :is(span, b)",
+  "font-size",
+  true
+ ],
+ [
+  "html body .ctg:not(#_)",
+  "min-height",
+  true
+ ],
+ [
+  ".rv .sbx-badge",
+  "transition-property",
+  false
+ ],
+ [
+  ".rv .sbx-badge",
+  "transition-duration",
+  false
+ ],
+ [
+  ".rv .sbx-badge",
+  "transition-timing-function",
+  false
+ ],
+ [
+  ".rv .sbx-badge",
+  "transition-delay",
+  false
+ ],
+ [
+  ".rv .sbx-badge",
+  "transition-behavior",
+  false
+ ],
+ [
+  ".df-k",
+  "font-style",
+  false
+ ],
+ [
+  ".df-k",
+  "font-variant-ligatures",
+  false
+ ],
+ [
+  ".df-k",
+  "font-variant-caps",
+  false
+ ],
+ [
+  ".df-k",
+  "font-variant-numeric",
+  false
+ ],
+ [
+  ".df-k",
+  "font-variant-east-asian",
+  false
+ ],
+ [
+  ".df-k",
+  "font-variant-alternates",
+  false
+ ],
+ [
+  ".df-k",
+  "font-variant-position",
+  false
+ ],
+ [
+  ".df-k",
+  "font-variant-emoji",
+  false
+ ],
+ [
+  ".df-k",
+  "font-stretch",
+  false
+ ],
+ [
+  ".df-k",
+  "line-height",
+  false
+ ],
+ [
+  ".df-k",
+  "font-family",
+  false
+ ],
+ [
+  ".df-k",
+  "font-optical-sizing",
+  false
+ ],
+ [
+  ".df-k",
+  "font-size-adjust",
+  false
+ ],
+ [
+  ".df-k",
+  "font-kerning",
+  false
+ ],
+ [
+  ".df-k",
+  "font-feature-settings",
+  false
+ ],
+ [
+  ".df-k",
+  "font-variation-settings",
+  false
+ ],
+ [
+  ".df-k",
+  "font-language-override",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-style",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-variant-ligatures",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-variant-caps",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-variant-numeric",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-variant-east-asian",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-variant-alternates",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-variant-position",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-variant-emoji",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-stretch",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "line-height",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-family",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-optical-sizing",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-size-adjust",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-kerning",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-feature-settings",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-variation-settings",
+  false
+ ],
+ [
+  ".sub .df-k",
+  "font-language-override",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-style",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-variant-ligatures",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-variant-caps",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-variant-numeric",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-variant-east-asian",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-variant-alternates",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-variant-position",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-variant-emoji",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-weight",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-stretch",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-size",
+  false
+ ],
+ [
+  ".df-q em",
+  "line-height",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-family",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-optical-sizing",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-size-adjust",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-kerning",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-feature-settings",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-variation-settings",
+  false
+ ],
+ [
+  ".df-q em",
+  "font-language-override",
+  false
+ ],
+ [
+  "html body :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "display",
+  false
+ ],
+ [
+  "html body :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "align-items",
+  false
+ ],
+ [
+  "html body :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "height",
+  true
+ ],
+ [
+  "html body .rw-l p, html body .rw-r p:not(.rw-r-h)",
+  "font-weight",
+  true
+ ],
+ [
+  "html body .rw-card dt",
+  "color",
+  false
+ ],
+ [
+  "html body .rw-card dd",
+  "font-weight",
+  true
+ ],
+ [
+  "html body :is(.rh-staged, .ts-staged, .hh-staged, .staged-mark, .staged, .sbx-image-note, .cb-note)",
+  "display",
+  true
+ ],
+ [
+  ".rv",
+  "transition-property",
+  false
+ ],
+ [
+  ".rv",
+  "transition-duration",
+  false
+ ],
+ [
+  ".rv",
+  "transition-timing-function",
+  false
+ ],
+ [
+  ".rv",
+  "transition-delay",
+  false
+ ],
+ [
+  ".rv",
+  "transition-behavior",
+  false
+ ],
+ [
+  ".sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band)",
+  "background-position-x",
+  false
+ ],
+ [
+  ".sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band)",
+  "background-position-y",
+  false
+ ],
+ [
+  ".sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band)",
+  "background-size",
+  false
+ ],
+ [
+  ".sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band)",
+  "background-repeat",
+  false
+ ],
+ [
+  ".sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band)",
+  "background-attachment",
+  false
+ ],
+ [
+  ".sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band)",
+  "background-origin",
+  false
+ ],
+ [
+  ".sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band)",
+  "background-clip",
+  false
+ ],
+ [
+  ".sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band)",
+  "background-color",
+  false
+ ],
+ [
+  "html body .cp .cp-cols:not(#_):not(#__)",
+  "width",
+  false
+ ],
+ [
+  "html body .cp .cp-cols:not(#_):not(#__)",
+  "max-width",
+  false
+ ],
+ [
+  "html body .cp .cp-k:not(#_):not(#__)",
+  "line-height",
+  false
+ ],
+ [
+  "html body .cp .cp-k:not(#_):not(#__)",
+  "letter-spacing",
+  false
+ ],
+ [
+  "html body .cp .cp-k:not(#_):not(#__)",
+  "color",
+  true
+ ],
+ [
+  ".cp-k em",
+  "font-variant-ligatures",
+  false
+ ],
+ [
+  ".cp-k em",
+  "font-variant-caps",
+  false
+ ],
+ [
+  ".cp-k em",
+  "font-variant-numeric",
+  false
+ ],
+ [
+  ".cp-k em",
+  "font-variant-east-asian",
+  false
+ ],
+ [
+  ".cp-k em",
+  "font-variant-alternates",
+  false
+ ],
+ [
+  ".cp-k em",
+  "font-variant-position",
+  false
+ ],
+ [
+  ".cp-k em",
+  "font-variant-emoji",
+  false
+ ],
+ [
+  ".cp-k em",
+  "font-weight",
+  false
+ ],
+ [
+  ".cp-k em",
+  "font-stretch",
+  false
+ ],
+ [
+  ".cp-k em",
+  "line-height",
+  false
+ ],
+ [
+  ".cp-k em",
+  "font-family",
+  false
+ ],
+ [
+  ".cp-k em",
+  "font-optical-sizing",
+  false
+ ],
+ [
+  ".cp-k em",
+  "font-size-adjust",
+  false
+ ],
+ [
+  ".cp-k em",
+  "font-kerning",
+  false
+ ],
+ [
+  ".cp-k em",
+  "font-feature-settings",
+  false
+ ],
+ [
+  ".cp-k em",
+  "font-variation-settings",
+  false
+ ],
+ [
+  ".cp-k em",
+  "font-language-override",
+  false
+ ],
+ [
+  "html body .cp .cp-q:not(#_):not(#__)",
+  "display",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "font-variant-ligatures",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "font-variant-caps",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "font-variant-numeric",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "font-variant-east-asian",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "font-variant-alternates",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "font-variant-position",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "font-variant-emoji",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "font-stretch",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "line-height",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "font-family",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "font-optical-sizing",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "font-size-adjust",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "font-kerning",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "font-feature-settings",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "font-variation-settings",
+  false
+ ],
+ [
+  ".mfeel-k em",
+  "font-language-override",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-variant-ligatures",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-variant-caps",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-variant-numeric",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-variant-east-asian",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-variant-alternates",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-variant-position",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-variant-emoji",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-weight",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-stretch",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-size",
+  false
+ ],
+ [
+  ".fc-k em",
+  "line-height",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-family",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-optical-sizing",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-size-adjust",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-kerning",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-feature-settings",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-variation-settings",
+  false
+ ],
+ [
+  ".fc-k em",
+  "font-language-override",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-top-color",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-top-style",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-top-width",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-right-color",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-right-style",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-right-width",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-bottom-color",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-bottom-style",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-bottom-width",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-left-color",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-left-style",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-left-width",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-image-source",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-image-slice",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-image-width",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-image-outset",
+  false
+ ],
+ [
+  ".ok .fc-pill",
+  "border-image-repeat",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-top-color",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-top-style",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-top-width",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-right-color",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-right-style",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-right-width",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-bottom-color",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-bottom-style",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-bottom-width",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-left-color",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-left-style",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-left-width",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-image-source",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-image-slice",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-image-width",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-image-outset",
+  false
+ ],
+ [
+  ".need .fc-pill",
+  "border-image-repeat",
+  false
+ ],
+ [
+  ".mcmp-table",
+  "border-top-width",
+  false
+ ],
+ [
+  ".mcmp-table",
+  "border-top-style",
+  false
+ ],
+ [
+  ".mcmp-table",
+  "border-top-color",
+  false
+ ],
+ [
+  ".dpl-m",
+  "transition-property",
+  false
+ ],
+ [
+  ".dpl-m",
+  "transition-duration",
+  false
+ ],
+ [
+  ".dpl-m",
+  "transition-timing-function",
+  false
+ ],
+ [
+  ".dpl-m",
+  "transition-delay",
+  false
+ ],
+ [
+  ".dpl-m",
+  "transition-behavior",
+  false
+ ],
+ [
+  ".mcmp-row.cur",
+  "border-top-color",
+  false
+ ],
+ [
+  ".mcmp-row.cur",
+  "border-top-style",
+  false
+ ],
+ [
+  ".mcmp-row.cur",
+  "border-top-width",
+  false
+ ],
+ [
+  ".mcmp-row.cur",
+  "border-right-color",
+  false
+ ],
+ [
+  ".mcmp-row.cur",
+  "border-right-style",
+  false
+ ],
+ [
+  ".mcmp-row.cur",
+  "border-right-width",
+  false
+ ],
+ [
+  ".mcmp-row.cur",
+  "border-left-color",
+  false
+ ],
+ [
+  ".mcmp-row.cur",
+  "border-left-style",
+  false
+ ],
+ [
+  ".mcmp-row.cur",
+  "border-left-width",
+  false
+ ],
+ [
+  ".mcmp-row.cur",
+  "border-image-source",
+  false
+ ],
+ [
+  ".mcmp-row.cur",
+  "border-image-slice",
+  false
+ ],
+ [
+  ".mcmp-row.cur",
+  "border-image-width",
+  false
+ ],
+ [
+  ".mcmp-row.cur",
+  "border-image-outset",
+  false
+ ],
+ [
+  ".mcmp-row.cur",
+  "border-image-repeat",
+  false
+ ],
+ [
+  ".mcmp-row.cur .dpl-m",
+  "animation-duration",
+  false
+ ],
+ [
+  ".mcmp-row.cur .dpl-m",
+  "animation-timing-function",
+  false
+ ],
+ [
+  ".mcmp-row.cur .dpl-m",
+  "animation-delay",
+  false
+ ],
+ [
+  ".mcmp-row.cur .dpl-m",
+  "animation-iteration-count",
+  false
+ ],
+ [
+  ".mcmp-row.cur .dpl-m",
+  "animation-direction",
+  false
+ ],
+ [
+  ".mcmp-row.cur .dpl-m",
+  "animation-fill-mode",
+  false
+ ],
+ [
+  ".mcmp-row.cur .dpl-m",
+  "animation-play-state",
+  false
+ ],
+ [
+  ".mcmp-row.cur .dpl-m",
+  "animation-name",
+  false
+ ],
+ [
+  ".mcmp-row.cur .dpl-m",
+  "animation-timeline",
+  false
+ ],
+ [
+  ".mcmp-row.cur .dpl-m",
+  "animation-range-start",
+  false
+ ],
+ [
+  ".mcmp-row.cur .dpl-m",
+  "animation-range-end",
+  false
+ ],
+ [
+  "b, strong",
+  "font-weight",
+  false
+ ],
+ [
+  "html body .c-main a > div > b",
+  "font-size",
+  true
+ ],
+ [
+  ".gv-dots i",
+  "border-top-style",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-top-width",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-right-style",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-right-width",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-bottom-style",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-bottom-width",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-left-style",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-left-width",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-image-source",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-image-slice",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-image-width",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-image-outset",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-image-repeat",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-top-color",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-right-color",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-bottom-color",
+  false
+ ],
+ [
+  ".gv-dots i",
+  "border-left-color",
+  false
+ ],
+ [
+  ".gv-dots i.on",
+  "background-image",
+  false
+ ],
+ [
+  ".gv-dots i.on",
+  "background-position-x",
+  false
+ ],
+ [
+  ".gv-dots i.on",
+  "background-position-y",
+  false
+ ],
+ [
+  ".gv-dots i.on",
+  "background-size",
+  false
+ ],
+ [
+  ".gv-dots i.on",
+  "background-repeat",
+  false
+ ],
+ [
+  ".gv-dots i.on",
+  "background-attachment",
+  false
+ ],
+ [
+  ".gv-dots i.on",
+  "background-origin",
+  false
+ ],
+ [
+  ".gv-dots i.on",
+  "background-clip",
+  false
+ ],
+ [
+  ".gv-dots i.on",
+  "background-color",
+  false
+ ],
+ [
+  ".cb-empty",
+  "border-top-width",
+  false
+ ],
+ [
+  ".cb-empty",
+  "border-top-style",
+  false
+ ],
+ [
+  ".cb-empty",
+  "border-top-color",
+  false
+ ],
+ [
+  "html body .sub .sr-badge:not(#_):not(#__)",
+  "line-height",
+  false
+ ],
+ [
+  "html body .sub .sr-badge:not(#_):not(#__)",
+  "box-shadow",
+  true
+ ],
+ [
+  ".sr-dr-map",
+  "border-top-color",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-top-style",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-top-width",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-right-color",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-right-style",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-right-width",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-bottom-color",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-bottom-style",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-bottom-width",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-left-color",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-left-style",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-left-width",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-image-source",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-image-slice",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-image-width",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-image-outset",
+  false
+ ],
+ [
+  ".sr-dr-map",
+  "border-image-repeat",
+  false
+ ],
+ [
+  ".sr-dr-rows",
+  "border-top-width",
+  false
+ ],
+ [
+  ".sr-dr-rows",
+  "border-top-style",
+  false
+ ],
+ [
+  ".sr-dr-rows",
+  "border-top-color",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-top-color",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-top-style",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-top-width",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-right-color",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-right-style",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-right-width",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-bottom-color",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-bottom-style",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-bottom-width",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-left-color",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-left-style",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-left-width",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-image-source",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-image-slice",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-image-width",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-image-outset",
+  false
+ ],
+ [
+  ".tag-ga",
+  "border-image-repeat",
+  false
+ ],
+ [
+  "html body .sub .dl-grid figure .sbx-badge:not(#_)",
+  "bottom",
+  false
+ ],
+ [
+  "html body .rw-big span + span, html body .rw-big > span:not(.rw-logo)",
+  "font-weight",
+  true
+ ],
+ [
+  ".mcmp-cards",
+  "border-top-width",
+  false
+ ],
+ [
+  ".mcmp-cards",
+  "border-top-style",
+  false
+ ],
+ [
+  ".mcmp-cards",
+  "border-top-color",
+  false
+ ],
+ [
+  ".mcmp-cards li.cur .dpl-m",
+  "animation-duration",
+  false
+ ],
+ [
+  ".mcmp-cards li.cur .dpl-m",
+  "animation-timing-function",
+  false
+ ],
+ [
+  ".mcmp-cards li.cur .dpl-m",
+  "animation-delay",
+  false
+ ],
+ [
+  ".mcmp-cards li.cur .dpl-m",
+  "animation-iteration-count",
+  false
+ ],
+ [
+  ".mcmp-cards li.cur .dpl-m",
+  "animation-direction",
+  false
+ ],
+ [
+  ".mcmp-cards li.cur .dpl-m",
+  "animation-fill-mode",
+  false
+ ],
+ [
+  ".mcmp-cards li.cur .dpl-m",
+  "animation-play-state",
+  false
+ ],
+ [
+  ".mcmp-cards li.cur .dpl-m",
+  "animation-name",
+  false
+ ],
+ [
+  ".mcmp-cards li.cur .dpl-m",
+  "animation-timeline",
+  false
+ ],
+ [
+  ".mcmp-cards li.cur .dpl-m",
+  "animation-range-start",
+  false
+ ],
+ [
+  ".mcmp-cards li.cur .dpl-m",
+  "animation-range-end",
+  false
+ ],
+ [
+  ".sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band)",
+  "background-image",
+  false
+ ],
+ [
+  "html body .gk :not(code):not(pre)",
+  "font-family",
+  true
+ ],
+ [
+  "html body .gk .subh-meta:not(#_) :is(dt, dd), html body .gk .c-main > :not(.rh) :is(p, dd, li, figcaption, td):not([class*=\"-k\"]):not([class*=\"kicker\"]), .gk .df-k, .gk .sub .df-k, .gk .df-q em, html body .gk .cp .cp-k:not(#_):not(#__), .gk .cp-k em, .gk .mfeel-k em, .gk .fc-k em, html body .gk .sub .sr-badge:not(#_):not(#__)",
+  "line-height",
+  false
+ ],
+ [
+  "html body .gk :is(.btn2, .btn, .ts-cta, .cf2-cta, .cm-cta, .sbx-btn, .sbx-more, .pth-btn, .dac-more, .cb-cta, a.ep-cta, .ep-go, .rc-go, .sr-hv-cta, .sr-dr-go, .ctray-go, .eph-card a, .stx a, .dbar a, .wd-btn, .rise-cta, .tsc-cta, .copy-cta, .rmb-lb-go, .cf-submit .btn, .cf-done-acts .btn):not(#_), html body .gk :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_), html body .gk .ctg:not(#_)",
+  "min-height",
+  true
+ ],
+ [
+  "html body .gk :is(.btn2, .btn, .ts-cta, .cf2-cta, .cm-cta, .sbx-btn, .sbx-more, .pth-btn, .dac-more, .cb-cta, a.ep-cta, .ep-go, .rc-go, .sr-hv-cta, .sr-dr-go, .ctray-go, .eph-card a, .stx a, .dbar a, .wd-btn, .rise-cta, .tsc-cta, .copy-cta, .rmb-lb-go, .cf-submit .btn, .cf-done-acts .btn):not(#_), html body .gk :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "line-height",
+  true
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-table, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .cb-empty, .gk .sr-dr-map, .gk .sr-dr-rows, .gk .tag-ga, .gk .mcmp-cards",
+  "border-top-style",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-table, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .cb-empty, .gk .sr-dr-map, .gk .sr-dr-rows, .gk .tag-ga, .gk .mcmp-cards",
+  "border-top-width",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga",
+  "border-right-style",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga",
+  "border-right-width",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga",
+  "border-bottom-style",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga",
+  "border-bottom-width",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga",
+  "border-left-style",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga",
+  "border-left-width",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga",
+  "border-image-source",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga",
+  "border-image-slice",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga",
+  "border-image-width",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga",
+  "border-image-outset",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga",
+  "border-image-repeat",
+  false
+ ],
+ [
+  "html body .gk .subh-meta:not(#_) :is(dt, dd), html body .gk :is(.btn2, .ts-cta, .sr-hv-cta, .cb-cta, .cf2-cta) :is(.btn2-t, span):not(.btn2-a):not(#_), html body .gk .dl-cmp:not(#_) :is(span, b), html body .gk .c-main a > div > b",
+  "font-size",
+  true
+ ],
+ [
+  "html body .gk :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "outline-color",
+  false
+ ],
+ [
+  "html body .gk :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "outline-style",
+  false
+ ],
+ [
+  "html body .gk :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "outline-width",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on",
+  "background-position-x",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on",
+  "background-position-y",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on",
+  "background-size",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on",
+  "background-repeat",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on",
+  "background-attachment",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on",
+  "background-origin",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on",
+  "background-clip",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on",
+  "background-color",
+  false
+ ],
+ [
+  ".gk .gv-dots i.on, .gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band)",
+  "background-image",
+  false
+ ],
+ [
+  "html body .esp-cards > li:not(#_) dt",
+  "line-height",
+  false
+ ],
+ [
+  "html body .esp-cards > li:not(#_) dt",
+  "white-space-collapse",
+  false
+ ],
+ [
+  "html body .esp-cards > li:not(#_) dt",
+  "text-wrap-mode",
+  false
+ ],
+ [
+  "html body .esp-cards > li:not(#_) dt",
+  "font-size",
+  true
+ ],
+ [
+  "html body .esp-cards > li:not(#_) dd",
+  "font-size",
+  true
+ ],
+ [
+  "html body .esp-cards > li:not(#_) .esp-apps b",
+  "font-weight",
+  false
+ ],
+ [
+  ".gk .df-q em, .gk .cp-k em, .gk .fc-k em, .gk b, .gk strong",
+  "font-weight",
+  false
+ ],
+ [
+  "html body .sub.ent .ent-note:not(#_)",
+  "line-height",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-table, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .cb-empty, .gk .sr-dr-map, .gk .sr-dr-rows, .gk .tag-ga, .gk .mcmp-cards",
+  "border-top-color",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga",
+  "border-right-color",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga",
+  "border-bottom-color",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga",
+  "border-left-color",
+  false
+ ],
+ [
+  "html body .gk :not(code):not(pre), html body .gk .gk :not(code):not(pre)",
+  "font-family",
+  true
+ ],
+ [
+  "html body .gk .subh-meta:not(#_) :is(dt, dd), html body .gk .c-main > :not(.rh) :is(p, dd, li, figcaption, td):not([class*=\"-k\"]):not([class*=\"kicker\"]), .gk .df-k, .gk .sub .df-k, .gk .df-q em, html body .gk .cp .cp-k:not(#_):not(#__), .gk .cp-k em, .gk .mfeel-k em, .gk .fc-k em, html body .gk .sub .sr-badge:not(#_):not(#__), html body .gk .gk .subh-meta:not(#_) :is(dt, dd), html body .gk .gk .c-main > :not(.rh) :is(p, dd, li, figcaption, td):not([class*=\"-k\"]):not([class*=\"kicker\"]), .gk .gk .df-k, .gk .gk .sub .df-k, .gk .gk .df-q em, html body .gk .gk .cp .cp-k:not(#_):not(#__), .gk .gk .cp-k em, .gk .gk .mfeel-k em, .gk .gk .fc-k em, html body .gk .gk .sub .sr-badge:not(#_):not(#__), html body .gk .esp-cards > li:not(#_) dt, html body .gk .sub.ent .ent-note:not(#_)",
+  "line-height",
+  false
+ ],
+ [
+  "html body .gk :is(.btn2, .btn, .ts-cta, .cf2-cta, .cm-cta, .sbx-btn, .sbx-more, .pth-btn, .dac-more, .cb-cta, a.ep-cta, .ep-go, .rc-go, .sr-hv-cta, .sr-dr-go, .ctray-go, .eph-card a, .stx a, .dbar a, .wd-btn, .rise-cta, .tsc-cta, .copy-cta, .rmb-lb-go, .cf-submit .btn, .cf-done-acts .btn):not(#_), html body .gk :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_), html body .gk .ctg:not(#_), html body .gk .gk :is(.btn2, .btn, .ts-cta, .cf2-cta, .cm-cta, .sbx-btn, .sbx-more, .pth-btn, .dac-more, .cb-cta, a.ep-cta, .ep-go, .rc-go, .sr-hv-cta, .sr-dr-go, .ctray-go, .eph-card a, .stx a, .dbar a, .wd-btn, .rise-cta, .tsc-cta, .copy-cta, .rmb-lb-go, .cf-submit .btn, .cf-done-acts .btn):not(#_), html body .gk .gk :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_), html body .gk .gk .ctg:not(#_)",
+  "min-height",
+  true
+ ],
+ [
+  "html body .gk :is(.btn2, .btn, .ts-cta, .cf2-cta, .cm-cta, .sbx-btn, .sbx-more, .pth-btn, .dac-more, .cb-cta, a.ep-cta, .ep-go, .rc-go, .sr-hv-cta, .sr-dr-go, .ctray-go, .eph-card a, .stx a, .dbar a, .wd-btn, .rise-cta, .tsc-cta, .copy-cta, .rmb-lb-go, .cf-submit .btn, .cf-done-acts .btn):not(#_), html body .gk :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_), html body .gk .gk :is(.btn2, .btn, .ts-cta, .cf2-cta, .cm-cta, .sbx-btn, .sbx-more, .pth-btn, .dac-more, .cb-cta, a.ep-cta, .ep-go, .rc-go, .sr-hv-cta, .sr-dr-go, .ctray-go, .eph-card a, .stx a, .dbar a, .wd-btn, .rise-cta, .tsc-cta, .copy-cta, .rmb-lb-go, .cf-submit .btn, .cf-done-acts .btn):not(#_), html body .gk .gk :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "line-height",
+  true
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-table, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .cb-empty, .gk .sr-dr-map, .gk .sr-dr-rows, .gk .tag-ga, .gk .mcmp-cards, .gk .gk .btn2, .gk .gk .ok .fc-pill, .gk .gk .need .fc-pill, .gk .gk .mcmp-table, .gk .gk .mcmp-row.cur, .gk .gk .gv-dots i, .gk .gk .cb-empty, .gk .gk .sr-dr-map, .gk .gk .sr-dr-rows, .gk .gk .tag-ga, .gk .gk .mcmp-cards",
+  "border-top-style",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-table, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .cb-empty, .gk .sr-dr-map, .gk .sr-dr-rows, .gk .tag-ga, .gk .mcmp-cards, .gk .gk .btn2, .gk .gk .ok .fc-pill, .gk .gk .need .fc-pill, .gk .gk .mcmp-table, .gk .gk .mcmp-row.cur, .gk .gk .gv-dots i, .gk .gk .cb-empty, .gk .gk .sr-dr-map, .gk .gk .sr-dr-rows, .gk .gk .tag-ga, .gk .gk .mcmp-cards",
+  "border-top-width",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga, .gk .gk .btn2, .gk .gk .ok .fc-pill, .gk .gk .need .fc-pill, .gk .gk .mcmp-row.cur, .gk .gk .gv-dots i, .gk .gk .sr-dr-map, .gk .gk .tag-ga",
+  "border-right-style",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga, .gk .gk .btn2, .gk .gk .ok .fc-pill, .gk .gk .need .fc-pill, .gk .gk .mcmp-row.cur, .gk .gk .gv-dots i, .gk .gk .sr-dr-map, .gk .gk .tag-ga",
+  "border-right-width",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga, .gk .gk .btn2, .gk .gk .ok .fc-pill, .gk .gk .need .fc-pill, .gk .gk .gv-dots i, .gk .gk .sr-dr-map, .gk .gk .tag-ga",
+  "border-bottom-style",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga, .gk .gk .btn2, .gk .gk .ok .fc-pill, .gk .gk .need .fc-pill, .gk .gk .gv-dots i, .gk .gk .sr-dr-map, .gk .gk .tag-ga",
+  "border-bottom-width",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga, .gk .gk .btn2, .gk .gk .ok .fc-pill, .gk .gk .need .fc-pill, .gk .gk .mcmp-row.cur, .gk .gk .gv-dots i, .gk .gk .sr-dr-map, .gk .gk .tag-ga",
+  "border-left-style",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga, .gk .gk .btn2, .gk .gk .ok .fc-pill, .gk .gk .need .fc-pill, .gk .gk .mcmp-row.cur, .gk .gk .gv-dots i, .gk .gk .sr-dr-map, .gk .gk .tag-ga",
+  "border-left-width",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga, .gk .gk .btn2, .gk .gk .ok .fc-pill, .gk .gk .need .fc-pill, .gk .gk .mcmp-row.cur, .gk .gk .gv-dots i, .gk .gk .sr-dr-map, .gk .gk .tag-ga",
+  "border-image-source",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga, .gk .gk .btn2, .gk .gk .ok .fc-pill, .gk .gk .need .fc-pill, .gk .gk .mcmp-row.cur, .gk .gk .gv-dots i, .gk .gk .sr-dr-map, .gk .gk .tag-ga",
+  "border-image-slice",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga, .gk .gk .btn2, .gk .gk .ok .fc-pill, .gk .gk .need .fc-pill, .gk .gk .mcmp-row.cur, .gk .gk .gv-dots i, .gk .gk .sr-dr-map, .gk .gk .tag-ga",
+  "border-image-width",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga, .gk .gk .btn2, .gk .gk .ok .fc-pill, .gk .gk .need .fc-pill, .gk .gk .mcmp-row.cur, .gk .gk .gv-dots i, .gk .gk .sr-dr-map, .gk .gk .tag-ga",
+  "border-image-outset",
+  false
+ ],
+ [
+  ".gk .btn2, .gk .ok .fc-pill, .gk .need .fc-pill, .gk .mcmp-row.cur, .gk .gv-dots i, .gk .sr-dr-map, .gk .tag-ga, .gk .gk .btn2, .gk .gk .ok .fc-pill, .gk .gk .need .fc-pill, .gk .gk .mcmp-row.cur, .gk .gk .gv-dots i, .gk .gk .sr-dr-map, .gk .gk .tag-ga",
+  "border-image-repeat",
+  false
+ ],
+ [
+  "html body .gk .subh-meta:not(#_) :is(dt, dd), html body .gk :is(.btn2, .ts-cta, .sr-hv-cta, .cb-cta, .cf2-cta) :is(.btn2-t, span):not(.btn2-a):not(#_), html body .gk .dl-cmp:not(#_) :is(span, b), html body .gk .c-main a > div > b, html body .gk .gk .subh-meta:not(#_) :is(dt, dd), html body .gk .gk :is(.btn2, .ts-cta, .sr-hv-cta, .cb-cta, .cf2-cta) :is(.btn2-t, span):not(.btn2-a):not(#_), html body .gk .gk .dl-cmp:not(#_) :is(span, b), html body .gk .gk .c-main a > div > b, html body .gk .esp-cards > li:not(#_) dt, html body .gk .esp-cards > li:not(#_) dd",
+  "font-size",
+  true
+ ],
+ [
+  "html body .gk :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_), html body .gk .gk :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "outline-color",
+  false
+ ],
+ [
+  "html body .gk :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_), html body .gk .gk :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "outline-style",
+  false
+ ],
+ [
+  "html body .gk :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_), html body .gk .gk :is(.dl-chips button, .cf-chips span, .bd-cat, .df-seg button, .subh-tabs a, .rl-chips button):not(#_)",
+  "outline-width",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on, .gk .gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gk .gv-dots i.on",
+  "background-position-x",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on, .gk .gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gk .gv-dots i.on",
+  "background-position-y",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on, .gk .gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gk .gv-dots i.on",
+  "background-size",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on, .gk .gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gk .gv-dots i.on",
+  "background-repeat",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on, .gk .gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gk .gv-dots i.on",
+  "background-attachment",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on, .gk .gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gk .gv-dots i.on",
+  "background-origin",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on, .gk .gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gk .gv-dots i.on",
+  "background-clip",
+  false
+ ],
+ [
+  ".gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gv-dots i.on, .gk .gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gk .gv-dots i.on",
+  "background-color",
+  false
+ ],
+ [
+  ".gk .gv-dots i.on, .gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band), .gk .gk .gv-dots i.on, .gk .gk .sub > section:nth-of-type(2n):not(.sbr-band):not(.sx-band)",
+  "background-image",
+  false
+ ],
+ [
+  ".gk .df-q em, .gk .cp-k em, .gk .fc-k em, .gk b, .gk strong, html body .gk .esp-cards > li:not(#_) .esp-apps b, .gk .gk .df-q em, .gk .gk .cp-k em, .gk .gk .fc-k em, .gk .gk b, .gk .gk strong",
+  "font-weight",
+  false
+ ]
+]

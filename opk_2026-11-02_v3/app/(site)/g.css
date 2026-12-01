@@ -1,0 +1,24 @@
+/* ─────────────────────────────────────────────────────────────
+ * 격자 틀 (2026-10-28) — 4칸 격자. sub-line-box.css 뒤에 불러와 1px 칸 틀 변수를 덮어쓴다.
+ * 격자: 양옆 여백 --gm(화면 폭 10%) + 가운데 4칸(같은 폭). 세로 1px 선(.g-lines)이 화면에 고정되어 헤더 · 본문 · 사진 · 푸터를 모두 지나간다.
+ * 본문 줄은 .g4(4칸 grid, 여백만큼 안쪽)로 만들고 grid-column 으로 칸에 맞춘다. 900px 이하는 여백 20px + 2칸.
+ * 흰 바탕 · 검정 글자, 초록 #6EB92B 은 포인트(상담 칸 · 지금 메뉴 점 · 십자 표시 · 프리로더 막대)만.
+ * ───────────────────────────────────────────────────────────── */
+:root {
+  --gm: max(20px, 10vw);
+  --gp: clamp(14px, 1.2vw, 22px); /* 칸 안쪽 여백 (숫자 · 카드 칸) */
+  --hh: 96px;
+  --ln: rgba(17, 17, 17, .14);
+  --g: #6eb92b; --ink: #111;
+  /* v2 틀 변수 끄기 (세로 띠 없음) */
+  --sw: 0px; --sl: 0px; --sr: 0px; --mt: 0px; --mb: 0px;
+  --sx: var(--gm); /* 서브페이지(c.css · sub-line-box.css) 좌우 여백도 격자 바깥선에 맞춤 */
+}
+@media (max-width: 900px) { :root { --gm: 20px; --hh: 60px; } }
+html body .sub { --sx: var(--gm); }
+
+.g4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0 var(--gm); }
+@media (max-width: 900px) { .g4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* 본문 — 헤더 높이만큼 내려서 */
+.c-main { margin: 0; padding-top: var(--hh); background: #fff; }

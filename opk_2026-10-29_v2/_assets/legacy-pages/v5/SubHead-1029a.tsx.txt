@@ -1,0 +1,111 @@
+import Link from "next/link";
+import { bannerImage } from "@/content/site";
+import { ETitle } from "@/components/e/Mix";
+
+/**
+ * 서브페이지 머리 — v4 (thinkthingthank.com 결, 홈과 같은 편집 디자인):
+ *  윗줄: 작은 경로 「Home / 도어 / 포켓도어」 | 같은 묶음 페이지 = 알약 버튼(지금 = 검정)
+ *  아주 큰 영문 이름 — 산세리프 + 세리프 이탤릭 + 글줄 안 사진 (예: 「P*oc*ket [사진]」, 「OPK [사진] *Story*」)
+ *  한글 제목 | 들여 쓴 검정 한글 설명 + 상담 알약 → 정보 줄(meta)은 표처럼
+ * en에 *별표* 나 [[사진]] 이 있으면 그대로 쓰고, 없으면 자동으로 섞는다. 사진은 자리 잡기용(subImg).
+ * v3(격자) 버전: _assets/legacy-pages/v4/SubHead-v3.tsx.txt
+ */
+export type SubTab = { label: string; href: string };
+
+/** 페이지마다 영문 이름 옆에 끼울 사진 (임시 — 나중에 교체) */
+function subImg(path: string) {
+  const m = path.match(/^\/doors\/([^/]+)/);
+  if (m) return bannerImage[m[1]] ?? "/media/doors/perfect-sliding-2.jpg";
+  const map: [string, string][] = [
+    ["/brand/company", "/media/generated/mold-tooling.webp"],
+    ["/brand/care", "/media/generated/quality-inspection.webp"],
+    ["/brand", "/media/generated/design-studio.webp"],
+    ["/showroom/consult", "/media/doors/two-panel-sliding-2.jpg"],
+    ["/showroom", "/media/showroom.jpg"],
+    ["/enterprise/resources", "/media/generated/precision-detail.webp"],
+    ["/enterprise/contact", "/media/generated/biparting-wide.webp"],
+    ["/enterprise", "/media/generated/gallery-wide.webp"],
+    ["/doors", "/media/doors/perfect-sliding-2.jpg"],
+  ];
+  return map.find(([p]) => path.startsWith(p))?.[1];
+}
+
+/** "Pocket" → "P*oc*ket [[사진|pill]]", "OPK Story" → "OPK [[사진|pill]] *Story*" */
+function mixEn(en: string, img?: string) {
+  if (/[*[]/.test(en)) return en;
+  const pic = img ? ` [[${img}|pill]] ` : " ";
+  const w = en.split(" ");
+  if (w.length > 1) return `${w.slice(0, -1).join(" ")}${pic}*${w[w.length - 1]}*`;
+  if (en.length < 5) return `*${en}*${pic}`.trim();
+  return `${en[0]}*${en.slice(1, 3)}*${en.slice(3)}${pic}`.trim();
+}
+
+export default function SubHead({
+  crumbs,
+  tabs,
+  current,
+  en,
+  title,
+  desc,
+  meta,
+  img,
+}: {
+  crumbs: SubTab[];
+  tabs?: SubTab[];
+  current: string;
+  en: string;
+  title: React.ReactNode;
+  desc?: React.ReactNode;
+  meta?: { k: string; v: React.ReactNode }[];
+  img?: string;
+}) {
+  return (
+    <header className="se-head">
+      <div className="se-top">
+        <nav className="se-crumbs" aria-label="현재 위치">
+          <Link href="/">Home</Link>
+          {crumbs.map((c) => (
+            <Link key={c.href + c.label} href={c.href} aria-current={c.href === current ? "page" : undefined}>
+              {c.label}
+            </Link>
+          ))}
+        </nav>
+        {tabs && (
+          <ul className="se-tabs">
+            {tabs.map((t) => (
+              <li key={t.href + t.label}>
+                <Link href={t.href} aria-current={t.href === current ? "page" : undefined}>
+                  {t.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+      <ETitle as="p" className="se-word" lines={[mixEn(en, img ?? subImg(current))]} label={en} />
+      <div className="se-main">
+        <h1 className="se-h1" data-rv>
+          {title}
+        </h1>
+        <div className="se-main-r" data-rv>
+          {desc && <p className="e-ko">{desc}</p>}
+          <Link href="/showroom/consult" className="e-pill">
+            상담 신청 →
+          </Link>
+        </div>
+      </div>
+      {meta && (
+        <dl className="se-meta" data-rv>
+          {meta.map((m, i) => (
+            <div key={m.k}>
+              <dt>
+                ({String(i + 1).padStart(2, "0")}) {m.k}
+              </dt>
+              <dd>{m.v}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+    </header>
+  );
+}

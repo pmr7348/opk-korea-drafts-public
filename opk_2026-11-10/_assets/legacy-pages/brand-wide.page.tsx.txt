@@ -1,0 +1,193 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { brandFacts, cardImage, careSteps, liveMethods, manufacturing, smoothStory, systemParts, TAGLINE, vision } from "@/content/site";
+import { PartIcon } from "@/components/site/PartIcon";
+import { WdMedia, WdOverlay, WdRows, WdSplit, WdStatement, WdTimeline } from "@/components/site/wide";
+import WdIndex from "@/components/site/WdIndex";
+import BrandWorld from "@/components/site/BrandWorld";
+import BrandNav from "@/components/site/BrandNav";
+import MovingSystem from "@/components/site/MovingSystem";
+import ScrollFx from "@/components/site/ScrollFx";
+
+export const metadata: Metadata = { title: "OPK 이야기 | OPK" };
+
+const history = [
+  { year: "1996", text: "슬라이딩 도어 롤러 · 댐퍼 부품 회사로 설립" },
+  { year: "2026", text: "한국 법인 OPK 코리아 설립" },
+  { year: "2026", text: "파주 직영 쇼룸 준비" },
+];
+
+/** 장을 여는 큰 한 줄 — 3D 공간 위에 바로 놓인다 */
+function Cap({ n, name, children, desc }: { n: string; name: string; children: React.ReactNode; desc?: string }) {
+  return (
+    <div className="bw-cap wrap">
+      <p className="bw-chapter">
+        <b>{n}</b> {name}
+      </p>
+      <h2>{children}</h2>
+      {desc && <p className="bw-cap-desc">{desc}</p>}
+    </div>
+  );
+}
+
+/**
+ * 브랜드 — 한 편의 이야기, 일곱 장. 뒤에 고정된 점묘화 3D 공간(BrandWorld) 속을 걸어가며, 장마다 큰 한 줄(3D 위) → 흰 와이드 블록(.wd.bw-solid: WdSplit · WdIndex · WdTimeline · WdOverlay). 예전 카드 버전: _assets/legacy-pages/brand-3d-cards.page.tsx.txt
+ *  01 약속 현관, 닫힌 문 · 02 움직임 문 세 짝이 함께 열림 · 03 공간 문을 지나 거실 · 04 비밀 문2를 열고 스튜디오 → 벽의 opk에서 o가 바퀴로 → 무빙 시스템
+ *  05 책임 뒷걸음질, 문2가 끝에서 천천히 닫힘 · 06 뿌리 창가, 창밖 빛 · 07 초대 빛 속에서 쇼룸으로
+ * data-cam 이름이 카메라 자리(BrandWorld의 KEYS). 메뉴 하위 항목은 #story · #system · #care · #company로 이동 (예전 하위 페이지는 next.config에서 이리로).
+ */
+export default function BrandPage() {
+  return (
+    <>
+      <BrandWorld />
+      <ScrollFx />
+      <BrandNav />
+
+      <div className="bw">
+        {/* 01 약속 */}
+        <section id="top" data-cam="hero" className="bw-hero">
+          <div className="wrap">
+            <p className="bw-chapter">
+              <b>01</b> 약속
+            </p>
+            <h1>{TAGLINE}</h1>
+            <p className="bw-lead">하이엔드 문을, 우리 집에. 천천히 스크롤해 문을 열고 들어가 보세요.</p>
+          </div>
+          <span className="bw-scroll" aria-hidden="true">SCROLL</span>
+        </section>
+
+        {/* 02 움직임 — 문 앞으로, 세 짝이 함께 열린다 */}
+        <section id="story" data-cam="story" className="bw-sec brand-sec">
+          <Cap n="02" name="움직임" desc="연동 장치가 문짝을 함께 끌고, 끝에서는 천천히 멈춥니다. 1996년부터 문을 움직이는 부품만 만들어 온 회사가 만든 움직임입니다.">
+            한 짝만 밀면,
+            <br />
+            세 짝이 하나처럼
+          </Cap>
+          <div className="wd bw-solid">
+            <WdRows title={<>1996년부터,<br />문을 움직이는 부품만</>} rows={brandFacts.map((f) => ({ name: <><b className="bw-fact">{f.value}</b> {f.label}</>, value: f.note }))} />
+          </div>
+        </section>
+
+        {/* 03 공간 — 문을 지나 거실로 */}
+        <section id="space" data-cam="why" className="bw-sec">
+          <Cap n="03" name="공간" desc="열어 두면 두 공간이 하나가 되고, 닫으면 다시 나뉩니다. 문은 벽이 아니라, 공간을 고르는 방법입니다.">
+            문을 지나면,
+            <br />
+            공간이 이어집니다
+          </Cap>
+          <div className="wd bw-solid">
+            <WdSplit img="/media/doors/perfect-sliding-3.jpg" en="Why OPK" kicker="Why OPK" title={<>보이지 않는 곳까지 만든 사람이,<br />문을 만듭니다</>}>
+              <p>중국에서 OPK는 문을 움직이는 하드웨어로 알려진 회사입니다. 수많은 문 회사가 OPK 부품으로 문을 만들어 왔습니다.</p>
+              <p>한국에서 OPK는 소비자가 알아보는 문 브랜드가 되려 합니다. 그 약속을 지키려고 레일부터 손잡이까지 하나의 「OPK 시스템」으로 만듭니다.</p>
+            </WdSplit>
+          </div>
+        </section>
+        <section data-cam="vision" className="bw-sec">
+          <div className="wd bw-solid">
+            <WdTimeline img="/media/doors/bi-parting-sliding-2.jpg" label="Vision in Korea · 한국에서 OPK가 가려는 길 (계획 예시)" steps={vision.map((v) => ({ title: v.title, en: v.when, desc: v.desc }))} />
+          </div>
+        </section>
+
+        {/* 04 비밀 — 오른쪽 벽의 문2가 열리고 스튜디오로. 벽의 「opk」에서 o가 점으로 흩어져 바퀴로 모이고, 무빙 시스템이 이어받는다 */}
+        <section id="system" data-cam="door2" className="bw-sec brand-sec" aria-label="왜 이렇게 부드럽지?">
+          <Cap n="04" name="비밀" desc="그 부드러움이 어디서 오는지, 문을 하나 더 열고 들어가 보세요.">
+            문을 하나 더 열면
+          </Cap>
+        </section>
+        <section data-cam="system" className="bw-morph" aria-hidden="true" />
+        <MovingSystem />
+        {/* 무빙 시스템이 끝날 때까지 카메라는 레일 앞에 그대로 — 여기서부터 그림 벽으로 걸어간다 */}
+        <div data-cam="system" aria-hidden="true" />
+
+        <section data-cam="smooth" className="bw-sec bw-after">
+          <div className="wd bw-solid">
+            <WdIndex label="Why so smooth · 왜 이렇게 부드럽지?" items={smoothStory.map((x, i) => ({ en: ["Soft Close", "Linked", "No Floor Rail", "Light"][i] ?? x.q, ko: `${x.q} — ${x.a}`, img: ["/media/de/perfect-europe-hw.jpg", "/media/doors/perfect-sliding-4.jpg", "/media/doors/hidden-hanger-1.jpg", "/media/doors/two-panel-sliding-3.jpg"][i] }))} />
+            <WdStatement n="The OPK system" title="문 한 짝은 네 가지로 이루어집니다">
+              <p>OPK는 이 넷을 따로 사서 맞추지 않고, 처음부터 하나의 「OPK 시스템」으로 설계합니다.</p>
+            </WdStatement>
+            <ul className="wd-parts">
+              {systemParts.map((p, i) => (
+                <li key={p.key}>
+                  <span className="wd-row-n">{String(i + 1).padStart(2, "0")}</span>
+                  <PartIcon kind={p.key} />
+                  <h4>{p.name}</h4>
+                  <p>{p.desc}</p>
+                </li>
+              ))}
+            </ul>
+            <WdRows
+              title="작은 숫자가 만드는 차이"
+              rows={[
+                { name: <><b className="bw-fact">18mm</b> 천장 홈 폭</>, value: "행거도어 레일을 천장에 숨기는 데 필요한 폭" },
+                { name: <><b className="bw-fact">8~11mm</b> 유리 두께</>, value: "흔들림 없는 두꺼운 유리" },
+                { name: <><b className="bw-fact">150mm</b> 3연 상부 레일 폭</>, value: "문 세 짝이 각자의 길로 달리는 레일" },
+              ]}
+            />
+            <p className="wd-note">출처: OPK 2025 카탈로그 · 히든형 제품 소개 2026. 옵션에 따라 다를 수 있습니다.</p>
+            <WdIndex label="See it moving · 방식마다 움직임이 다릅니다" items={liveMethods.slice(0, 4).map((m) => ({ en: m.en, ko: `${m.name} — ${m.smooth}`, img: cardImage[m.slug], href: `/doors/${m.slug}` }))} />
+          </div>
+        </section>
+
+        {/* 05 책임 — 뒷걸음으로 거실로 나오면 눈앞에서 문2가 끝에서 천천히 닫힌다 */}
+        <section id="care" data-cam="care" className="bw-sec brand-sec">
+          <Cap n="05" name="책임" desc="세게 밀어도, 끝에서 천천히. OPK는 달고 난 다음까지 그렇게 책임집니다.">
+            끝에서, 천천히
+          </Cap>
+          <div className="wd bw-solid">
+            <WdTimeline img="/media/doors/stage-two-panel-sliding.jpg" label="We take care · 달고 나서도, 끝까지 책임지는 문" steps={careSteps.map((c, i) => ({ title: c.title, en: ["Showroom", "OPK Master", "QR", "After service"][i], desc: c.desc }))} />
+            <WdSplit img="/media/doors/swing-2.jpg" en="Master" kicker="OPK Master" title={<>설치한 기사가,<br />QR로 끝까지</>}>
+              <p>OPK 마스터는 OPK 시스템 시공 교육을 받은 기사입니다. 문을 달고 나면 문에 QR을 남깁니다. 누가 설치했는지, 어떤 구성으로 달았는지가 남아 있어 문제가 생기면 바로 연락할 수 있습니다.</p>
+              <p className="wd-note">OPK 마스터 제도의 세부 내용은 정리 중입니다.</p>
+            </WdSplit>
+            <WdSplit img="/media/doors/pocket-4.jpg" en="A/S" kicker="After service" title="장기 A/S">
+              <p>OPK 문은 오래 쓰는 문입니다. 달고 난 뒤에도 OPK 코리아가 A/S를 책임집니다. 보증 기간과 범위는 확정되면 이곳에 안내합니다.</p>
+            </WdSplit>
+          </div>
+        </section>
+
+        {/* 06 뿌리 — 창가로 걸어가 창밖 빛 속으로 */}
+        <section id="company" data-cam="company" className="bw-sec brand-sec">
+          <Cap n="06" name="뿌리" desc="OPK는 연구 · 금형 · 가공 · 조립을 한곳에서 해 온 제조 회사입니다. OPK 코리아는 본사의 한국 법인으로, OPK 시스템을 한국에 소개합니다.">
+            1996년부터,
+            <br />
+            직접 만들어 온 회사
+          </Cap>
+          <div className="wd bw-solid">
+            <WdMedia src="/media/de/hardware-poster.jpg" alt="OPK 본사 공장 전경" note="공장 규모는 영상으로 소개할 예정입니다" />
+            <WdIndex label="How we make · 한곳에서 만듭니다" items={manufacturing.map((m, i) => ({ en: ["R&D", "Mold", "Machining", "Assembly"][i] ?? m.title, ko: `${m.title} — ${m.desc}`, img: m.photo }))} />
+            <WdRows title={<>걸어온 길<br /><span className="wd-note" style={{ fontSize: 14, fontWeight: 500 }}>확인된 연혁만 싣습니다</span></>} rows={history.map((h) => ({ name: h.text, value: h.year }))} />
+            <WdOverlay img="/media/factory-5.jpg" label="OPK Korea" title="OPK Korea">
+              <WdRows
+                title="OPK 코리아"
+                rows={[
+                  { name: "(주)오피케이코리아", value: "법인명 · 확인 중" },
+                  { name: "OPK 본사의 한국 법인", value: "역할" },
+                  { name: "파주 직영 쇼룸", value: "오픈 준비 중" },
+                  { name: "OPK DE", value: "OPK 코리아를 통해서만 공급" },
+                ]}
+              />
+            </WdOverlay>
+          </div>
+        </section>
+
+        {/* 07 초대 — 창밖 빛 속에서 끝, 쇼룸으로 */}
+        <section id="invite" data-cam="closing" className="bw-end">
+          <div className="bw-cap wrap">
+            <p className="bw-chapter">
+              <b>07</b> 초대
+            </p>
+            <h2>
+              이야기보다,
+              <br />한 번 열어 보는 게 빠릅니다
+            </h2>
+            <p className="bw-cap-desc">파주 직영 쇼룸에서 OPK 시스템을 직접 밀어 보세요. 끝에서 천천히 멈춥니다.</p>
+            <div className="acts bw-acts">
+              <Link href="/showroom/consult" className="btn btn-dark">쇼룸 방문 · 상담 신청</Link>
+              <Link href="/doors" className="btn btn-line">도어 보기</Link>
+            </div>
+          </div>
+        </section>
+      </div>
+    </>
+  );
+}
