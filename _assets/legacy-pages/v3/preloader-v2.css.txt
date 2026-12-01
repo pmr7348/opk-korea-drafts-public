@@ -1,0 +1,11 @@
+/* 첫 방문 프리로더 v2 (components/r/Preloader, Mars Branding 참고) — 위 로고 상자 자리의 1px 상자: 왼쪽 칸이 검게 차오르고 오른쪽에 00% → 100%, 다 차면 흰 막이 위로
+ * 10-28 연필 로고 버전 CSS: _assets/legacy-pages/v2/preloader-1028.css.txt */
+.pl { --pl: 0; position: fixed; inset: 0; z-index: 200; background: #fff; clip-path: inset(0 0 0 0); transition: clip-path 1s cubic-bezier(.76, 0, .24, 1); }
+.pl.out { clip-path: inset(0 0 100% 0); pointer-events: none; }
+html.pl-lock { overflow: hidden; }
+.pl-box { position: absolute; top: var(--mt); left: calc(var(--sw) + var(--sx)); display: flex; width: clamp(220px, 18vw, 300px); height: var(--mb); border: 1px solid #111; transition: opacity .4s; }
+.pl.out .pl-box { opacity: 0; }
+.pl-box i { position: relative; flex: 1; }
+.pl-box i::after { content: ""; position: absolute; inset: 0; background: #111; transform: scaleX(var(--pl)); transform-origin: left; }
+.pl-n { display: grid; place-items: center; width: 52%; border-left: 1px solid #111; font-size: clamp(20px, 1.6vw, 26px); font-weight: 400; color: #111; font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) { .pl { transition-duration: .3s; } }

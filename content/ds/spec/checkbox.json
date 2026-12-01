@@ -1,0 +1,183 @@
+{
+ "component": "checkbox",
+ "scene": "cb-states",
+ "generated": "2026-11-24",
+ "rows": [
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "row",
+   "prop": "minHeight",
+   "value": "44px",
+   "token": "dimension-x11"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "box",
+   "prop": "width",
+   "value": "24px",
+   "token": "dimension-x6"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "box",
+   "prop": "height",
+   "value": "24px",
+   "token": "dimension-x6"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "box",
+   "prop": "borderRadius",
+   "value": "0px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "box",
+   "prop": "backgroundColor",
+   "value": "transparent",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "box",
+   "prop": "boxShadow",
+   "value": "안쪽 선 1px #868b94",
+   "token": "color-stroke-field"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "label",
+   "prop": "fontSize",
+   "value": "16px",
+   "token": "font-size-t5"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "label",
+   "prop": "color",
+   "value": "#111111",
+   "token": "color-fg-neutral"
+  },
+  {
+   "group": "base",
+   "state": "올림",
+   "part": "box",
+   "prop": "backgroundColor",
+   "value": "#000000 3%",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "box",
+   "prop": "outlineStyle",
+   "value": "solid",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "box",
+   "prop": "outlineColor",
+   "value": "#111111",
+   "token": "color-stroke-neutral-strong"
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "box",
+   "prop": "outlineWidth",
+   "value": "2px",
+   "token": "dimension-x0_5"
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "box",
+   "prop": "outlineOffset",
+   "value": "2px",
+   "token": "dimension-x0_5"
+  },
+  {
+   "group": "base",
+   "state": "고름",
+   "part": "box",
+   "prop": "backgroundColor",
+   "value": "#6eb92b",
+   "token": "color-bg-brand-solid"
+  },
+  {
+   "group": "base",
+   "state": "고름",
+   "part": "box",
+   "prop": "boxShadow",
+   "value": "없음",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "고름",
+   "part": "check",
+   "prop": "color",
+   "value": "#111111",
+   "token": "color-fg-neutral"
+  },
+  {
+   "group": "base",
+   "state": "고름 + 올림",
+   "part": "box",
+   "prop": "backgroundColor",
+   "value": "#5fa324",
+   "token": "color-bg-brand-solid-pressed"
+  },
+  {
+   "group": "base",
+   "state": "고름 + 올림",
+   "part": "box",
+   "prop": "boxShadow",
+   "value": "없음",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "고름 + 올림",
+   "part": "check",
+   "prop": "color",
+   "value": "#111111",
+   "token": "color-fg-neutral"
+  },
+  {
+   "group": "base",
+   "state": "오류",
+   "part": "box",
+   "prop": "boxShadow",
+   "value": "안쪽 선 1px #d6312f",
+   "token": "color-stroke-critical"
+  },
+  {
+   "group": "base",
+   "state": "사용 안 함",
+   "part": "box",
+   "prop": "backgroundColor",
+   "value": "#f3f4f5",
+   "token": "color-bg-neutral-weak"
+  },
+  {
+   "group": "base",
+   "state": "사용 안 함",
+   "part": "label",
+   "prop": "color",
+   "value": "#d1d3d8",
+   "token": "color-fg-disabled"
+  }
+ ]
+}

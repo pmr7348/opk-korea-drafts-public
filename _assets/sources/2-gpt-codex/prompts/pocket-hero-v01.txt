@@ -1,0 +1,4 @@
+Use the built-in image_gen tool to generate exactly ONE image from the prompt below, then copy the generated file to ./_assets/sources/2-gpt-codex/raw/pocket-hero-v01.png (create folders if needed; do not overwrite an existing file). Do not modify any other files. Reply with the saved path only.
+
+Image prompt:
+Photorealistic wide interior photograph of a bright Korean apartment, between a living room and a study. The hero is a single floor-to-ceiling pocket sliding glass door with an ultra-slim matte black aluminum frame and clear glass, caught half open: the left half of the door has slid INTO the wall cavity and you can clearly see the door disappearing into the thick wall edge. Warm white walls, light oak floor, soft daylight from the left, minimal furniture, no people, no text, no logos. Eye-level, 28mm lens, straight verticals, natural muted colors, high detail, 16:9 landscape, the door edge and wall pocket in the center.

@@ -1,0 +1,67 @@
+/* 11-26 갈래 2 미리보기 장면 CSS — dsf-c2- 로 시작하는 클래스만 */
+
+/* 공통: 작은 그림 판 안쪽 여백, 칸 아래 설명 */
+.dsf-c2-pad { padding: 24px var(--gm); }
+.dsf-c2-narrow { max-width: 420px; }
+.dsf-c2-cap { margin-top: 10px; font-size: 12px; line-height: 1.5; color: var(--opk-color-fg-neutral-faint); word-break: keep-all; }
+.dsf-c2-pad .ct-agree { margin-top: 0; }
+
+/* 체크박스 상태 — 상태 판 왼쪽 여백 */
+.dsf-c2-cb { margin: 0 var(--gm); }
+
+/* 날짜 고르기 상태 — 번호 설명 줄 */
+.dsf-c2-datest { padding: 40px var(--gm) 28px; }
+.dsf-c2-legend { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 20px 0 0; padding: 0; list-style: none; font-size: 12px; color: var(--opk-color-fg-neutral-faint); }
+
+/* 파일 첨부 상태 — 칸마다 폭 */
+.dsf-c2-at { margin: 0 var(--gm); }
+.dsf-c2-at .dsf-state-row figure { min-width: 140px !important; }
+.dsf-c2-attach-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+@media (max-width: 600px) { .dsf-c2-attach-two { grid-template-columns: 1fr; } }
+
+/* 아침 / 저녁 — 사진 칸 */
+.dsf-c2-de { margin: 0 var(--gm); }
+.dsf-c2-ph img, .dsf-c2-ph-stack { display: block; width: 160px; aspect-ratio: 4 / 5; object-fit: cover; }
+.dsf-c2-ph-stack { position: relative; overflow: hidden; }
+.dsf-c2-ph-stack img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.dsf-c2-ph-stack img.de-eve { opacity: 1; }
+.dsf-c2-ph { margin: 0; display: grid; gap: 8px; }
+.dsf-c2-ph figcaption { font-size: 12px; color: var(--opk-color-fg-neutral-faint); }
+.dsf-c2-pair { display: flex; gap: 16px; padding: 24px var(--gm); }
+.dsf-c2-pair .dsf-c2-ph img { width: 140px; }
+
+/* 카드 상태 — 다섯 칸을 한 줄에(넓을 때) */
+@media (min-width: 901px) { .dsf-c2-cs .sg-cards { grid-template-columns: repeat(5, minmax(0, 1fr)); } .dsf-c2-dcs .sg-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.dsf-c2-cs .sg-cards > li { position: relative; }
+/* 이렇게 / 하지 않아요 카드 — 좁은 판에서 두 장 */
+.dsf-c2-cards2 .sg-cards, .dsf-c2-cards2.sg-sec .sg-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 520px; }
+.dsf-c2-cards2 { padding-top: 16px; }
+
+/* 3D 열림 카드 — 하지 않아요: 재생 중인데 「AI 연출 이미지」 표시가 남고 「3D 연출」 이 안 보이는 모습 */
+html body .dsf-c2-dc4 .is-motion > figcaption.sg-note { opacity: 1 !important; }
+html body .dsf-c2-dc4 .is-motion > .cm-note { opacity: 0 !important; }
+
+/* 구간 머리 상태 — 세로로 쌓고 칸마다 설명 */
+.dsf-c2-stack { display: grid; gap: 0; border-top: 1px solid var(--opk-color-stroke-neutral-strong); margin: 0 var(--gm); }
+.dsf-c2-stack > figure { margin: 0; padding: 28px 0 20px; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+.dsf-c2-stack > figure .g4 { margin-left: 0; margin-right: 0; }
+html body .dsf .dsf-c2-stack .sg-sec-head { margin-bottom: 0; }
+.dsf-c2-stack > figure > figcaption { margin-top: 14px; font-size: 12px; color: var(--opk-color-fg-neutral-faint); }
+.dsf-c2-hide .g-tt .ln { outline: 1px dashed var(--opk-color-stroke-neutral-weak); outline-offset: 2px; }
+
+/* 숫자 카드 */
+@media (min-width: 901px) { .dsf-c2-st ul.g4 { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.dsf-c2-st2 ul.g4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.dsf-c2-st2 { padding-top: 16px; }
+/* 아침 / 저녁 상태: 초점 테두리가 옆 칩(잉크)에 붙어 막대처럼 보이지 않게 이 판에서만 칩 사이 16px */
+.dsf-c2-de .seed-chip-tabs__list { gap: 16px !important; }
+/* 파일 첨부 붙임: 가로 스크롤 막대 숨김(미리보기만) */
+.dsf-c2-at * { scrollbar-width: none; }
+/* 날짜 상태 — 칸 오른쪽 위 작은 번호 */
+.dsf-c2-date .seed-date-picker__dateButton .dsf-c2-n { position: absolute; z-index: 3; top: 0; right: 2px; min-width: 16px; height: 16px; padding: 0 3px; font: 600 11px/16px "Satoshi", sans-serif; font-style: normal; text-align: center; color: #fff; background: var(--opk-color-palette-green-600, #3c9a1f); }
+/* 이렇게 / 하지 않아요 작은 판 — 폰 폭에서 구간 위 여백(80px, visual-1124 의 무거운 규칙)을 이 장면들만 0 으로 */
+@media (max-width: 900px) {
+  html body .dsf :is(.dsf-c2-cards2, .dsf-c2-st2, .dsf-c2-cs, .dsf-c2-shd).sg-sec:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9):not(#c1),
+  html body .dsf :is(.dsf-c2-cards2, .dsf-c2-shd) .sg-sec:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9):not(#c1) { padding-top: 0 !important; }
+}
+.dsf-c2-shd { padding-top: 16px; }

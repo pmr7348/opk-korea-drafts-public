@@ -1,0 +1,80 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { liveMethods, smoothStory, systemParts } from "@/content/site";
+import { Closing, Img, PageHero, SectionHead, SubTabs } from "@/components/site/ui";
+import { brandTabs } from "@/components/site/brandTabs";
+import { PartIcon } from "@/components/site/PartIcon";
+import StickyStory from "@/components/site/StickyStory";
+
+export const metadata: Metadata = { title: "왜 이렇게 부드럽지? | OPK" };
+
+export default function SystemPage() {
+  return (
+    <>
+      <PageHero
+        en="Smooth"
+        crumbs={[{ label: "브랜드", href: "/brand" }, { label: "왜 이렇게 부드럽지?" }]}
+        eyebrow="Why so smooth"
+        title="왜 이렇게 부드럽지?"
+        lead="OPK 문을 처음 열어 본 분들이 가장 많이 하는 말입니다. 그 답은 문 안, 보이지 않는 곳에 있습니다."
+      />
+      <SubTabs items={brandTabs} current="/brand/system" />
+
+      <section className="mhero" style={{ height: "min(70vh, 700px)" }} aria-label="OPK 하드웨어 영상">
+        <video src="/media/de/perfect-europe.mp4" poster="/media/de/perfect-europe-hw.jpg" muted loop playsInline autoPlay />
+      </section>
+
+      <section className="sec-pad">
+        <div className="wrap">
+          <StickyStory items={smoothStory} />
+        </div>
+      </section>
+
+      <section className="sec-pad sec-grey">
+        <div className="wrap">
+          <SectionHead eyebrow="The OPK system" title="문 한 짝은 네 가지로 이루어집니다" desc="OPK는 이 넷을 따로 사서 맞추지 않고, 처음부터 하나의 「OPK 시스템」으로 설계합니다." />
+          <ul className="parts">
+            {systemParts.map((p) => (
+              <li key={p.key}>
+                <PartIcon kind={p.key} />
+                <h3>{p.name}</h3>
+                <p>{p.desc}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="sec-pad">
+        <div className="wrap">
+          <SectionHead eyebrow="Numbers" title="작은 숫자가 만드는 차이" />
+          <div className="bigfacts">
+            <div><b>18<small style={{ display: "inline", fontSize: ".4em", color: "inherit" }}>mm</small></b><span>천장 홈 폭</span><small>행거도어 레일을 천장에 숨기는 데 필요한 폭</small></div>
+            <div><b>8~11<small style={{ display: "inline", fontSize: ".4em", color: "inherit" }}>mm</small></b><span>유리 두께</span><small>흔들림 없는 두꺼운 유리</small></div>
+            <div><b>150<small style={{ display: "inline", fontSize: ".4em", color: "inherit" }}>mm</small></b><span>3연 상부 레일 폭</span><small>문 세 짝이 각자의 길로 달리는 레일</small></div>
+          </div>
+          <p style={{ fontSize: 14, color: "var(--muted)", marginTop: 20 }}>출처: OPK 2025 카탈로그 · 히든형 제품 소개 2026. 옵션에 따라 다를 수 있습니다.</p>
+        </div>
+      </section>
+
+      <section className="sec-pad sec-grey">
+        <div className="wrap">
+          <SectionHead eyebrow="See it moving" title="방식마다 움직임이 다릅니다" right={<Link href="/doors" className="link-arrow">문 방식 전체</Link>} />
+          <ul className="grid g4">
+            {liveMethods.slice(0, 4).map((m) => (
+              <li key={m.slug}>
+                <Link href={`/doors/${m.slug}`} className="mcard">
+                  <Img src={m.media!.poster} alt="" style={{ aspectRatio: "4 / 3" }} />
+                  <h3 style={{ fontSize: 19 }}>{m.name}</h3>
+                  <p className="how" style={{ fontSize: 15 }}>{m.smooth}</p>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <Closing title="부드러움은 직접 밀어 봐야 압니다" desc="쇼룸에서 세게 밀어 보세요. 끝에서 천천히 멈춥니다." secondary={{ label: "끝까지 책임", href: "/brand/care" }} />
+    </>
+  );
+}

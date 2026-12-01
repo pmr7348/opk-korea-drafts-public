@@ -1,0 +1,119 @@
+{
+ "component": "callout",
+ "scene": "callout",
+ "generated": "2026-11-24",
+ "rows": [
+  {
+   "group": "tone=critical",
+   "state": "기본",
+   "part": "box",
+   "prop": "paddingTop",
+   "value": "14px",
+   "token": "dimension-x3_5"
+  },
+  {
+   "group": "tone=critical",
+   "state": "기본",
+   "part": "box",
+   "prop": "paddingLeft",
+   "value": "14px",
+   "token": "dimension-x3_5"
+  },
+  {
+   "group": "tone=critical",
+   "state": "기본",
+   "part": "box",
+   "prop": "borderRadius",
+   "value": "0px",
+   "token": null
+  },
+  {
+   "group": "tone=critical",
+   "state": "기본",
+   "part": "box",
+   "prop": "backgroundColor",
+   "value": "#fdf0f0",
+   "token": "color-bg-critical-weak"
+  },
+  {
+   "group": "tone=critical",
+   "state": "기본",
+   "part": "box",
+   "prop": "color",
+   "value": "#d6312f",
+   "token": "color-fg-critical"
+  },
+  {
+   "group": "tone=critical",
+   "state": "기본",
+   "part": "box",
+   "prop": "fontSize",
+   "value": "16px",
+   "token": "font-size-t5"
+  },
+  {
+   "group": "tone=critical",
+   "state": "기본",
+   "part": "box",
+   "prop": "lineHeight",
+   "value": "24px",
+   "token": "dimension-x6"
+  },
+  {
+   "group": "tone=neutral",
+   "state": "기본",
+   "part": "box",
+   "prop": "paddingTop",
+   "value": "14px",
+   "token": "dimension-x3_5"
+  },
+  {
+   "group": "tone=neutral",
+   "state": "기본",
+   "part": "box",
+   "prop": "paddingLeft",
+   "value": "14px",
+   "token": "dimension-x3_5"
+  },
+  {
+   "group": "tone=neutral",
+   "state": "기본",
+   "part": "box",
+   "prop": "borderRadius",
+   "value": "0px",
+   "token": null
+  },
+  {
+   "group": "tone=neutral",
+   "state": "기본",
+   "part": "box",
+   "prop": "backgroundColor",
+   "value": "#f3f4f5",
+   "token": "color-bg-neutral-weak"
+  },
+  {
+   "group": "tone=neutral",
+   "state": "기본",
+   "part": "box",
+   "prop": "color",
+   "value": "#111111",
+   "token": "color-fg-neutral"
+  },
+  {
+   "group": "tone=neutral",
+   "state": "기본",
+   "part": "box",
+   "prop": "fontSize",
+   "value": "16px",
+   "token": "font-size-t5"
+  },
+  {
+   "group": "tone=neutral",
+   "state": "기본",
+   "part": "box",
+   "prop": "lineHeight",
+   "value": "26.4px",
+   "token": null
+  }
+ ]
+}

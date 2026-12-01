@@ -1,0 +1,135 @@
+{
+ "component": "date-picker",
+ "scene": "date-anatomy",
+ "generated": "2026-11-24",
+ "rows": [
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "root",
+   "prop": "paddingTop",
+   "value": "12px",
+   "token": "dimension-x3"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "root",
+   "prop": "paddingLeft",
+   "value": "12px",
+   "token": "dimension-x3"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "root",
+   "prop": "borderRadius",
+   "value": "0px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "root",
+   "prop": "boxShadow",
+   "value": "안쪽 선 1px #868b94",
+   "token": "color-stroke-field"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "root",
+   "prop": "backgroundColor",
+   "value": "#ffffff",
+   "token": "color-bg-layer"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "head",
+   "prop": "fontSize",
+   "value": "16px",
+   "token": "font-size-t5"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "head",
+   "prop": "fontWeight",
+   "value": "700",
+   "token": "font-weight-bold"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "head",
+   "prop": "color",
+   "value": "#111111",
+   "token": "color-fg-neutral"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "week",
+   "prop": "fontSize",
+   "value": "14px",
+   "token": "font-size-t4"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "week",
+   "prop": "color",
+   "value": "#6b7079",
+   "token": "color-fg-neutral-faint"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "date",
+   "prop": "height",
+   "value": "48px",
+   "token": "dimension-x12"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "date",
+   "prop": "fontSize",
+   "value": "16px",
+   "token": "font-size-t5"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "date",
+   "prop": "color",
+   "value": "#555d6d",
+   "token": "color-fg-neutral-subtle"
+  },
+  {
+   "group": "base",
+   "state": "지난 날",
+   "part": "date",
+   "prop": "color",
+   "value": "#d1d3d8",
+   "token": "color-fg-disabled"
+  },
+  {
+   "group": "base",
+   "state": "지난 날",
+   "part": "date",
+   "prop": "textDecorationLine",
+   "value": "none",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "고름",
+   "part": "date",
+   "prop": "color",
+   "value": "#ffffff",
+   "token": "color-fg-inverted"
+  }
+ ]
+}

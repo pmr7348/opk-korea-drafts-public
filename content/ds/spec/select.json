@@ -1,0 +1,135 @@
+{
+ "component": "select",
+ "scene": "select-states",
+ "generated": "2026-11-24",
+ "rows": [
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "trigger",
+   "prop": "minHeight",
+   "value": "56px",
+   "token": "dimension-x14"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "trigger",
+   "prop": "paddingLeft",
+   "value": "16px",
+   "token": "dimension-x4"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "trigger",
+   "prop": "paddingRight",
+   "value": "16px",
+   "token": "dimension-x4"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "trigger",
+   "prop": "borderRadius",
+   "value": "0px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "trigger",
+   "prop": "backgroundColor",
+   "value": "transparent",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "trigger",
+   "prop": "boxShadow",
+   "value": "안쪽 선 1px #868b94",
+   "token": "color-stroke-field"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "text",
+   "prop": "fontSize",
+   "value": "16px",
+   "token": "font-size-t5"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "text",
+   "prop": "color",
+   "value": "#111111",
+   "token": "color-fg-neutral"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "arrow",
+   "prop": "color",
+   "value": "#555d6d",
+   "token": "color-fg-neutral-subtle"
+  },
+  {
+   "group": "base",
+   "state": "올림",
+   "part": "trigger",
+   "prop": "backgroundColor",
+   "value": "#000000 3%",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "trigger",
+   "prop": "outlineStyle",
+   "value": "solid",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "trigger",
+   "prop": "outlineColor",
+   "value": "#111111",
+   "token": "color-stroke-neutral-strong"
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "trigger",
+   "prop": "outlineWidth",
+   "value": "2px",
+   "token": "dimension-x0_5"
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "trigger",
+   "prop": "outlineOffset",
+   "value": "2px",
+   "token": "dimension-x0_5"
+  },
+  {
+   "group": "base",
+   "state": "사용 안 함",
+   "part": "trigger",
+   "prop": "backgroundColor",
+   "value": "#f3f4f5",
+   "token": "color-bg-neutral-weak"
+  },
+  {
+   "group": "base",
+   "state": "사용 안 함",
+   "part": "arrow",
+   "prop": "color",
+   "value": "#d1d3d8",
+   "token": "color-fg-disabled"
+  }
+ ]
+}

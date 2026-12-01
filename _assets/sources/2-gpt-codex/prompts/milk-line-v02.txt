@@ -1,0 +1,4 @@
+Use the built-in image_gen tool to generate ONE image, then copy the generated file into ./_assets/sources/2-gpt-codex/raw/milk-line-v02.png (create the folder if needed). Do not modify any other files. Reply with the saved path only.
+
+Image prompt:
+Photorealistic interior photograph of a bright Korean apartment living room. The hero of the image is a floor-to-ceiling 3-panel linked sliding glass door system, centered, filling about 70% of the frame height. Door: ultra-slim MILK WHITE (warm off-white, #efece6) aluminum frame with very thin profiles, clear transparent glass, a slim vertical bar handle, no muntins. Through the glass a softly lit room is visible. Warm white walls, light oak floor, soft low daylight from a window on the left, a low cream sofa and one small plant, minimal styling, no people, no text, no logos. Eye-level camera, 35mm lens, straight verticals, natural muted colors, high detail, 3:2 landscape composition with the door in the middle third.

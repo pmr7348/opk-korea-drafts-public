@@ -1,0 +1,135 @@
+{
+ "component": "tabs",
+ "scene": "tabs-states",
+ "generated": "2026-11-24",
+ "rows": [
+  {
+   "group": "base",
+   "state": "고름",
+   "part": "tab",
+   "prop": "paddingLeft",
+   "value": "0px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "고름",
+   "part": "tab",
+   "prop": "paddingRight",
+   "value": "0px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "고름",
+   "part": "tab",
+   "prop": "fontSize",
+   "value": "20px",
+   "token": "font-size-t7"
+  },
+  {
+   "group": "base",
+   "state": "고름",
+   "part": "tab",
+   "prop": "fontWeight",
+   "value": "700",
+   "token": "font-weight-bold"
+  },
+  {
+   "group": "base",
+   "state": "고름",
+   "part": "tab",
+   "prop": "color",
+   "value": "#111111",
+   "token": "color-fg-neutral"
+  },
+  {
+   "group": "base",
+   "state": "고름",
+   "part": "tab",
+   "prop": "boxShadow",
+   "value": "안쪽 아래 2px 줄 #111111",
+   "token": "color-stroke-neutral-strong"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "tab",
+   "prop": "paddingLeft",
+   "value": "0px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "tab",
+   "prop": "paddingRight",
+   "value": "0px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "tab",
+   "prop": "fontSize",
+   "value": "20px",
+   "token": "font-size-t7"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "tab",
+   "prop": "fontWeight",
+   "value": "700",
+   "token": "font-weight-bold"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "tab",
+   "prop": "color",
+   "value": "#6b7079",
+   "token": "color-fg-neutral-faint"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "tab",
+   "prop": "boxShadow",
+   "value": "없음",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "tab",
+   "prop": "outlineStyle",
+   "value": "solid",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "tab",
+   "prop": "outlineColor",
+   "value": "#111111",
+   "token": "color-stroke-neutral-strong"
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "tab",
+   "prop": "outlineWidth",
+   "value": "2px",
+   "token": "dimension-x0_5"
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "tab",
+   "prop": "outlineOffset",
+   "value": "-2px",
+   "token": null
+  }
+ ]
+}

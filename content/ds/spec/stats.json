@@ -1,0 +1,135 @@
+{
+ "component": "stats",
+ "scene": "stats-anatomy",
+ "generated": "2026-11-24",
+ "rows": [
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "list",
+   "prop": "borderTopWidth",
+   "value": "1px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "list",
+   "prop": "borderTopColor",
+   "value": "#111111",
+   "token": "color-stroke-neutral-strong"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "cell",
+   "prop": "paddingTop",
+   "value": "22px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "cell",
+   "prop": "paddingLeft",
+   "value": "15.2px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "label",
+   "prop": "fontSize",
+   "value": "13px",
+   "token": "font-size-t3"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "label",
+   "prop": "color",
+   "value": "#6b7079",
+   "token": "color-fg-neutral-faint"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "value",
+   "prop": "marginTop",
+   "value": "18px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "value",
+   "prop": "fontSize",
+   "value": "45.5px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "value",
+   "prop": "fontWeight",
+   "value": "400",
+   "token": "font-weight-regular"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "value",
+   "prop": "color",
+   "value": "#111111",
+   "token": "color-fg-neutral"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "unit",
+   "prop": "fontSize",
+   "value": "14px",
+   "token": "font-size-t4"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "unit",
+   "prop": "fontWeight",
+   "value": "700",
+   "token": "font-weight-bold"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "sub",
+   "prop": "marginTop",
+   "value": "14px",
+   "token": "dimension-x3_5"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "sub",
+   "prop": "fontSize",
+   "value": "13px",
+   "token": "font-size-t3"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "sub",
+   "prop": "lineHeight",
+   "value": "21.5px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "sub",
+   "prop": "color",
+   "value": "#6b7079",
+   "token": "color-fg-neutral-faint"
+  }
+ ]
+}

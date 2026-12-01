@@ -1,0 +1,127 @@
+{
+ "component": "side-panel",
+ "scene": "panel-anatomy",
+ "generated": "2026-11-24",
+ "rows": [
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "panel",
+   "prop": "width",
+   "value": "480px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "panel",
+   "prop": "borderRadius",
+   "value": "0px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "panel",
+   "prop": "backgroundColor",
+   "value": "#ffffff",
+   "token": "color-bg-layer"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "title",
+   "prop": "fontSize",
+   "value": "20px",
+   "token": "font-size-t7"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "title",
+   "prop": "fontWeight",
+   "value": "700",
+   "token": "font-weight-bold"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "title",
+   "prop": "color",
+   "value": "#111111",
+   "token": "color-fg-neutral"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "close",
+   "prop": "width",
+   "value": "52px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "close",
+   "prop": "height",
+   "value": "52px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "close",
+   "prop": "borderRadius",
+   "value": "0px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "close",
+   "prop": "boxShadow",
+   "value": "안쪽 선 1px #dcdee3",
+   "token": "color-stroke-neutral-weak"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "close",
+   "prop": "backgroundColor",
+   "value": "#ffffff",
+   "token": "color-bg-layer"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "sum",
+   "prop": "paddingTop",
+   "value": "12px",
+   "token": "dimension-x3"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "sum",
+   "prop": "paddingLeft",
+   "value": "20px",
+   "token": "dimension-x5"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "sum",
+   "prop": "backgroundColor",
+   "value": "#f3f4f5",
+   "token": "color-bg-neutral-weak"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "backdrop",
+   "prop": "backgroundColor",
+   "value": "#000000 46%",
+   "token": null
+  }
+ ]
+}

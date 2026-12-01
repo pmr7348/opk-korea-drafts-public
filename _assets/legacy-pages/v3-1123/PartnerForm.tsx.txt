@@ -1,0 +1,163 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
+import { TextField, TextFieldInput, TextFieldTextarea } from "seed-design/ui/text-field";
+import { Chip } from "seed-design/ui/chip";
+import { Checkbox } from "seed-design/ui/checkbox";
+import { Callout } from "seed-design/ui/callout";
+import { AttachmentField, AttachmentInput } from "seed-design/ui/attachment-field";
+import { emailError, focusFirstError, phoneError, scrollToEl, sendInquiry } from "./formScroll";
+import { PARTNER_TYPES, sampleBoxes } from "@/content/site";
+
+/** 파트너 문의서 — 상담 신청서(ConsultForm)와 같은 모양(.cf): 왼쪽 묶음 이름 · 오른쪽 큰 칸 두 줄 · 동의 표 · 가운데 버튼 */
+export default function PartnerForm() {
+  const [sent, setSent] = useState(false);
+  const [ticket, setTicket] = useState("");
+  const [sending, setSending] = useState(false);
+  const [errors, setErrors] = useState<Record<string, string>>({});
+  const [tries, setTries] = useState(0);
+  const formRef = useRef<HTMLFormElement>(null);
+  const doneRef = useRef<HTMLDivElement>(null);
+  // 제출 실패 → 첫 오류 칸으로, 성공 → 완료 상자로 (QA 11-23 showroom-consult #1 #2)
+  useEffect(() => {
+    if (tries) focusFirstError(formRef.current);
+  }, [tries]);
+  useEffect(() => {
+    if (sent) scrollToEl(doneRef.current, 40);
+  }, [sent]);
+  const [files, setFiles] = useState<{ card?: string; plan?: string }>({});
+
+  async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const f = new FormData(e.currentTarget);
+    const er: Record<string, string> = {};
+    if (!f.get("type")) er.type = "업체 유형을 골라 주세요.";
+    if (!String(f.get("company") ?? "").trim()) er.company = "회사 이름을 적어 주세요.";
+    if (!String(f.get("person") ?? "").trim()) er.person = "담당자 이름을 적어 주세요.";
+    const pe = phoneError(String(f.get("phone") ?? ""));
+    if (pe) er.phone = pe;
+    const ee = emailError(String(f.get("email") ?? ""));
+    if (ee) er.email = ee;
+    if (!f.get("agree")) er.agree = "개인정보 수집 · 이용에 동의해 주세요.";
+    setErrors(er);
+    if (Object.keys(er).length) return setTries((n) => n + 1);
+    setSending(true);
+    setTicket(await sendInquiry("partner", e.currentTarget));
+    setSending(false);
+    setSent(true);
+  }
+
+  if (sent)
+    return (
+      <div className="cf-done" role="status" ref={doneRef}>
+        <h2>파트너 문의를 받았습니다</h2>
+        <p>{ticket && <b className="cf-ticket">접수 번호 {ticket}</b>}담당자가 확인 후 영업일 1일 안에 연락드립니다.</p>
+        <div className="cf-done-acts">
+          <Link href="/enterprise" className="btn btn-dark">엔터프라이즈로</Link>
+        </div>
+      </div>
+    );
+
+  // 11-23: SEED AttachmentField — 고른 파일이 이름 · 크기 · 지우기 버튼으로 보이고, 폼 제출에 그대로 실림
+  const fileField = (key: "card" | "plan", label: string, hint: string) => (
+    <AttachmentField name={key} label={label} description={hint} maxFiles={1} accept={key === "card" ? ["image/*", ".pdf"] : ["image/*", ".pdf", ".dwg", ".dxf"]}>
+      <AttachmentInput />
+    </AttachmentField>
+  );
+
+  return (
+    <form className="cf opk-form" id="form" ref={formRef} onSubmit={onSubmit} noValidate>
+      <p className="cf-req-note">
+        <span className="req">*</span> 표시는 꼭 적어 주세요
+      </p>
+
+      <div className="cf-sec">
+        <h3>업체 정보</h3>
+        <div className="cf-grid">
+          <fieldset className={`cf-field cf-wide${errors.type ? " invalid" : ""}`}>
+            <legend>
+              업체 유형<span className="req">*</span>
+            </legend>
+            {/* 하나만 고름 = SEED 라디오 칩 */}
+            <Chip.RadioRoot name="type" className="opk-chips" aria-label="업체 유형">
+              {PARTNER_TYPES.map((t) => (
+                <Chip.RadioItem key={t} value={t} variant="outlineWeak" size="large">
+                  <Chip.Label>{t}</Chip.Label>
+                </Chip.RadioItem>
+              ))}
+            </Chip.RadioRoot>
+            {errors.type && <p className="err">{errors.type}</p>}
+          </fieldset>
+          <TextField label="회사 이름" showRequiredIndicator invalid={!!errors.company} errorMessage={errors.company} name="company">
+            <TextFieldInput id="p-company" autoComplete="organization" placeholder="회사 이름" />
+          </TextField>
+          <TextField label="담당자" showRequiredIndicator invalid={!!errors.person} errorMessage={errors.person} name="person">
+            <TextFieldInput id="p-person" autoComplete="name" placeholder="담당자 이름" />
+          </TextField>
+          <TextField label="연락처" showRequiredIndicator invalid={!!errors.phone} errorMessage={errors.phone} name="phone">
+            <TextFieldInput id="p-phone" type="tel" inputMode="tel" autoComplete="tel" placeholder="010-0000-0000" />
+          </TextField>
+          <TextField label="이메일" invalid={!!errors.email} errorMessage={errors.email} name="email">
+            <TextFieldInput id="p-email" type="email" autoComplete="email" placeholder="name@company.com" />
+          </TextField>
+        </div>
+      </div>
+
+      <div className="cf-sec">
+        <h3>첨부 · 샘플</h3>
+        <div className="cf-grid">
+          {fileField("card", "명함 첨부", "사진 또는 PDF")}
+          {fileField("plan", "도면 첨부 (선택)", "PDF · 이미지 · DWG")}
+          <fieldset className="cf-field cf-wide">
+            <legend>샘플 박스 신청 (업체 확인 후 발송)</legend>
+            <div className="opk-chips">
+              {sampleBoxes.map((b) => (
+                <Chip.Toggle key={b.name} variant="outlineWeak" size="large" inputProps={{ name: "sample", value: b.name }}>
+                  <Chip.Label>{b.name}</Chip.Label>
+                </Chip.Toggle>
+              ))}
+            </div>
+          </fieldset>
+          <div className="cf-wide">
+            <TextField label="문의 내용" name="memo">
+              <TextFieldTextarea id="p-memo" placeholder="현장 규모, 필요한 문 방식 · 수량, 받고 싶은 자료 등을 적어 주세요." />
+            </TextField>
+          </div>
+        </div>
+      </div>
+
+      <div className="cf-sec">
+        <h3>개인정보 수집 · 이용 동의</h3>
+        <div>
+          <table className="cf-table">
+            <tbody>
+              <tr><th scope="row">수집 항목</th><td>회사 이름 · 담당자 · 연락처 · 이메일 · 첨부 파일</td></tr>
+              <tr><th scope="row">이용 목적</th><td>파트너 문의 응대 · 자료 · 샘플 발송</td></tr>
+              <tr><th scope="row">보유 기간</th><td>문의 처리 후 지체 없이 파기</td></tr>
+            </tbody>
+          </table>
+          <div className={`cf-field${errors.agree ? " invalid" : ""}`}>
+            {/* 동의 줄 = 체크만, 방침 링크는 줄 밖 · 새 창 — 가운데를 눌러도 입력이 안 지워지게 (QA 11-23 #3) */}
+            <div className="cf-agree-row">
+              <Checkbox label="위 내용에 동의합니다." tone="brand" size="large" invalid={!!errors.agree} inputProps={{ id: "p-agree", name: "agree", value: "yes" }} />
+              <Link href="/privacy" target="_blank" rel="noopener" className="cf-agree-link">
+                개인정보처리방침 보기 ↗
+              </Link>
+            </div>
+            {errors.agree && <p className="err">{errors.agree}</p>}
+          </div>
+        </div>
+      </div>
+
+      {Object.keys(errors).length > 0 && (
+        <Callout tone="critical" role="alert" className="cf-err-sum" description={`입력이 빠진 칸이 ${Object.keys(errors).length}개 있어요. 빨간 칸을 채워 주세요.`} />
+      )}
+      <div className="cf-submit">
+        <button type="submit" className="btn btn-dark" disabled={sending} aria-busy={sending}>
+          문의 보내기
+        </button>
+      </div>
+    </form>
+  );
+}

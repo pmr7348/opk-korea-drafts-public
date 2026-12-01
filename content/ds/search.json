@@ -1,0 +1,1667 @@
+{
+ "generated": "2026-11-27",
+ "pages": [
+  {
+   "href": "/ds/brand/color",
+   "title": "브랜드 색",
+   "desc": "OPK는 흰 바탕 위 잉크와 작은 초록 점으로 기억돼요. 색을 많이 쓰지 않는 것이 OPK다움이에요.",
+   "heads": [
+    {
+     "id": "core",
+     "text": "두 가지 색"
+    },
+    {
+     "id": "ratio",
+     "text": "비율"
+    },
+    {
+     "id": "where",
+     "text": "어디에 초록을 쓰나"
+    },
+    {
+     "id": "usage",
+     "text": "쓰는 법"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/brand/graphic",
+   "title": "그래픽 규칙",
+   "desc": "OPK 화면을 알아보게 하는 다섯 가지 모양이에요. 4칸 격자선, 직각, 1px 선, 초록 점, 두 칸 버튼.",
+   "heads": [
+    {
+     "id": "grid-lines",
+     "text": "1. 4칸 격자선"
+    },
+    {
+     "id": "square",
+     "text": "2. 직각과 1px 선"
+    },
+    {
+     "id": "dot",
+     "text": "3. 초록 점"
+    },
+    {
+     "id": "button",
+     "text": "4. 두 칸 버튼 [글 | →]"
+    },
+    {
+     "id": "big-word",
+     "text": "5. 큰 영문 단어"
+    },
+    {
+     "id": "usage",
+     "text": "쓰는 법"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/brand/imagery",
+   "title": "사진과 3D 연출",
+   "desc": "OPK 사진은 문이 주인공이에요. 밝은 나무 바닥과 흰 벽의 조용한 집, 그 안에서 문이 어떻게 보이고 어떻게 열리는지를 보여 줘요.",
+   "heads": [
+    {
+     "id": "photo",
+     "text": "문 사진"
+    },
+    {
+     "id": "day-eve",
+     "text": "아침과 저녁"
+    },
+    {
+     "id": "motion",
+     "text": "3D 열림"
+    },
+    {
+     "id": "label",
+     "text": "표시"
+    },
+    {
+     "id": "usage",
+     "text": "쓰는 법"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/brand/logo",
+   "title": "로고",
+   "desc": "OPK 로고는 둥근 소문자 opk와 k 오른쪽의 초록 반원, 등록상표 표시(®)로 이루어져 있어요. 모양과 색은 바꾸지 않고, 바탕에 따라 세 가지 파일 중 하나를 써요.",
+   "heads": [
+    {
+     "id": "files",
+     "text": "파일"
+    },
+    {
+     "id": "space",
+     "text": "여백과 크기"
+    },
+    {
+     "id": "usage",
+     "text": "쓰는 법"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/brand",
+   "title": "브랜드",
+   "desc": "",
+   "heads": [
+    {
+     "id": "core",
+     "text": "한 줄로"
+    },
+    {
+     "id": "pages",
+     "text": "이 섹션에서 다룰 것"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/brand/typeface",
+   "title": "서체",
+   "desc": "영문과 숫자는 기하학적이고 조용한 Satoshi, 한글은 읽기 편한 Pretendard예요. 두 서체를 한 줄에 이어 써서 한 목소리처럼 보이게 해요.",
+   "heads": [
+    {
+     "id": "satoshi",
+     "text": "Satoshi"
+    },
+    {
+     "id": "pretendard",
+     "text": "Pretendard"
+    },
+    {
+     "id": "pairing",
+     "text": "함께 쓰기"
+    },
+    {
+     "id": "usage",
+     "text": "쓰는 법"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/brand/voice",
+   "title": "말투",
+   "desc": "OPK는 쇼룸에서 문을 직접 밀어 보이며 설명하는 기술자처럼 말해요. 과장 없이, 고객 눈높이로. 원문은 docs/ux-writing/guide.md 예요.",
+   "heads": [
+    {
+     "id": "voice",
+     "text": "목소리 세 가지"
+    },
+    {
+     "id": "b2c-b2b",
+     "text": "B2C와 B2B"
+    },
+    {
+     "id": "avoid",
+     "text": "쓰지 않는 것"
+    },
+    {
+     "id": "names",
+     "text": "이름 표기"
+    },
+    {
+     "id": "usage",
+     "text": "쓰는 법"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/accordion/code",
+   "title": "자주 묻는 질문",
+   "desc": "질문 목록은 MethodFaq(details / summary), 정보 줄은 SubBox(SEED Accordion)로 써요.",
+   "heads": [
+    {
+     "id": "import",
+     "text": "가져오기"
+    },
+    {
+     "id": "examples",
+     "text": "예시"
+    },
+    {
+     "id": "props",
+     "text": "Props"
+    },
+    {
+     "id": "css",
+     "text": "CSS"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/accordion",
+   "title": "자주 묻는 질문",
+   "desc": "질문 줄을 눌러 답을 여닫는 목록이에요. 고객이 실제로 묻는 말을 질문으로 두고, 답은 필요할 때만 열어 봐요.",
+   "heads": [
+    {
+     "id": "anatomy",
+     "text": "구조"
+    },
+    {
+     "id": "properties",
+     "text": "속성"
+    },
+    {
+     "id": "guidelines",
+     "text": "쓰는 법"
+    },
+    {
+     "id": "spec",
+     "text": "스펙"
+    }
+   ],
+   "keys": [
+    "Q 표시",
+    "질문 줄",
+    "열고 닫기 표시",
+    "답",
+    "구분선"
+   ]
+  },
+  {
+   "href": "/ds/components/attachment/code",
+   "title": "파일 첨부 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/attachment",
+   "title": "파일 첨부",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "이름",
+    "붙이는 칸",
+    "설명"
+   ]
+  },
+  {
+   "href": "/ds/components/badge/code",
+   "title": "배지 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/badge",
+   "title": "배지",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "SEED 배지",
+    "글",
+    "연출 표시"
+   ]
+  },
+  {
+   "href": "/ds/components/button/code",
+   "title": "버튼",
+   "desc": "React 부품 Btn 과 CSS 클래스 btn2 로 써요. Next.js Link 로 그려지고, 바깥 링크는 a 로 새 창을 열어요.",
+   "heads": [
+    {
+     "id": "import",
+     "text": "가져오기"
+    },
+    {
+     "id": "examples",
+     "text": "예시"
+    },
+    {
+     "id": "props",
+     "text": "Props"
+    },
+    {
+     "id": "css",
+     "text": "CSS"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/button",
+   "title": "버튼",
+   "desc": "다음 화면으로 이동하거나 무언가를 시작하게 하는 두 칸 버튼 [글 | →]이에요. 사이트 전체 50여 곳에서 같은 모양으로 써요.",
+   "heads": [
+    {
+     "id": "anatomy",
+     "text": "구조"
+    },
+    {
+     "id": "properties",
+     "text": "속성"
+    },
+    {
+     "id": "guidelines",
+     "text": "쓰는 법"
+    },
+    {
+     "id": "spec",
+     "text": "스펙"
+    }
+   ],
+   "keys": [
+    "틀",
+    "글 칸",
+    "나눔 선",
+    "화살표 칸"
+   ]
+  },
+  {
+   "href": "/ds/components/callout/code",
+   "title": "안내 상자 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/callout",
+   "title": "안내 상자",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "상자",
+    "글"
+   ]
+  },
+  {
+   "href": "/ds/components/card/code",
+   "title": "카드 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/card",
+   "title": "카드",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "사진",
+    "연출 표시",
+    "라벨",
+    "화살표",
+    "제목",
+    "설명"
+   ]
+  },
+  {
+   "href": "/ds/components/checkbox/code",
+   "title": "체크박스 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/checkbox",
+   "title": "체크박스",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "줄",
+    "네모",
+    "글"
+   ]
+  },
+  {
+   "href": "/ds/components/chip/code",
+   "title": "선택 칩 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/chip",
+   "title": "선택 칩",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "묶음 이름",
+    "칩",
+    "고른 칩"
+   ]
+  },
+  {
+   "href": "/ds/components/chip-tabs/code",
+   "title": "칩 탭 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/chip-tabs",
+   "title": "칩 탭",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "줄",
+    "칩",
+    "고른 칩"
+   ]
+  },
+  {
+   "href": "/ds/components/compare/code",
+   "title": "비교함 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/compare",
+   "title": "비교함",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "담기 버튼",
+    "담은 상태",
+    "담은 사진",
+    "개수와 안내",
+    "모두 빼기",
+    "비교하기"
+   ]
+  },
+  {
+   "href": "/ds/components/date-picker/code",
+   "title": "날짜 고르기 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/date-picker",
+   "title": "날짜 고르기",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "이름",
+    "달 이름",
+    "앞뒤 2주",
+    "요일 줄",
+    "날짜 줄"
+   ]
+  },
+  {
+   "href": "/ds/components/day-eve/code",
+   "title": "아침 / 저녁 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/day-eve",
+   "title": "아침 / 저녁",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "토글",
+    "낮 사진",
+    "저녁 사진"
+   ]
+  },
+  {
+   "href": "/ds/components/door-card/code",
+   "title": "3D 열림 카드 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/door-card",
+   "title": "3D 열림 카드",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "사진",
+    "3D 영상",
+    "3D 표시"
+   ]
+  },
+  {
+   "href": "/ds/components/dropdown/code",
+   "title": "드롭다운 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/dropdown",
+   "title": "드롭다운",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "이름",
+    "칸",
+    "고른 값",
+    "꺾쇠",
+    "단위"
+   ]
+  },
+  {
+   "href": "/ds/components/footer/code",
+   "title": "푸터 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/footer",
+   "title": "푸터",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "로고",
+    "파트너 문의",
+    "갈래 이름",
+    "하위 링크",
+    "회사 정보",
+    "약관 링크"
+   ]
+  },
+  {
+   "href": "/ds/components/header/code",
+   "title": "헤더와 메뉴 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/header",
+   "title": "헤더와 메뉴",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "로고 칸",
+    "윗줄 안내",
+    "메뉴 갈래",
+    "상담 신청 칸"
+   ]
+  },
+  {
+   "href": "/ds/components/home-slides/code",
+   "title": "홈 슬라이드 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/home-slides",
+   "title": "홈 슬라이드",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "사진 판",
+    "큰 영문 두 줄",
+    "한글 이름",
+    "설명",
+    "더 보기",
+    "점 목록"
+   ]
+  },
+  {
+   "href": "/ds/components",
+   "title": "컴포넌트",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/section-head/code",
+   "title": "구간 머리 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/section-head",
+   "title": "구간 머리",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "제목",
+    "설명",
+    "버튼 / 토글"
+   ]
+  },
+  {
+   "href": "/ds/components/select/code",
+   "title": "선택칸 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/select",
+   "title": "선택칸",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "라벨",
+    "칸",
+    "글",
+    "화살표"
+   ]
+  },
+  {
+   "href": "/ds/components/side-panel/code",
+   "title": "옆 패널 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/side-panel",
+   "title": "옆 패널",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "제목과 설명",
+    "닫기",
+    "고른 구성 요약",
+    "옵션 묶음",
+    "가림막"
+   ]
+  },
+  {
+   "href": "/ds/components/stats/code",
+   "title": "숫자 카드 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/stats",
+   "title": "숫자 카드",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "라벨",
+    "숫자",
+    "단위",
+    "한 줄 뜻",
+    "위 선"
+   ]
+  },
+  {
+   "href": "/ds/components/step-form/code",
+   "title": "단계형 폼 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/step-form",
+   "title": "단계형 폼",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "단계 머리",
+    "단계 내용",
+    "내 신청 요약",
+    "남은 필수",
+    "보내기"
+   ]
+  },
+  {
+   "href": "/ds/components/tabs/code",
+   "title": "탭 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/tabs",
+   "title": "탭",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "고른 탭",
+    "개수",
+    "밑줄",
+    "고르지 않은 탭"
+   ]
+  },
+  {
+   "href": "/ds/components/text-field/code",
+   "title": "입력칸 코드",
+   "desc": "",
+   "heads": [],
+   "keys": []
+  },
+  {
+   "href": "/ds/components/text-field",
+   "title": "입력칸",
+   "desc": "",
+   "heads": [],
+   "keys": [
+    "라벨",
+    "필수 표시",
+    "칸",
+    "입력 글 / 안내 문구",
+    "설명"
+   ]
+  },
+  {
+   "href": "/ds/foundations/accessibility",
+   "title": "접근성",
+   "desc": "누구나 읽고 누를 수 있어야 해요. 대비, 누르는 곳 크기, 키보드, 움직임, 대체 글 다섯 가지를 지켜요. 기준은 WCAG 2.2 AA예요.",
+   "heads": [
+    {
+     "id": "contrast",
+     "text": "대비"
+    },
+    {
+     "id": "target",
+     "text": "누르는 곳"
+    },
+    {
+     "id": "keyboard",
+     "text": "키보드와 화면 읽기"
+    },
+    {
+     "id": "motion",
+     "text": "움직임"
+    },
+    {
+     "id": "alt",
+     "text": "대체 글과 이미지 표시"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/foundations/color",
+   "title": "색",
+   "desc": "OPK 색은 잉크(#111)와 초록(#6eb92b) 두 가지가 중심이에요. 나머지는 회색 단계로 위계를 만들고, 빨강은 오류에만 써요.",
+   "heads": [
+    {
+     "id": "principle",
+     "text": "원칙"
+    },
+    {
+     "id": "palette",
+     "text": "팔레트"
+    },
+    {
+     "id": "roles",
+     "text": "역할색"
+    },
+    {
+     "id": "pairs",
+     "text": "글자와 바탕 조합"
+    },
+    {
+     "id": "usage",
+     "text": "쓰는 법"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/foundations/iconography",
+   "title": "아이콘",
+   "desc": "아이콘은 24칸 위에 그린 선 아이콘이에요. 잉크 선 하나에 꼭 필요한 곳만 초록으로 강조해요.",
+   "heads": [
+    {
+     "id": "set",
+     "text": "생활 아이콘"
+    },
+    {
+     "id": "spec",
+     "text": "규격"
+    },
+    {
+     "id": "arrow",
+     "text": "화살표"
+    },
+    {
+     "id": "usage",
+     "text": "쓰는 법"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/foundations/layout",
+   "title": "격자",
+   "desc": "OPK 화면은 4칸 격자 위에 놓여요. 화면 양옆 10%를 비우고, 가운데를 같은 폭 4칸으로 나눈 뒤 세로 1px 선이 헤더부터 푸터까지 지나가요.",
+   "heads": [
+    {
+     "id": "grid",
+     "text": "4칸 격자"
+    },
+    {
+     "id": "breakpoints",
+     "text": "화면 폭 기준"
+    },
+    {
+     "id": "placement",
+     "text": "놓는 법"
+    },
+    {
+     "id": "sticky",
+     "text": "따라오는 요소"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/foundations/motion",
+   "title": "움직임",
+   "desc": "OPK 문은 끝에서 천천히 멈춰요. 화면의 움직임도 빨리 시작해서 부드럽게 멈추는 한 가지 곡선을 써요.",
+   "heads": [
+    {
+     "id": "easing",
+     "text": "곡선과 시간"
+    },
+    {
+     "id": "door",
+     "text": "3D 열림"
+    },
+    {
+     "id": "patterns",
+     "text": "쓰는 곳"
+    },
+    {
+     "id": "reduced",
+     "text": "움직임 줄이기"
+    },
+    {
+     "id": "usage",
+     "text": "쓰는 법"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/foundations",
+   "title": "파운데이션",
+   "desc": "",
+   "heads": [
+    {
+     "id": "pages",
+     "text": "파운데이션 목록"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/foundations/shape",
+   "title": "모서리와 선",
+   "desc": "OPK는 직각이에요. 둥근 모양은 라디오와 점처럼 원이어야 하는 곳에만 쓰고, 칸과 칸은 1px 선으로 나눠요.",
+   "heads": [
+    {
+     "id": "radius",
+     "text": "모서리"
+    },
+    {
+     "id": "stroke",
+     "text": "선"
+    },
+    {
+     "id": "elevation",
+     "text": "그림자"
+    },
+    {
+     "id": "usage",
+     "text": "쓰는 법"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/foundations/spacing",
+   "title": "간격",
+   "desc": "간격은 4px 단위예요. 2px부터 72px까지 단계를 두고, 화면 자리마다 역할 간격과 크기를 정했어요.",
+   "heads": [
+    {
+     "id": "scale",
+     "text": "간격 단계"
+    },
+    {
+     "id": "roles",
+     "text": "역할 간격"
+    },
+    {
+     "id": "sizes",
+     "text": "크기"
+    },
+    {
+     "id": "usage",
+     "text": "쓰는 법"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/foundations/tokens",
+   "title": "디자인 토큰",
+   "desc": "색, 글자 크기, 간격 같은 디자인 결정에 이름을 붙인 값이에요. 이름으로 쓰면 값이 바뀌어도 화면 전체가 함께 바뀌어요.",
+   "heads": [
+    {
+     "id": "layers",
+     "text": "세 단계"
+    },
+    {
+     "id": "naming",
+     "text": "이름 규칙"
+    },
+    {
+     "id": "inventory",
+     "text": "토큰 수"
+    },
+    {
+     "id": "seed",
+     "text": "SEED 연결"
+    },
+    {
+     "id": "usage",
+     "text": "쓰는 법"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/foundations/typography",
+   "title": "글자",
+   "desc": "영문과 숫자는 Satoshi, 한글은 Pretendard로 이어 써요. 크기는 11px부터 48px까지 14단계이고, 화면 자리마다 역할 토큰을 정해 두었어요.",
+   "heads": [
+    {
+     "id": "typeface",
+     "text": "서체"
+    },
+    {
+     "id": "scale",
+     "text": "크기 단계"
+    },
+    {
+     "id": "roles",
+     "text": "역할 글자"
+    },
+    {
+     "id": "hierarchy",
+     "text": "제목 단계 (PC)"
+    },
+    {
+     "id": "text-style",
+     "text": "글줄"
+    },
+    {
+     "id": "usage",
+     "text": "쓰는 법"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/overview/get-started",
+   "title": "시작하기",
+   "desc": "디자이너와 개발자가 OPK 화면을 만들기 전에 알아 둘 것이에요. 파일이 어디 있는지, 무엇을 지켜야 하는지, 새 부품이 필요할 때 어떻게 하는지 정리했어요.",
+   "heads": [
+    {
+     "id": "designer",
+     "text": "디자이너"
+    },
+    {
+     "id": "developer",
+     "text": "개발자"
+    },
+    {
+     "id": "new-component",
+     "text": "새 부품이 필요할 때"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds/overview/updates",
+   "title": "업데이트",
+   "desc": "토큰과 부품, 문서가 바뀐 기록이에요. 최근 것이 위에 있어요.",
+   "heads": [
+    {
+     "id": "log",
+     "text": "바뀐 것"
+    },
+    {
+     "id": "next",
+     "text": "다음 단계"
+    }
+   ],
+   "keys": []
+  },
+  {
+   "href": "/ds",
+   "title": "소개",
+   "desc": "",
+   "heads": [
+    {
+     "id": "about",
+     "text": "이 시스템은"
+    },
+    {
+     "id": "principles",
+     "text": "원칙"
+    },
+    {
+     "id": "doors",
+     "text": "OPK 의 문"
+    },
+    {
+     "id": "contents",
+     "text": "구성"
+    },
+    {
+     "id": "how-to-read",
+     "text": "문서 읽는 법"
+    }
+   ],
+   "keys": []
+  }
+ ],
+ "tokens": [
+  {
+   "name": "color-palette-green-100",
+   "value": "#f1f8ea",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-green-200",
+   "value": "#e2f1d4",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-green-300",
+   "value": "#c5e3a8",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-green-400",
+   "value": "#9fd06e",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-green-500",
+   "value": "#84c447",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-green-600",
+   "value": "#6eb92b",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-green-700",
+   "value": "#5fa324",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-green-800",
+   "value": "#4a8a1a",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-green-900",
+   "value": "#437d17",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-green-1000",
+   "value": "#2c520f",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-gray-00",
+   "value": "#fff",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-gray-100",
+   "value": "#f7f8f9",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-gray-200",
+   "value": "#f3f4f5",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-gray-300",
+   "value": "#eeeff1",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-gray-400",
+   "value": "#dcdee3",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-gray-500",
+   "value": "#d1d3d8",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-gray-600",
+   "value": "#b0b3ba",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-gray-650",
+   "value": "#6b7079",
+   "note": "OPK 추가: 작은 글 대비 4.9:1",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-gray-700",
+   "value": "#868b94",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-gray-800",
+   "value": "#555d6d",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-gray-900",
+   "value": "#2a3038",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-gray-1000",
+   "value": "#111",
+   "note": "OPK 잉크 (SEED #1a1c20 보다 진함)",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-red-100",
+   "value": "#fdf0f0",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-red-300",
+   "value": "#f6b9b9",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-palette-red-700",
+   "value": "#d6312f",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "font-size-t1",
+   "value": ".6875rem",
+   "note": "11",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-size-t2",
+   "value": ".75rem",
+   "note": "12",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-size-t3",
+   "value": ".8125rem",
+   "note": "13",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-size-t4",
+   "value": ".875rem",
+   "note": "14",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-size-t5",
+   "value": "1rem",
+   "note": "16",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-size-t6",
+   "value": "1.125rem",
+   "note": "18",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-size-t7",
+   "value": "1.25rem",
+   "note": "20",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-size-t8",
+   "value": "1.375rem",
+   "note": "22",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-size-t9",
+   "value": "1.5rem",
+   "note": "24",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-size-t10",
+   "value": "1.625rem",
+   "note": "26",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-size-t11",
+   "value": "1.75rem",
+   "note": "28",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-size-t12",
+   "value": "2rem",
+   "note": "32",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-size-t13",
+   "value": "2.5rem",
+   "note": "40",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-size-t14",
+   "value": "3rem",
+   "note": "48",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-weight-regular",
+   "value": "400",
+   "note": "",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-weight-medium",
+   "value": "500",
+   "note": "",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-weight-semibold",
+   "value": "600",
+   "note": "OPK 추가: 라벨 / 버튼",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "font-weight-bold",
+   "value": "700",
+   "note": "",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "dimension-x0_5",
+   "value": "2px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x1",
+   "value": "4px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x1_5",
+   "value": "6px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x2",
+   "value": "8px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x2_5",
+   "value": "10px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x3",
+   "value": "12px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x3_5",
+   "value": "14px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x4",
+   "value": "16px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x5",
+   "value": "20px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x6",
+   "value": "24px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x7",
+   "value": "28px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x8",
+   "value": "32px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x10",
+   "value": "40px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x11",
+   "value": "44px",
+   "note": "OPK 추가: 누르는 곳 최소",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x12",
+   "value": "48px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x14",
+   "value": "56px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x16",
+   "value": "64px",
+   "note": "",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "dimension-x18",
+   "value": "72px",
+   "note": "OPK 추가: 폰 구간 여백",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "radius-none",
+   "value": "0px",
+   "note": "카드, 버튼, 칩, 입력칸, 사진 — 모든 네모",
+   "href": "/ds/foundations/shape"
+  },
+  {
+   "name": "radius-full",
+   "value": "9999px",
+   "note": "원만 — 라디오, 상태 점",
+   "href": "/ds/foundations/shape"
+  },
+  {
+   "name": "color-fg-neutral",
+   "value": "#111",
+   "note": "제목 / 강조",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-fg-neutral-muted",
+   "value": "#2a3038",
+   "note": "본문",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-fg-neutral-subtle",
+   "value": "#555d6d",
+   "note": "보조 / 설명",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-fg-neutral-faint",
+   "value": "#6b7079",
+   "note": "캡션 / 라벨",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-fg-placeholder",
+   "value": "#6b7079",
+   "note": "11-24 시각 QA V03: 흰 바탕 4.98:1 (gray-600 은 2.10)",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-fg-disabled",
+   "value": "#d1d3d8",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-fg-inverted",
+   "value": "#fff",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-fg-brand",
+   "value": "#437d17",
+   "note": "흰 바탕 위 초록 글자 5.0:1 (600 은 2.4:1)",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-fg-on-brand",
+   "value": "#111",
+   "note": "초록 바탕 위 글자 = 검정 7.8:1 (흰 글씨 2.4:1 ✗)",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-fg-critical",
+   "value": "#d6312f",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-bg-layer",
+   "value": "#fff",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-bg-neutral-weak",
+   "value": "#f3f4f5",
+   "note": "회색 칸",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-bg-neutral-solid",
+   "value": "#111",
+   "note": "검정 버튼",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-bg-footer",
+   "value": "#0b0b0b",
+   "note": "푸터 띠 — 검정 구간(#111)보다 한 단계 깊게(T23)",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-bg-brand-solid",
+   "value": "#6eb92b",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-bg-brand-solid-pressed",
+   "value": "#5fa324",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-bg-brand-weak",
+   "value": "#f1f8ea",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-bg-critical-weak",
+   "value": "#fdf0f0",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-stroke-neutral-weak",
+   "value": "#dcdee3",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-stroke-control",
+   "value": "#868b94",
+   "note": "11-27 누르는 칸의 경계(칩, 칩 탭, 파일 첨부 칸, 계산기 밑줄) — 흰 바탕 위 3.42:1, 입력칸 선과 같음(T33)",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-stroke-field",
+   "value": "#868b94",
+   "note": "11-24 시각 QA V02: 입력칸 / 체크박스 경계 3.42:1 (구분선 gray-400 은 1.35)",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-stroke-neutral-strong",
+   "value": "#111",
+   "note": "묶음 위 진한 선",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-stroke-brand",
+   "value": "#5fa324",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "color-stroke-critical",
+   "value": "#d6312f",
+   "note": "",
+   "href": "/ds/foundations/color"
+  },
+  {
+   "name": "text-label",
+   "value": ".75rem",
+   "note": "12 영문 라벨 / 번호",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "text-caption",
+   "value": ".8125rem",
+   "note": "13 캡션 / 출처 / 구간 설명",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "text-sub",
+   "value": ".875rem",
+   "note": "14 카드 설명 / 표 값 / 버튼",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "text-body",
+   "value": "1rem",
+   "note": "16 본문 / 머리 설명",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "text-card-title",
+   "value": "1.125rem",
+   "note": "18 카드 제목",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "text-group-title",
+   "value": "1.25rem",
+   "note": "20 묶음 제목(폼 / 방침)",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "text-section-title",
+   "value": "1.625rem",
+   "note": "26 구간 제목",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "text-number",
+   "value": "2.5rem",
+   "note": "40 큰 숫자",
+   "href": "/ds/foundations/typography"
+  },
+  {
+   "name": "space-label-title",
+   "value": "8px",
+   "note": "8 라벨 → 제목",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "space-title-desc",
+   "value": "12px",
+   "note": "12 제목 → 설명",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "space-cell",
+   "value": "14px",
+   "note": "14 격자 칸 안쪽",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "space-gutter",
+   "value": "20px",
+   "note": "20 폰 좌우",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "space-head-content",
+   "value": "40px",
+   "note": "40 구간 제목 → 내용",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "space-section",
+   "value": "72px",
+   "note": "72 폰 구간 위아래",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "size-tap",
+   "value": "44px",
+   "note": "44 누르는 곳 최소",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "size-control",
+   "value": "44px",
+   "note": "44 칩",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "size-button",
+   "value": "46px",
+   "note": "두 칸 버튼 [글 | →]",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "size-field",
+   "value": "56px",
+   "note": "56 입력칸",
+   "href": "/ds/foundations/spacing"
+  },
+  {
+   "name": "radius",
+   "value": "0px",
+   "note": "부품 기본 모서리(= none)",
+   "href": "/ds/foundations/shape"
+  }
+ ]
+}

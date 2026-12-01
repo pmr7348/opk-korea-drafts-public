@@ -1,0 +1,182 @@
+import Link from "next/link";
+import DoorSketch from "./DoorSketch";
+import SubHero from "@/components/c/SubHero";
+import { thumb } from "@/components/site/thumb";
+import Btn from "@/components/r/Btn";
+
+/**
+ * 서브페이지 블록 — 천만문화재단 「천만장학금」(chunman.or.kr/scholarship) 구성 참고:
+ *  SubPhoto 화면 끝까지 넓은 사진 · SubStats 큰 숫자 줄 · SubSplit 왼쪽 고정 제목 + 오른쪽 회색 정보 상자
+ *  SubCards 사진 카드 줄 · SubBand 마지막 색 띠
+ * 머리는 SubHead. 모두 .sub 안에서 쓴다.
+ * 10-28: 홈 디자인 언어로 다시 — 버튼은 Btn, 마지막 띠는 홈 「오시는 길」처럼 어두운 사진 위 넓은 흰 상자, 모양은 r-base.css
+ */
+
+/** word가 있으면 홈 첫 화면처럼 사진 위 흰 띠에 큰 영문이 뚫려 있고 스크롤하면 띠가 빠진다 (SubHero) */
+export function SubPhoto({ src, alt = "", word }: { src: string; alt?: string; word?: string }) {
+  if (word) return <SubHero src={src} alt={alt} word={word} note={src.includes("/generated/") ? "AI 연출 이미지" : undefined} />;
+  const portrait = /\/doors\/(pivot|swing)-\d\.jpg$/.test(src);
+  return (
+    <figure className={`sbx-photo${portrait ? " sbx-photo-portrait" : ""}`}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={src} alt={alt} />
+      {src.includes("/generated/") && <figcaption className="sbx-image-note">AI 연출 이미지</figcaption>}
+    </figure>
+  );
+}
+
+export function SubStats({ title, note, link, items }: { title: string; note?: string; link?: { href: string; label: string }; items: { label: string; value: string; unit?: string; sub?: string }[] }) {
+  return (
+    <section className="sbx-stats">
+      <div className="sbx-head">
+        <div>
+          <h2>{title}</h2>
+          {note && <p className="sbx-note">{note}</p>}
+        </div>
+        {link && (
+          <Btn href={link.href}>{link.label}</Btn>
+        )}
+      </div>
+      <ul>
+        {items.map((it) => (
+          <li key={it.label}>
+            <p className="l">{it.label}</p>
+            <p className={`v${/[가-힣]/.test(it.value) ? " v-text" : ""}`}>
+              {it.value}
+              {it.unit && <small>{it.unit}</small>}
+            </p>
+            {it.sub && <p className="s">{it.sub}</p>}
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+export function SubSplit({ title, img, children }: { title: React.ReactNode; img?: string; children: React.ReactNode }) {
+  return (
+    <section className="sbx-split">
+      <div className="sbx-split-l">
+        <h2>{title}</h2>
+        {img && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={img} alt="" />
+        )}
+      </div>
+      <div className="sbx-split-r">{children}</div>
+    </section>
+  );
+}
+
+/**
+ * 정보 상자 — v2: Mars 「La méthode」처럼 1px 줄로 열고 닫는 목록(details). 제목 + 문단은 닫힌 채로,
+ * 제목 + 열쇠말 · 설명 줄(rows, 주소 · 사양 같은 정보)은 처음부터 열어 둔다.
+ */
+export function SubBox({ title, rows, children }: { title: string; rows?: { k: string; v: React.ReactNode }[]; children?: React.ReactNode }) {
+  return (
+    <details className="sbx-box" open={!!rows}>
+      <summary>
+        <h3>{title}</h3>
+        <svg viewBox="0 0 32 18" aria-hidden="true">
+          <path d="M1 1l15 15L31 1" />
+        </svg>
+      </summary>
+      {children && <div className="sbx-box-body">{children}</div>}
+      {rows && (
+        <dl>
+          {rows.map((r) => (
+            <div key={r.k}>
+              <dt>{r.k}</dt>
+              <dd>{r.v}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+    </details>
+  );
+}
+
+export function SubCards({ title, link, items }: { title: string; link?: { href: string; label: string }; items: { img: string; title: string; sub?: string; href?: string; badge?: string; sketch?: string }[] }) {
+  return (
+    <section className="sbx-cards">
+      <div className="sbx-head">
+        <h2>{title}</h2>
+        {link && (
+          <Btn href={link.href}>{link.label}</Btn>
+        )}
+      </div>
+      <ul>
+        {items.map((it) => {
+          const body = (
+            <>
+              <figure className={it.sketch ? "door-sketch-card" : undefined}>
+                {it.sketch ? <DoorSketch method={it.sketch} /> : (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={thumb(it.img)} alt="" loading="lazy" decoding="async" />
+                )}
+                {it.badge && <span className="sbx-badge">{it.badge}</span>}
+                {!it.sketch && it.img.includes("/generated/") && <figcaption className="sbx-image-note">AI 연출 이미지</figcaption>}
+              </figure>
+              <h3>{it.title}</h3>
+              {it.sub && <p>{it.sub}</p>}
+            </>
+          );
+          return <li key={it.title}>{it.href ? <Link href={it.href}>{body}</Link> : body}</li>;
+        })}
+      </ul>
+    </section>
+  );
+}
+
+/** 페이지 끝 — v2: Mars 「Nos réalisations」 카드처럼 1px 상자 한 줄, 왼쪽 사진 · 오른쪽 큰 제목 · 버튼. 아래 검정 줄은 쇼룸으로 */
+export function SubBand({ title, desc, img, cta }: { title: string; desc: string; img?: string; cta: { href: string; label: string }[] }) {
+  return (
+    <section className="mbd">
+      <div className="mbd-row">
+        <figure className="mbd-img">
+          {img && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={thumb(img)} alt="" loading="lazy" />
+          )}
+        </figure>
+        <div className="mbd-txt">
+          <p className="mh-tag">VISIT OPK</p>
+          <h2>{title}</h2>
+          <p className="mbd-desc">{desc}</p>
+          <div className="mbd-acts">
+          {cta.map((c, i) => (
+            <Btn key={c.href} href={c.href} look={i === 0 ? "fill" : "line"}>
+              {c.label}
+            </Btn>
+          ))}
+          </div>
+        </div>
+      </div>
+      <Link href="/showroom" className="mh-all">
+        파주 쇼룸 안내
+      </Link>
+    </section>
+  );
+}
+
+/** 같은 묶음의 다른 페이지로 — 페이지 끝 이전 · 다음 */
+export function SubPager({ prev, next }: { prev?: { href: string; label: string }; next?: { href: string; label: string } }) {
+  return (
+    <nav className="sbx-pager" aria-label="브랜드 다른 페이지">
+      {prev ? (
+        <Link href={prev.href}>
+          <span>이전</span>
+          {prev.label}
+        </Link>
+      ) : (
+        <i />
+      )}
+      {next && (
+        <Link href={next.href} className="next">
+          <span>다음</span>
+          {next.label}
+        </Link>
+      )}
+    </nav>
+  );
+}

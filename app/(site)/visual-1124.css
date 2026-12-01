@@ -1,0 +1,710 @@
+/**
+ * 11-24 UI 시각 디테일 QA 고침 — 기준: ui-visual-detail 스킬(rules.md) · ui-visual-reviewer 6묶음 보고
+ * 기록: _workspace/qa-2026-11-24-visual/findings.md (V01~V27). 토큰만 쓰고, 이식 부품(ent-port-1123.css)의 높은 우선순위는 같은 무게로 덮음
+ * 이 파일은 사이트 CSS 중 맨 마지막에 불러온다.
+ */
+
+/* ── V05 자주 묻는 질문 — v3 바깥 여백 안으로 (목록 · 머리 모두) ── */
+html body .sub .px-sec :is(.mg-faq > div, .srx-faq):not(#v1) { margin-left: var(--gm); margin-right: var(--gm); }
+
+/* ── V06 OPK 소식 — 검색 · 카드 목록을 v3 컨테이너(4칸 격자) 안으로, 검색칸 밑줄 하나 ── */
+html body .nw-page .enw { margin-left: var(--gm); margin-right: var(--gm); }
+html body .nw-page .enw-list { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--opk-dimension-x10) var(--gp); }
+html body .nw-page .enw-search input { border: 0; outline: 0; background: none; box-shadow: none; }
+@media (max-width: 1100px) { html body .nw-page .enw-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { html body .nw-page .enw-list { grid-template-columns: 1fr; } }
+
+/* ── V07 쇼룸 사진 위 「연출 이미지」 배지 — 사진 이름표(왼쪽 아래)와 겹치지 않게 오른쪽 위로 ── */
+html body .srx-page :is(.srx-day-pics, .vfv-pics) .sbx-image-note:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9) { left: auto !important; bottom: auto !important; right: 12px !important; top: 12px !important; }
+
+/* ── V09 파트너 검정 구간 보조 글 — 흰 70% (9.52:1) ── */
+html body .pp-flow-sec :is(.pp-k) + :is(h1, h2, h3) + p:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9) { color: rgba(255, 255, 255, .7) !important; }
+html body .pp-flow-sec :is(.pp-flow small, .pp-flow li > div span, .pp-flow-note span):not(#v1) { color: rgba(255, 255, 255, .7) !important; }
+
+/* ── V10 큰 숫자 칸 넘침 — 상한을 칸 폭에 맞춤 ── */
+html body .sub .sg-stats .sg-stat-v:not(.t) { font-size: clamp(36px, 3.6vw, 60px); }
+@media (max-width: 900px) { html body .sub .sg-stats .sg-stat-v:not(.t) { font-size: clamp(28px, 8vw, 36px); } }
+
+/* ── V11 개인정보처리방침 소제목 — 페이지 제목보다 작게 ── */
+html body .sbx-prose h2 { font-size: var(--opk-text-group-title); line-height: 1.4; }
+html body .sbx-prose :is(p, li) { line-height: 1.7; }
+
+/* ── V13 크기와 가격 — 모바일 기간 줄 글 끊김 · 크기 그림 치수 글자 ── */
+@media (max-width: 900px) {
+  .fv-time li span { white-space: nowrap; }
+  .fv-time li.fv-done span { display: none; }
+  .fv-time li:nth-last-child(2) { padding-right: var(--opk-dimension-x6); }
+}
+.fv-dim text, .fv-min-t { fill: var(--opk-color-fg-neutral); paint-order: stroke; stroke: rgba(255, 255, 255, .85); stroke-width: 3px; }
+@media (max-width: 900px) { .fv-dim text { font-size: 15px; } .fv-min-t { font-size: 14px; } .fv-cap { font-size: 13px; } }
+
+/* ── V14 신청서 — 「내 신청」 필수 표시(안 함 = 빈 네모, 함 = 초록 체크), 고른 카드 표시 ── */
+.ct-req li:not(.ok) svg { visibility: hidden; }
+.ct-req li { position: relative; }
+.ct-req li:not(.ok)::before { content: ""; position: absolute; left: 1px; top: 50%; width: 12px; height: 12px; margin-top: -6px; box-shadow: inset 0 0 0 1px var(--opk-color-stroke-field); }
+.ct-req li.ok svg { stroke: var(--opk-color-palette-green-800); }
+html body :is(.ct-way, .ct-type).on:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9) { outline: 2px solid var(--opk-color-stroke-neutral-strong); outline-offset: -2px; background: var(--opk-color-bg-brand-weak); }
+.ct-tick { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-field); }
+.ct-other { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-field); }
+/* 단계 머리 설명 — 제목 · 칸과 같은 시작선 */
+.ct-step-h small { grid-column: 1 / -1; }
+/* 체크박스 경계 (SEED) */
+.opk-form .seed-checkbox__root:not([data-checked]) .seed-checkmark__root, .opk-form .seed-checkmark__root:not([data-checked]) { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-field); }
+
+/* ── V15 3D 장면 위 글자 — PC 에도 글 뒤 흰 그라데이션(왼쪽 아래) ── */
+@media (min-width: 701px) {
+  .x3d-stage::after { content: ""; position: absolute; left: 0; bottom: 0; width: min(780px, 62%); height: 58%; z-index: 1; pointer-events: none; background: radial-gradient(120% 100% at 0% 100%, rgba(255, 255, 255, .92) 0%, rgba(255, 255, 255, .78) 45%, rgba(255, 255, 255, 0) 100%); }
+  .x3d-copy, .x3d-prog { z-index: 2; left: var(--gm); }
+  .x3d-note { z-index: 2; padding: 4px 8px; background: rgba(255, 255, 255, .85); color: var(--opk-color-fg-neutral-subtle); }
+}
+
+/* ── V16 홈 — 「오픈 준비 중」 · 상담 구간 보조 글 대비 ── */
+html body .hg-stat:last-child small { color: var(--opk-color-fg-brand); }
+html body .hg-stock-bot span { color: var(--opk-color-fg-neutral-subtle); }
+
+/* ── V17 모바일 파트너 유형 카드 — 좁은 폰은 한 칸 ── */
+@media (max-width: 480px) {
+  html body .sub .ep-list { grid-template-columns: 1fr; }
+  html body .sub .ep-list > li, html body .sub .ep-list > li:nth-child(even) { border-left: 0; }
+  html body .sub .ep-list a, html body .sub .ep-list > li:nth-child(even) a, html body .sub .ep-list > li:first-child a { padding: var(--opk-dimension-x5) 0 var(--opk-dimension-x6); }
+  html body .sub .ep-list figure { aspect-ratio: 16 / 9; }
+}
+
+/* ── V18 시스템 — 모바일 조합 표: 옆으로 밀 수 있다는 표시(오른쪽 흐림 + 안내), 3D 그림 안내 겹침 ── */
+@media (max-width: 900px) {
+  .sy-ct-wrap { position: relative; -webkit-mask-image: linear-gradient(to right, #000 82%, rgba(0, 0, 0, .25)); mask-image: linear-gradient(to right, #000 82%, rgba(0, 0, 0, .25)); }
+  .sy-combo::after { content: "표를 옆으로 밀면 하중, 폭, 높이가 나옵니다 →"; display: block; margin-top: var(--opk-dimension-x2); font-size: var(--opk-text-caption); color: var(--opk-color-fg-neutral-faint); }
+  .sy-3d-hint { display: none !important; }
+  .sy-legend > * { white-space: nowrap; }
+}
+
+/* ── V19 OPK 마스터 「주문 하나가 지나는 길」 — 단계 목록과 제목 표가 겹치지 않게 ── */
+html body .mf-road .mf-road-list { display: none; }
+@media (max-width: 900px) {
+  html body .mf-road .mf-road-dev { left: auto; right: 16px; top: calc(var(--hh, 56px) + 96px); bottom: auto; transform: scale(.62); transform-origin: top right; }
+  html body .mf-road .mf-road-cap { bottom: 200px !important; }
+}
+
+/* ── V20 줄 첫 카드만 왼쪽 여백 0 → 모든 칸 같은 안쪽 여백(같은 폭 · 같은 사진 높이 · 같은 제목 줄) ── */
+@media (min-width: 901px) {
+  html body .mg-steps li:first-child, html body .cp-cols > li:first-child, html body .dd-tiles > li:first-child,
+  html body .bp-after-list > li:first-child, html body .ep-list > li:first-child a, html body .lb-roles > li:first-child button { padding-left: var(--gp); }
+  html body .bc-list > li:nth-child(4n + 1), html body .bc-list > li:nth-child(4n),
+  html body .srx-doors > li:nth-child(4n + 1), html body .srx-doors > li:nth-child(4n) { padding: 0 var(--gp); }
+  html body .cp-cols > li { padding-right: var(--gp); }
+}
+
+/* ── V22 구간 머리 설명 — 40px 제목 옆에서도 읽히게 한 단계 키우고 진하게 ── */
+html body .sub .sg-sec-head .sg-sec-note { font-size: var(--opk-text-body); line-height: 1.65; color: var(--opk-color-fg-neutral-subtle); }
+@media (max-width: 900px) { html body .sub .sg-sec-head .sg-sec-note { font-size: var(--opk-text-sub); } }
+
+/* ── V23 단계 목록 — 지금이 아닌 단계도 읽히게(투명도 .38/.45 → .62) ── */
+.srx-day-list > li { opacity: .62; }
+.vfv-list li { opacity: .62; }
+
+/* ── V24 「(AI) 연출 이미지」 배지 — 바탕 .42 → .62 (밝은 사진 위 약 6.9:1) ── */
+html body .sg-note { background: rgba(15, 16, 15, .62); }
+
+/* ── V25 자료실 — 담기 체크칸 · 검색칸 경계 ── */
+.lb-check { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-field); }
+.lb-search { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-field); }
+
+/* ── V26 휴대폰 틀 그림자 약하게 ── */
+.ca-phone { box-shadow: 0 8px 24px rgba(21, 23, 21, .08); }
+
+/* ── V27 쇼룸 — 재료 이름 줄바꿈 · 유리 칸 ── */
+@media (min-width: 901px) { .srx-frame { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.srx-frame span, .srx-glass span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 900px) { .srx-glass { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ── 11-24 문 사진 3D 열림 영상(CardMotion) — 문 사진이 있는 모든 카드(디자인 · 방식 · 공간마다 · 비교) 같은 동작
+ *    올리면 사진 위로 그 방식의 3D 영상, 배지는 「3D 연출 / ○○ 여는 모습」 ── */
+:is(figure, .cm-host):has(> .cm-video) { position: relative; }
+:is(figure, .cm-host) > .cm-video { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: cover; background: var(--opk-color-bg-neutral-weak); opacity: 0; transition: opacity .4s ease; pointer-events: none; }
+.is-motion > .cm-video { opacity: 1; }
+:is(figure, .cm-host) > .cm-note { position: absolute; z-index: 3; right: 12px; bottom: 10px; opacity: 0; transition: opacity .3s ease; pointer-events: none; }
+.is-motion > .cm-note { opacity: 1; }
+:is(figure, .cm-host) > :is(figcaption.sg-note, .cb-note) { transition: opacity .3s ease; }
+.is-motion > :is(figcaption.sg-note, .cb-note) { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .cm-video, .cm-note { display: none; } }
+.cm-note { white-space: nowrap; }
+@media (max-width: 600px) { .cm-note-m { display: none; } }
+.gsp-doors .cm-note-m { display: none; }
+
+/* ── 11-24 문 고르기 「○○ 문 고르는 법 보기」 — 격자 밖(x=0) → v3 바깥 여백 안으로 ── */
+html body .da .da-guide { margin-left: var(--gm); margin-right: var(--gm); }
+
+/* ── 11-24 문 사진 아침 / 저녁(DayEve) — 저녁 사진을 낮 사진 위에 겹쳐 서서히 보임 · 토글은 SEED ChipTabs ── */
+.da-bar-r { display: flex; align-items: center; gap: var(--opk-dimension-x4); }
+figure:has(> .de-eve) { position: relative; }
+figure > img.de-eve { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .6s ease, transform 1.2s cubic-bezier(.2, .7, .2, 1); }
+figure > img.de-eve.on { opacity: 1; }
+@starting-style { figure > img.de-eve.on { opacity: 0; } }
+a:hover figure > img.de-eve { transform: scale(1.05); }
+.gsp-bar { display: flex; align-items: center; justify-content: space-between; gap: var(--opk-dimension-x4); margin: 0 var(--gm) var(--opk-dimension-x6); }
+html body .gsp-bar .gsp-tabs { margin: 0; min-width: 0; }
+.gsp-bar .de-toggle { flex: none; }
+@media (max-width: 600px) {
+  .gsp-bar { flex-direction: column; align-items: stretch; gap: var(--opk-dimension-x3); }
+  .gsp-bar .de-toggle { order: -1; align-self: flex-end; }
+  .da-bar-r { gap: var(--opk-dimension-x3); }
+}
+@media (prefers-reduced-motion: reduce) { figure > img.de-eve { transition: none; } }
+
+/* ── 11-24 PC 펼침 메뉴 — 배경 띠를 가장 긴 열(--drop-rows, GHeader)에 맞춤: 줄 40px + 위아래 여백 ── */
+/* 11-25 → 아래 「GNB 한 가지 펼침」 으로 바뀜(--drop-h 를 GHeader 가 실제로 잼) */
+
+/* ── 11-24 시스템 탭 줄 — 「01」이 격자선에 붙던 것 → 칸 안쪽 여백(--gp)만큼 들임(다른 카드 시작선과 같게) ── */
+html body .sy-page .sy-nav ol { padding-left: var(--opk-dimension-x6) !important; padding-right: var(--opk-dimension-x6) !important; }
+html body :is(.gsp-bar, .da-bar-r) > .de-toggle { margin: 0; }
+/* 구간 머리 오른쪽 — 아침 / 저녁 토글 + 버튼 나란히 */
+.sg-sec-link:has(.de-toggle) { display: flex; align-items: center; gap: var(--opk-dimension-x4); }
+@media (min-width: 901px) { html body .sg-sec-head .sg-sec-link:has(.de-toggle) { grid-column: 3 / 5; justify-self: end; } }
+@media (max-width: 900px) { html body .sg-sec-head .sg-sec-link:has(.de-toggle) { flex-wrap: wrap; } }
+html body .de-toggle .seed-chip-tabs__list { flex-wrap: nowrap; }
+html body .sg-sec-link > .de-toggle { margin: 0; }
+
+/* ── 11-24 제목 단계 — 이식 CSS 40px 통일을 이식 페이지로만 좁힌 뒤, 홈 구간 제목도 서브 구간 제목(sg-sec-head h2)과 같은 크기 ── */
+@media (min-width: 901px) { html body .hg :is(.g-h2-s, .hg-stock-top h2) { font-size: clamp(var(--opk-font-size-t10), 2.3vw, 42px); } }
+
+/* ── 11-24 자주 묻는 질문 — 올리면 질문 글 초록(원래 의도 method-1123.css). 이식 CSS(ent-port-1123.css 72행 !important)가 덮던 것 되돌림 ── */
+html body :is(.srx-faq, .pp-faq, .cfq-list, .mg-faq > div, .mg-faq-list):not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8) > details > summary:hover { color: var(--opk-color-fg-brand) !important; }
+/* ── 11-24 체크박스 오류 — SEED 는 data-invalid 만 붙이고 모양이 없음 → 빨간 경계(필수 동의를 안 했을 때) — custom-registry T17 ── */
+html body .opk-form .seed-checkbox__root .seed-checkmark__root[data-invalid]:not([data-checked]) { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-critical); }
+/* ── 11-24 비교함 — 글 크기를 단계 값으로(17, 15px → 14px), 글 옆 담기 버튼 높이 36 → 44px(누르는 영역) — custom-registry T18 ── */
+html body .ctray:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9) :is(.ctray-n, .ctray-go) { font-size: var(--opk-text-sub) !important; }
+html body .ctg.inline:not(#_):not(#__) { height: var(--opk-size-tap) !important; }
+
+/* ── 11-24 따라오는(sticky) 요소 일관 규칙(사용자 지적: 쇼룸 「1시간」 진행 막대) ──
+   띠 막대: 화면 끝까지 흰 띠 + 아래 1px 선(그림자 방식이라 가로 스크롤 안 생김), 헤더 바로 아래, 헤더가 숨으면 맨 위
+   옆 칸(제목 / 사진 / 요약 상자): 헤더 아래 24px, 헤더가 숨으면 24px — 쪽마다 40 / 96 / 120 / 186px 로 제각각이던 것 */
+html body .srx-bar:not(#a1):not(#a2) { z-index: 20; top: var(--hh, 64px); box-shadow: 0 0 0 100vmax var(--opk-color-bg-layer), 0 1px 0 100vmax var(--opk-color-stroke-neutral-weak); clip-path: inset(-4px -100vmax -1px -100vmax); transition: top .35s; }
+html:has(.gh.hide) body .srx-bar:not(#a1):not(#a2) { top: 0; }
+html body :is(.sg-split-l, .es-ph, .fc-plan, .ct-side, .vfv-pics):not(#a1):not(#a2) { top: calc(var(--hh, 64px) + 24px) !important; transition: top .35s; }
+html:has(.gh.hide) body :is(.sg-split-l, .es-ph, .fc-plan, .ct-side, .vfv-pics):not(#a1):not(#a2) { top: 24px !important; }
+@media (min-width: 901px) {
+  /* 진행 막대(69px) 아래 사진 — 막대 아래 24px */
+  html body .srx-day-pics:not(#a1):not(#a2) { top: calc(var(--hh, 64px) + 69px + 24px) !important; transition: top .35s; }
+  html:has(.gh.hide) body .srx-day-pics:not(#a1):not(#a2) { top: calc(69px + 24px) !important; }
+}
+@media (max-width: 900px) {
+  html body .srx-day-pics:not(#a1):not(#a2) { transition: top .35s; }
+  html:has(.gh.hide) body .srx-day-pics:not(#a1):not(#a2) { top: 88px !important; }
+}
+
+/* ── 11-25 GNB 한 가지 펼침 — 어느 갈래에 올려도 같은 패널, 칸마다 「대표 링크(굵게 + →) → 목록」 같은 틀.
+   도어 칸만 묶음 제목(초록), 쇼룸 칸 끝에 쇼룸 카드. 띠 높이 = 가장 긴 칸(--drop-h) + 위 28 + 아래 40 ── */
+@media (min-width: 901px) {
+  html body .gh.drop::before { height: calc(var(--drop-h, 320px) + 28px + var(--opk-dimension-x10)); }
+  html body .gh .gh-sub, html body .gh .gh-col:first-child .gh-sub { display: block; right: var(--gp); grid-template-columns: none; }
+  html body .gh .gh-sub .gh-mega-all { display: flex; justify-content: space-between; margin-bottom: var(--opk-dimension-x5); font-size: var(--opk-text-body); color: var(--opk-color-fg-neutral); }
+  html body .gh .gh-sub .gh-mega-all em { margin-right: auto; margin-left: var(--opk-dimension-x1); }
+  html body .gh .gh-sub .gh-mega-all:hover, html body .gh .gh-sub .gh-mega-all[aria-current] { color: var(--opk-color-fg-brand); }
+  html body .gh .gh-sub-ul { list-style: none; display: grid; gap: var(--opk-dimension-x2_5); }
+  html body .gh .gh-sub :is(.gh-sub-ul, .gh-mega-ul) a { font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral-muted); }
+  html body .gh .gh-sub :is(.gh-sub-ul, .gh-mega-ul) a:hover, html body .gh .gh-sub :is(.gh-sub-ul, .gh-mega-ul) a[aria-current] { color: var(--opk-color-fg-brand); }
+  html body .gh .gh-sub .gh-mega-ul + .gh-mega-t { margin-top: var(--opk-dimension-x6); }
+  html body .gh .gh-sub .gh-mega-ul.three { grid-template-columns: repeat(3, minmax(0, max-content)); column-gap: var(--opk-dimension-x5); }
+  /* 고르기 도움 — 줄 긋은 4줄 목록 대신 2단 짧은 목록(칸 높이를 다른 칸과 비슷하게) */
+  html body .gh .gh-sub .gh-mega-help { display: grid; grid-template-columns: repeat(2, minmax(0, max-content)); gap: var(--opk-dimension-x2_5) var(--opk-dimension-x5); border: 0; }
+  html body .gh .gh-sub .gh-mega-help a { display: inline-flex; gap: var(--opk-dimension-x1); min-height: 0; border: 0; font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral-muted); }
+  html body .gh .gh-sub .gh-mega-help a:hover { color: var(--opk-color-fg-brand); }
+  html body .gh .gh-sub .gh-mega-card { margin: var(--opk-dimension-x6) 0 0; }
+}
+/* 좁은 PC(901 ~ 1279) — 칸 폭이 약 170 ~ 240px 라 2단이 줄바꿈됨: 방식 1단 / 공간 2단 / 고르기 도움 2단(화살표 뺌) / 글자 한 단계 작게 */
+@media (min-width: 901px) and (max-width: 1279px) {
+  html body .gh .gh-sub a { white-space: nowrap; }
+  html body .gh .gh-sub .gh-mega-all { white-space: normal; }
+  html body .gh .gh-sub .gh-mega-ul.two { grid-template-columns: minmax(0, 1fr); }
+  html body .gh .gh-sub .gh-mega-ul.three { grid-template-columns: repeat(2, minmax(0, max-content)); }
+  html body .gh .gh-sub :is(.gh-mega-ul, .gh-sub-ul) { gap: var(--opk-dimension-x2) var(--opk-dimension-x4); }
+  html body .gh .gh-sub :is(.gh-sub-ul, .gh-mega-ul) a { font-size: var(--opk-text-caption); }
+  /* 고르기 도움(맞는 문 찾기 / 디자인 비교 …)은 숨기지 않고 1단으로 — 비교 기능 입구라서 */
+  html body .gh .gh-sub .gh-mega-help { gap: var(--opk-dimension-x2) var(--opk-dimension-x3); }
+  html body .gh .gh-sub .gh-mega-help a { font-size: var(--opk-text-caption); }
+  html body .gh .gh-sub .gh-mega-help i { display: none; }
+}
+
+/* ── 11-25 홈 「공간마다 어울리는 문」 카드에도 비교함에 담기 — li 안쪽 여백(--gp)만큼 사진 오른쪽 위에 맞춤 ── */
+.gsp-doors li { position: relative; }
+html body .gsp-doors .has-ctg > .ctg:not(.inline):not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9) { top: 12px !important; right: calc(var(--gp) + 12px) !important; left: auto !important; }
+html body .gsp-doors .ctg:not(.inline) { width: auto; min-width: 32px; height: 32px !important; padding: 0 9px !important; gap: 0; justify-content: center; transform: none !important; transition: background .2s, color .2s, border-color .2s, padding .25s ease, gap .25s ease; }
+html body .gsp-doors .ctg:not(.inline) svg { width: 12px; height: 12px; flex: none; }
+html body .gsp-doors .ctg:not(.inline) .ctg-t { max-width: 0; overflow: hidden; white-space: nowrap; opacity: 0; transition: max-width .3s ease, opacity .2s ease; }
+html body .gsp-doors li.has-ctg:hover .ctg:not(.inline), html body .gsp-doors .ctg:not(.inline):focus-visible { padding: 0 12px 0 10px !important; gap: 5px; }
+html body .gsp-doors li.has-ctg:hover .ctg:not(.inline) .ctg-t, html body .gsp-doors .ctg:not(.inline):focus-visible .ctg-t { max-width: 120px; opacity: 1; }
+
+/* ══ 11-25 문 고르기(/doors/all) — 레퍼런스(11-10 시안) 배치를 4칸 격자로: 왼쪽 1칸 여는 방식 / 오른쪽 3칸 도구 줄 · 느낌 칩 · 카드 3칸 ══ */
+.da2 { padding: var(--opk-dimension-x10) 0 var(--opk-dimension-x16); }
+.da2-wrap { align-items: start; }
+.da2-side { grid-column: 1; position: sticky; top: calc(var(--hh, 96px) + var(--opk-dimension-x6)); padding: 0 var(--gp); transition: top .4s; }
+html:has(.gh.hide) .da2-side { top: var(--opk-dimension-x6); }
+.da2-side-t { padding-bottom: var(--opk-dimension-x3); margin-bottom: var(--opk-dimension-x2); border-bottom: 1px solid var(--opk-color-stroke-neutral-strong); font-size: var(--opk-text-sub); font-weight: var(--opk-font-weight-bold); }
+.da2-side ul { list-style: none; }
+.da2-side button { display: flex; justify-content: space-between; align-items: center; width: 100%; min-height: 40px; font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral-muted); text-align: left; transition: color .2s; }
+.da2-side button:hover:not(:disabled) { color: var(--opk-color-fg-neutral); }
+.da2-side button[aria-pressed="true"] { color: var(--opk-color-fg-brand); font-weight: var(--opk-font-weight-bold); }
+.da2-side button:disabled { color: var(--opk-color-fg-disabled, #b0b3ba); cursor: default; }
+.da2-side em { font-style: normal; font-weight: var(--opk-font-weight-regular); font-size: var(--opk-text-caption); color: var(--opk-color-fg-neutral-faint); }
+.da2-main { grid-column: 2 / 5; min-width: 0; }
+.da2-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--opk-dimension-x3) var(--opk-dimension-x6); margin: 0 var(--gp); padding-bottom: var(--opk-dimension-x4); border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+.da2-count { display: flex; align-items: center; gap: var(--opk-dimension-x4); font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral-muted); }
+.da2-count b { color: var(--opk-color-fg-neutral); }
+.da2-count .da-reset { min-height: 0; }
+.da2-tools { display: flex; align-items: center; flex-wrap: wrap; gap: var(--opk-dimension-x5); }
+html body .da2-tools > .de-toggle { margin: 0; }
+.da2-space { width: 168px; }
+.da2-sort { display: flex; align-items: center; gap: var(--opk-dimension-x3); }
+.da2-sort button { min-height: var(--opk-dimension-x8); font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral-faint); }
+.da2-sort button + button { padding-left: var(--opk-dimension-x3); border-left: 1px solid var(--opk-color-stroke-neutral-weak); }
+.da2-sort button[aria-pressed="true"] { color: var(--opk-color-fg-neutral); font-weight: var(--opk-font-weight-bold); }
+.da2-view { display: flex; gap: var(--opk-dimension-x1); }
+.da2-view button { display: grid; place-items: center; width: 32px; height: 32px; color: var(--opk-color-fg-neutral-faint); }
+.da2-view svg { width: 18px; height: 18px; fill: currentColor; }
+.da2-view button[aria-pressed="true"] { color: var(--opk-color-fg-neutral); }
+.da2-chips { display: flex; align-items: center; gap: var(--opk-dimension-x4); margin: 0 var(--gp); padding: var(--opk-dimension-x4) 0; }
+.da2-chips .da-k { flex: none; color: var(--opk-color-fg-brand); }
+.da2-chips .dl-chiptabs { min-width: 0; }
+.da2-n { margin-left: 2px; font-style: normal; font-size: var(--opk-text-label); opacity: .6; }
+html body .da2 .da-guide { margin: 0 var(--gp) var(--opk-dimension-x2); }
+.da2-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: var(--opk-dimension-x6); }
+.da2-grid.is-big { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.da2-grid > li { position: relative; }
+html body .da2-grid > li.has-ctg > .ctg:not(.inline):not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9) { top: 12px !important; right: calc(var(--gp) + 12px) !important; left: auto !important; }
+.da2-badge { position: absolute; z-index: 3; top: 12px; left: 12px; padding: 6px 8px; font-size: var(--opk-font-size-t1); line-height: 1; color: #fff; background: rgba(15, 16, 15, .62); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.da2 .da-empty { margin: var(--opk-dimension-x6) var(--gp) 0; }
+@media (max-width: 900px) {
+  .da2 { padding-top: var(--opk-dimension-x6); }
+  .da2-side, .da2-main { grid-column: 1 / -1; }
+  /* 폰: 여는 방식 = 헤더 아래 따라오는 가로 칩 줄(화면 폭 흰 띠, 헤더가 숨으면 맨 위) */
+  .da2-side { z-index: 20; top: var(--hh, 60px); display: flex; align-items: center; gap: var(--opk-dimension-x3); padding: var(--opk-dimension-x2) var(--gp); background: var(--opk-color-bg-layer); box-shadow: 0 0 0 100vmax var(--opk-color-bg-layer), 0 1px 0 100vmax var(--opk-color-stroke-neutral-weak); clip-path: inset(0 -100vmax -1px -100vmax); }
+  html:has(.gh.hide) .da2-side { top: 0; }
+  .da2-side-t { flex: none; margin: 0; padding: 0; border: 0; font-size: var(--opk-text-caption); color: var(--opk-color-fg-brand); }
+  .da2-side ul { display: flex; gap: var(--opk-dimension-x1_5); overflow-x: auto; scrollbar-width: none; }
+  .da2-side ul::-webkit-scrollbar { display: none; }
+  .da2-side li { flex: none; }
+  .da2-side button { gap: var(--opk-dimension-x1); width: auto; min-height: 36px; padding: 0 var(--opk-dimension-x3); border: 1px solid var(--opk-color-stroke-neutral-weak); border-radius: var(--opk-radius, 0); white-space: nowrap; }
+  .da2-side button[aria-pressed="true"] { border-color: var(--opk-color-fg-neutral); background: var(--opk-color-fg-neutral); color: var(--opk-color-bg-layer); }
+  .da2-side button[aria-pressed="true"] em { color: inherit; opacity: .7; }
+  .da2-main { margin-top: var(--opk-dimension-x5); }
+  .da2-bar { flex-direction: column; align-items: stretch; }
+  .da2-tools { justify-content: space-between; gap: var(--opk-dimension-x3); }
+  .da2-space { width: auto; flex: 1 1 140px; }
+  .da2-view { display: none; }
+  .da2-chips { flex-direction: column; align-items: stretch; gap: var(--opk-dimension-x2); }
+  .da2-chips .seed-chip-tabs__list { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .da2-grid, .da2-grid.is-big { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* 카드 폭이 좁아 방식 배지와 비교 담기가 겹침 → 배지는 숨기고 카드 아래 작은 글로 */
+  .da2-badge, .da2-k-pc { display: none; }
+}
+@media (min-width: 901px) { .da2-k-m { display: none; } }
+
+/* ── 11-25 문 고르기 폰 다듬기 — 카드 위 조작 줄 6 → 2(방식 칩 줄 + 「개수 / 아침 · 저녁 / 거르기」), 공간 · 느낌 · 정렬은 거르기 시트 ── */
+.da2-mbar, .da2-picked, .da2-ls { display: none; }
+@media (max-width: 900px) {
+  .da2-bar, .da2-chips { display: none; }
+  .da2-l { display: none; }
+  .da2-ls { display: inline; }
+  /* 방식 칩 줄: 이름표 빼고 칩만, 오른쪽 끝을 흐리게 해 더 있음을 보임 */
+  .da2-side-t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .da2-side ul { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 32px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 32px), transparent); padding-right: 24px; }
+  .da2-main { margin-top: var(--opk-dimension-x4); }
+  .da2-mbar { display: flex; align-items: center; gap: var(--opk-dimension-x3); margin: 0 var(--gp); padding-bottom: var(--opk-dimension-x3); border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+  .da2-mbar .da2-count { margin-right: auto; }
+  html body .da2-mbar > .de-toggle { margin: 0; }
+  .da2-fbtn { display: inline-flex; align-items: center; gap: var(--opk-dimension-x1_5); height: 40px; padding: 0 var(--opk-dimension-x3); border: 1px solid var(--opk-color-stroke-field, #868b94); font-size: var(--opk-text-sub); font-weight: var(--opk-font-weight-bold); color: var(--opk-color-fg-neutral); background: var(--opk-color-bg-layer); }
+  .da2-fbtn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+  .da2-fbtn em { display: grid; place-items: center; min-width: 18px; height: 18px; padding: 0 4px; font-style: normal; font-size: var(--opk-text-label); color: var(--opk-color-bg-layer); background: var(--opk-color-fg-brand); }
+  .da2-picked { display: flex; flex-wrap: wrap; gap: var(--opk-dimension-x1_5); margin: var(--opk-dimension-x3) var(--gp) 0; list-style: none; }
+  .da2-picked button { display: inline-flex; align-items: center; gap: var(--opk-dimension-x1); min-height: 32px; padding: 0 var(--opk-dimension-x2_5); font-size: var(--opk-text-caption); color: var(--opk-color-fg-neutral); background: var(--opk-color-bg-neutral-weak); }
+  .da2-picked button span { font-size: 1.2em; line-height: 1; color: var(--opk-color-fg-neutral-muted); }
+  .da2-picked .da2-picked-all { background: none; text-decoration: underline; text-underline-offset: 3px; color: var(--opk-color-fg-neutral-muted); }
+  html body .da2 .da-guide { margin-top: var(--opk-dimension-x3); }
+  .da2-grid { margin-top: var(--opk-dimension-x5); }
+}
+/* 거르기 시트 — 고르는 칸은 2단 네모 버튼(개수, 0개 막힘), 아래 「초기화 / 디자인 N개 보기」 */
+.da2-sg { margin: 0 0 var(--opk-dimension-x6); padding: 0; border: 0; }
+.da2-sg legend { margin-bottom: var(--opk-dimension-x3); font-size: var(--opk-text-sub); font-weight: var(--opk-font-weight-bold); }
+.da2-sg ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--opk-dimension-x2); list-style: none; }
+.da2-sg button { display: flex; justify-content: space-between; align-items: center; width: 100%; min-height: 44px; padding: 0 var(--opk-dimension-x3); border: 1px solid var(--opk-color-stroke-neutral-weak); font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral); background: var(--opk-color-bg-layer); text-align: left; }
+.da2-sg button em { font-style: normal; font-size: var(--opk-text-caption); color: var(--opk-color-fg-neutral-faint); }
+.da2-sg button[aria-pressed="true"] { border-color: var(--opk-color-fg-neutral); background: var(--opk-color-fg-neutral); color: var(--opk-color-bg-layer); font-weight: var(--opk-font-weight-bold); }
+.da2-sg button[aria-pressed="true"] em { color: inherit; opacity: .7; }
+.da2-sg button:disabled { color: var(--opk-color-fg-disabled, #b0b3ba); background: var(--opk-color-bg-neutral-weak); border-color: transparent; }
+.da2-sheet-foot { display: flex; gap: var(--opk-dimension-x2); }
+.da2-sheet-reset { flex: none; min-height: 52px; padding: 0 var(--opk-dimension-x5); border: 1px solid var(--opk-color-stroke-neutral-weak); font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral); background: var(--opk-color-bg-layer); }
+.da2-sheet-reset:disabled { color: var(--opk-color-fg-disabled, #b0b3ba); }
+.da2-sheet-go { flex: 1; min-height: 52px; font-size: var(--opk-text-body); font-weight: var(--opk-font-weight-bold); color: var(--opk-color-bg-layer); background: var(--opk-color-fg-neutral); }
+.da2-sheet-go:disabled { background: var(--opk-color-bg-neutral-weak); color: var(--opk-color-fg-neutral-faint); }
+html body .da2-sheet .da2-sheet-foot { flex-direction: row !important; align-items: stretch; }
+html body .da2-sheet .da2-sheet-foot > * { width: auto; margin: 0; }
+html body .da2-sheet .da2-sheet-foot > .da2-sheet-go { flex: 1; }
+
+/* ── 11-25 문 고르기 시각 맞춤 — 왼쪽 「여는 방식」 제목 줄과 오른쪽 도구 줄 높이 · 밑줄 높이 같게(60 = 44 + 16), 「느낌」 이름표 칩 가운데, 사진 위 배지 · 비교 담기 가운데선 같게 ── */
+@media (min-width: 901px) {
+  .da2 { padding-top: var(--opk-dimension-x8); }
+  .da2-side-t, .da2-bar { box-sizing: border-box; min-height: 61px; padding-bottom: var(--opk-dimension-x4); }
+  .da2-side-t { display: flex; align-items: center; margin-bottom: var(--opk-dimension-x2); }
+  .da2-bar { align-items: center; }
+  .da2-tools { min-height: 44px; }
+}
+.da2-chips { align-items: center; }
+html body .da2-chips .dl-chiptabs { margin: 0; }
+.da2-chips .da-k { display: flex; align-items: center; height: 44px; margin: 0; padding: 0; line-height: 1; }
+.da2-badge { display: inline-flex; align-items: center; height: 24px; top: 18px; padding: 0 8px; }
+
+/* ── 11-25 비교함이 떠 있는 동안 — 「맨 위로」 버튼은 비교함 위로 12px 비켜 가고, 페이지 끝(푸터)도 비교함 높이만큼 여백(마지막 카드 · 링크가 가리지 않게) ── */
+html.has-ctray .g-jump { bottom: calc(var(--ctray-h, 88px) + 12px); transition: bottom .3s ease; }
+html.has-ctray body { padding-bottom: var(--ctray-h, 88px); }
+/* 폰에서 방식 배지는 숨김(아래 11-25 배지 정렬 규칙이 덮던 것) */
+@media (max-width: 900px) { html body .da2-grid .da2-badge { display: none; } }
+
+/* ── 11-25 폰 카드 3D 열림 — 저절로 재생하지 않고 ▶ 버튼(사진 왼쪽 아래 32px, 비교 담기와 같은 유리 결)으로만. 마우스 화면엔 없음 ── */
+.cm-play-host { position: relative; }
+.cm-play { position: absolute; z-index: 4; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 0; border: 1px solid rgba(255, 255, 255, .1); background: rgba(21, 23, 21, .45); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: #fff; font-size: var(--opk-text-caption); font-weight: var(--opk-font-weight-semibold); }
+.cm-play svg { width: 10px; height: 10px; fill: currentColor; }
+.cm-play.on { background: var(--opk-color-fg-neutral); }
+.cm-play::after { content: ""; position: absolute; left: 50%; top: 50%; width: 100%; min-width: 44px; height: 44px; transform: translate(-50%, -50%); }
+@media (hover: hover) { .cm-play { display: none; } }
+
+/* ── 11-25 터치 화면: 카드 「올렸을 때」 효과(비교 버튼 펼침 · 바탕 바뀜)를 끔 — ▶(3D 열림)를 누르면 카드가 「올린 상태」로 남아 비교 버튼까지 같이 펼쳐지던 것.
+   비교 담기는 직접 눌렀을 때만(담으면 「담았어요」), ▶ 는 3D 열림만 ── */
+@media (hover: none) {
+  html body :is(.sub, .gsp-doors) li.has-ctg:hover .ctg:not(.inline):not(:focus-visible) { padding: 0 9px !important; gap: 0; }
+  html body :is(.sub, .gsp-doors) li.has-ctg:hover .ctg:not(.inline):not(:focus-visible) .ctg-t { max-width: 0; opacity: 0; }
+  html body :is(.sub, .gsp-doors) li.has-ctg:hover .ctg:not(.on):not(.inline):not(:focus-visible) { background: rgba(21, 23, 21, .35) !important; border-color: rgba(255, 255, 255, .1) !important; color: var(--opk-color-bg-layer) !important; transform: none !important; }
+}
+
+/* ══ 11-25 디자인 비교 — 「다른 점만 보기」, 사진 표시 오른쪽 아래(▶ 와 안 겹침) / 폰: 한 화면 두 칸 · 줄 이름 한 번 · 따라오는 이름 띠 ══ */
+.cb-top { flex-wrap: wrap; gap: var(--opk-dimension-x3) var(--opk-dimension-x6); }
+.cb-top-r { display: flex; align-items: center; flex-wrap: wrap; gap: var(--opk-dimension-x3) var(--opk-dimension-x6); }
+.cb-diff { display: inline-flex; align-items: center; gap: var(--opk-dimension-x2); min-height: 44px; font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral); cursor: pointer; }
+.cb-diff input { width: 18px; height: 18px; margin: 0; accent-color: var(--opk-color-fg-neutral); }
+.cb-diff em { font-style: normal; color: var(--opk-color-fg-neutral-faint); }
+html body .cb .cb-note { left: auto; right: 10px; padding: 6px 8px; font-size: var(--opk-font-size-t1); font-weight: var(--opk-font-weight-medium, 500); line-height: 1; background: rgba(15, 16, 15, .62); } /* /ds 사진 배지 규격: 검정 62% + 흰 12px, 오른쪽 아래 */
+.cb-strip { display: none; }
+@media (max-width: 900px) {
+  .cb { --cbg: 12px; --cbw: calc((100vw - 2 * var(--gm) - var(--cbg)) / 2); }
+  .cb:has(.cb-grid.n3) { --cbw: calc((100vw - 2 * var(--gm) - var(--cbg) - 36px) / 2); } /* 셋째 칸이 살짝 보이게 */
+  .cb-scroll { scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .cb-scroll::-webkit-scrollbar { display: none; }
+  html body .cb .cb-grid { grid-template-columns: repeat(var(--n), var(--cbw)); column-gap: var(--cbg); }
+  .cb-head, .cb-v { scroll-snap-align: start; }
+  /* 줄 이름: 줄 위에 한 번, 옆으로 넘겨도 제자리 */
+  html body .cb .cb-k:not(.cb-headk):not(:empty) { display: block; grid-column: 1 / -1; padding: var(--opk-dimension-x4) 0 var(--opk-dimension-x1_5); border-top: 1px solid var(--opk-color-stroke-neutral-weak); font-size: var(--opk-text-caption); color: var(--opk-color-fg-neutral-faint); }
+  .cb-k > span { position: sticky; left: 0; }
+  html body .cb .cb-v { padding: 0 0 var(--opk-dimension-x4); border-top: 0; font-size: var(--opk-text-sub); line-height: 1.5; }
+  html body .cb .cb-v[data-k]::before { display: none; }
+  html body .cb .cb-v .gv { font-size: var(--opk-text-caption); }
+  html body .cb .cb-ph { aspect-ratio: 4 / 3; }
+  html body .cb .cb-m { margin-top: var(--opk-dimension-x2_5); font-size: var(--opk-text-caption); }
+  html body .sub .cb .cb-head h3 { font-size: var(--opk-text-sub); font-weight: var(--opk-font-weight-bold); }
+  html body .cb .cb-rm { min-height: 32px; font-size: var(--opk-text-caption); }
+  html body .cb .cb-act { gap: var(--opk-dimension-x2); justify-items: stretch; border-top: 1px solid var(--opk-color-stroke-neutral-weak); padding-top: var(--opk-dimension-x4); }
+  html body .cb .cb-act > * { width: 100%; justify-content: center; }
+  /* 따라오는 이름 띠 — 머리(사진)가 위로 지나가면 헤더 아래에 나타남, 화면 폭 흰 띠 */
+  .cb-strip { display: block; position: sticky; z-index: 20; top: var(--hh, 60px); height: 52px; margin-bottom: -52px; overflow-x: hidden; pointer-events: none; background: var(--opk-color-bg-layer); box-shadow: 0 0 0 100vmax var(--opk-color-bg-layer), 0 1px 0 100vmax var(--opk-color-stroke-neutral-weak); clip-path: inset(0 -100vmax -1px -100vmax); opacity: 0; visibility: hidden; transition: opacity .2s, visibility 0s .2s, top .4s; }
+  html:has(.gh.hide) .cb-strip { top: 0; }
+  .cb-strip.on { opacity: 1; visibility: visible; transition: opacity .2s, top .4s; }
+  .cb-strip-in { display: grid; grid-template-columns: repeat(var(--n), var(--cbw)); column-gap: var(--cbg); align-items: center; height: 100%; }
+  .cb-strip p { display: flex; align-items: center; gap: var(--opk-dimension-x2); min-width: 0; margin: 0; }
+  .cb-strip img { flex: none; width: 36px; height: 36px; object-fit: cover; }
+  .cb-strip span { display: grid; min-width: 0; font-size: var(--opk-text-caption); font-weight: var(--opk-font-weight-bold); line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cb-strip small { font-size: var(--opk-text-label); font-weight: var(--opk-font-weight-regular); color: var(--opk-color-fg-neutral-faint); overflow: hidden; text-overflow: ellipsis; }
+}
+
+/* ── 11-25 맞춤 옵션 — 폰에서는 아래 시트 대신 화면 전체(사용자: 작은 화면에 맞게). 위 손잡이 없음, 머리 한 줄로 줄이고 설명 숨김, 3D 미리보기를 크게 ── */
+@media (max-width: 900px) {
+  html body .seed-bottom-sheet__content.opk-czp { top: 0 !important; height: 100dvh !important; max-height: 100dvh !important; border-radius: 0 !important; padding-bottom: env(safe-area-inset-bottom, 0px); }
+  html body .opk-czp .seed-bottom-sheet-handle__root { display: none; }
+  html body .opk-czp .seed-bottom-sheet__header { padding-top: var(--opk-dimension-x4) !important; padding-bottom: var(--opk-dimension-x3) !important; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+  html body .opk-czp .seed-bottom-sheet__description { display: none; }
+  html body .opk-czp .seed-bottom-sheet__title { font-size: var(--opk-text-body) !important; }
+  html body .opk-czp .seed-bottom-sheet__closeButton { top: var(--opk-dimension-x3) !important; }
+  html body .opk-czp .seed-bottom-sheet__body { flex: 1 1 auto; max-height: none !important; }
+  html body .opk-czp .cz-sum .dp3-stage { height: min(38vh, 360px); }
+  html body .opk-czp .cz-sum { padding-top: 0 !important; }
+}
+
+/* ── 11-25 두 칸 버튼(.btn2)이 넓어지면(폭 100% 등) 글자 칸이 남은 폭을 채우고 화살표 칸은 오른쪽 끝 — 디자인 상세 옆 칸 「상담 신청」이 왼쪽 절반만 차고 오른쪽이 빈 검정으로 남던 것. 글 길이만큼인 보통 버튼은 그대로 ── */
+html body .btn2 > .btn2-t { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; text-align: center; }
+
+/* ══════════ 11-25 버튼 일관성 — 4가지로 정리(_workspace/qa-2026-11-25-buttons, /ds 버튼 문서 「종류와 크기」)
+   A 행동 버튼: 두 칸(글 | →) 48px · 16px/600 — 주 행동 채움 1개, 나머지 선, 어두운 바탕 위 흰. 폼 마지막 제출만 56px
+   B 작은 도구 버튼: 한 칸 + 아이콘 40px · 14px/600 · 흰 바탕 1px 잉크 선(사진 위 · 3D 위 조작 포함), 누르는 영역 44px
+   C 고르는 칩: 44px · 14px/500
+   D 글 링크: 상자 없이(변경 없음)
+   옛 규칙이 :not(#a1~a8) 로 걸려 있어 여기는 :not(#b1~b9) ══════════ */
+:root { --btn-a: 48px; --btn-a-lg: 56px; --btn-b: 40px; --chip-c: 44px; }
+
+/* A */
+html body :is(.btn2, .ep-btn, .pp-btn:not(.sm), .ts-cta, .cb-cta):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { height: var(--btn-a) !important; min-height: 0 !important; font-size: 16px !important; font-weight: 600 !important; }
+html body .ct-submit .pp-btn:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { height: var(--btn-a-lg) !important; font-size: 16px !important; font-weight: 600 !important; }
+html body .srx-card-in .srx-cta:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { align-self: flex-start; margin-top: auto !important; }
+/* A 짝: 디자인 상세 「구성 바꿔 보기(채움) + 비교함에 담기(선)」 — 같은 48px, 같은 폭 */
+/* 칸이 좁아(PC 1칸) 나란히 들어가지 않으므로 PC · 폰 모두 위아래 같은 폭 */
+html body .sub .dd-custom-acts:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { display: flex; flex-direction: column; align-items: stretch; gap: var(--opk-dimension-x2); }
+html body .sub .dd-custom-acts > *:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { width: 100%; justify-content: center; }
+html body .sub .dd-custom-acts > .ctg.inline:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { height: var(--btn-a) !important; min-height: 0 !important; margin: 0 !important; padding: 0 20px !important; gap: 8px; font-size: 16px !important; font-weight: 600 !important; border: 1px solid var(--opk-color-stroke-neutral-strong) !important; background: var(--opk-color-bg-layer) !important; color: var(--opk-color-fg-neutral) !important; }
+html body .sub .dd-custom-acts > .ctg.inline.on:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { background: var(--opk-color-fg-neutral) !important; color: var(--opk-color-bg-layer) !important; }
+html body .sub .dd-custom-acts > .ctg.inline:not(.on):hover:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { background: var(--opk-color-bg-neutral-weak) !important; }
+@media (max-width: 900px) {
+  html body .sub .dd-custom-acts:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { flex-direction: column; }
+  html body .sub .dd-custom-acts > *:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { width: 100%; justify-content: center; }
+}
+
+/* B — 크기 · 글(모두) */
+html body :is(.dg-share, .czp-fixed, .sr-dr-go, .sr-dr-apps a, .sy-pdf, .sy-oc, .sy-xray-tg button, .dp3-open, .pp-btn.sm):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { height: var(--btn-b) !important; min-height: 0 !important; padding: 0 14px !important; gap: 6px; font-size: 14px !important; font-weight: 600 !important; line-height: 1 !important; border-radius: 0 !important; }
+/* B — 모양(흰 바탕 + 잉크 선). 켜짐 · 꺼짐 상태가 있는 sy-oc · sy-xray-tg · sy-pdf.off 는 원래 색 유지 */
+html body :is(.dg-share, .czp-fixed, .sr-dr-go, .sr-dr-apps a, .sy-pdf:not(.off), .dp3-open:not([aria-pressed="true"])):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { background: var(--opk-color-bg-layer) !important; color: var(--opk-color-fg-neutral) !important; border: 1px solid var(--opk-color-stroke-neutral-strong) !important; box-shadow: none !important; }
+html body :is(.dg-share, .czp-fixed, .sr-dr-go, .sr-dr-apps a, .sy-pdf:not(.off), .dp3-open:not([aria-pressed="true"])):hover:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { background: var(--opk-color-fg-neutral) !important; color: var(--opk-color-bg-layer) !important; }
+html body .dp3-open[aria-pressed="true"]:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { border: 1px solid var(--opk-color-fg-neutral) !important; }
+/* B 누르는 영역 44px(보이는 40px) */
+/* position: relative 는 흐름 안 버튼에만 — 떠 있는 버튼(공유하기 · 맞춤 옵션 · 지도 보기 · 3D 열어 보기)은 원래 absolute / fixed 유지(11-25 QA: 지도 보기가 지도 왼쪽 위로 밀려 이름표와 겹치던 것) */
+:where(.sr-dr-apps a, .sy-pdf, .sy-oc) { position: relative; }
+:is(.dg-share, .czp-fixed, .sr-dr-go, .sr-dr-apps a, .sy-pdf, .sy-oc, .dp3-open)::before { content: ""; position: absolute; inset: -2px 0; }
+
+/* C */
+html body :is(.sy-seg button, .da2-side button, .da2-sg button):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { min-height: var(--chip-c) !important; font-size: 14px !important; font-weight: 500 !important; }
+html body .sy-seg button:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { height: var(--chip-c) !important; }
+html body :is(.da2-side, .da2-sg) button[aria-pressed="true"]:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { font-weight: 600 !important; }
+/* B 이어서: 3D 보기 전환(sy-view-tg) */
+html body .sy-view-tg button:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { height: var(--btn-b) !important; padding: 0 14px !important; font-size: 14px !important; font-weight: 600 !important; }
+/* B-아이콘: 사진 위 아이콘만 있는 버튼(비교 담기 + · 3D 열림 ▶)은 36px 한 규격, 누르는 영역 44px */
+.cm-play { width: 36px; height: 36px; }
+/* A 이어서: 카드 아래 행동 줄 「이 조합으로 치수 계산」, 폼 제출 굵기 */
+html body .sy-motion-go:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { min-height: var(--btn-a) !important; padding: 0 20px !important; font-size: 16px !important; font-weight: 600 !important; }
+html body .ct-submit:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { font-weight: 600 !important; }
+html body .da2-fbtn:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { height: var(--btn-b) !important; font-size: 14px !important; font-weight: 600 !important; border-color: var(--opk-color-stroke-neutral-strong) !important; }
+
+/* ── 11-25 폰(900px 이하) A 행동 버튼은 놓인 칸 폭을 꽉 채움 — 글 길이마다 폭이 달라 들쭉날쭉하던 것(사용자). 두 개 이상이면 위아래 8px.
+   B 도구 · C 칩 · D 글 링크는 내용만큼 그대로. 예외: 따라오는 장면 위 버튼(OPK 마스터 관심 등록), 비교함, 헤더 · 푸터 · 열린 창 ── */
+@media (max-width: 900px) {
+  html body :is(.btn2, .pp-btn:not(.sm), .ep-btn, .ts-cta, .cb-cta):not(:is(.mf-hero-stage, .mf-road-cta, .ctray, .gh, .gf, [role=dialog]) *):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { display: flex !important; width: 100% !important; max-width: none !important; align-self: stretch !important; justify-self: stretch !important; }
+  /* 버튼을 품은 칸이 버튼 폭만큼 줄어 있던 곳(구간 머리 오른쪽, 구간 끝 링크 등)도 폄 */
+  html body :has(> :is(.btn2, .pp-btn:not(.sm), .ep-btn, .ts-cta, .cb-cta)):not(:is(.mf-hero-stage, .mf-road-cta, .ctray, .gh, .gf, [role=dialog]) *):not(.mf-hero-stage):not(.mf-road-cta):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { width: auto !important; max-width: none !important; justify-self: stretch !important; align-self: stretch !important; }
+  html body :has(> :is(.btn2, .pp-btn:not(.sm), .ep-btn, .ts-cta, .cb-cta) ~ :is(.btn2, .pp-btn:not(.sm), .ep-btn, .ts-cta, .cb-cta)):not(:is(.mf-hero-stage, .mf-road-cta, .ctray, .gh, .gf, [role=dialog]) *):not(.sg-band-acts):not(.ent-acts):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { display: flex !important; flex-direction: column !important; align-items: stretch !important; gap: var(--opk-dimension-x2) !important; }
+}
+/* A 어두운 바탕 위(pp-btn.light) = 흰 바탕 + 잉크 글 어디서나 — 엔터프라이즈 「샘플 박스 신청」만 초록이던 것(초록은 점 · 선에만) */
+html body .pp-btn.light:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { background: var(--opk-color-bg-layer) !important; color: var(--opk-color-fg-neutral) !important; box-shadow: none !important; }
+html body .pp-btn.light:hover:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { background: var(--opk-color-bg-neutral-weak) !important; }
+@media (max-width: 900px) { html body :is(.pp-btn:not(.sm), .ep-btn, .ts-cta, .cb-cta):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { justify-content: center !important; text-align: center; } }
+
+/* ── 11-25 「끝까지 책임」 폰 재구성 — 휴대폰 목업이 112px 로 작아 앱 화면이 안 보이던 것 ──
+   「왜 앱인가요」: 목업 가운데 크게(폭 60%, 최대 230px) → 아래 기능 목록 화면 폭 / 「세 가지」 카드: 한 줄에 하나씩(사진 속 앱 화면이 보이게) */
+@media (max-width: 900px) {
+  html body .sub .ca-why { grid-template-columns: minmax(0, 1fr); gap: var(--opk-dimension-x8); margin-top: var(--opk-dimension-x8); }
+  html body .sub .ca-why .ca-phone { justify-self: center; width: 60%; max-width: 230px; border-radius: 30px; padding: 7px; }
+  html body .sub .ca-why .ca-phone img { border-radius: 23px; }
+  html body .sub .ca-why b { font-size: var(--opk-text-card-title); }
+  html body .sub .sg-cards.sg-cards-one { grid-template-columns: minmax(0, 1fr); row-gap: var(--opk-dimension-x10); }
+  html body .sub .sg-cards.sg-cards-one > li { margin-top: 0 !important; }
+  html body .sub .sg-cards.sg-cards-one .sg-card-k { margin-top: var(--opk-dimension-x4) !important; }
+}
+@media (max-width: 900px) {
+  /* 한 줄에 하나씩이면 「혼자 남은 카드 = 사진 왼쪽 + 글 오른쪽」(qa-1123) 규칙은 풀고 다른 카드와 같게 */
+  html body .sub .sg-cards.sg-cards-one > li:last-child:nth-child(odd) > a, html body .sub .sg-cards.sg-cards-one > li:last-child:nth-child(odd):not(:has(> a)) { display: block; }
+  html body .sub .sg-cards.sg-cards-one > li:last-child:nth-child(odd) figure { grid-row: auto; }
+}
+
+/* ── 11-25 파트너 「유형별 조건 비교」 폰 — 옆으로 넘길 때 고정된 항목 칸(tbody th · 왼쪽 위 칸)이 투명해서(ent-port 49 · 56 의 background: none) 지나가는 첫 열 글자와 겹치던 것.
+   고정 칸에 흰 바탕 + 오른쪽 선, 폭 104px(줄바꿈 허용) ── */
+@media (max-width: 900px) {
+  html body .pp-cmp tbody th:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9), html body .pp-cmp thead .pp-cmp-corner:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { position: sticky !important; left: 0; z-index: 3; width: 104px !important; min-width: 104px; max-width: 104px; background: var(--opk-color-bg-layer) !important; box-shadow: inset -1px 0 0 var(--opk-color-stroke-neutral-weak) !important; white-space: normal !important; word-break: keep-all; }
+  html body .pp-cmp thead .pp-cmp-corner:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { z-index: 4; background: var(--opk-color-bg-neutral-weak) !important; }
+  html body .pp-cmp tbody th:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-right: 12px !important; font-size: 14px !important; line-height: 1.4; }
+}
+
+/* ── 11-25 파트너 「파트너가 받는 자료와 교육」 폰 — PC 바둑판 배치(a a b b / a a c d / e e f f)에 폭 조건이 없어 폰에서도 4칸이 되어 「교육」이 60px 띠로 눌리던 것.
+   폰: 배치 풀고 한 줄에 하나(사진 카드 240px 이상, 아이콘 카드는 내용만큼) ── */
+@media (max-width: 900px) {
+  html body .pp-kit:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { grid-template-columns: minmax(0, 1fr) !important; grid-template-rows: none !important; grid-template-areas: none !important; gap: var(--opk-dimension-x3) !important; }
+  html body .pp-kit > li:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { grid-area: auto !important; min-height: 0; }
+  html body .pp-kit > li:has(> img):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { min-height: 240px; }
+  html body .pp-kit > li:not(:has(> img)):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-top: 96px; }
+}
+
+/* ── 11-25 폰 전체 QA(자동 검사) — 누르는 영역 · 글자 크기 ──
+   홈 슬라이드 점(보이는 14px) · VIEW MORE · 시스템 「샘플 박스 보기 →」: 보이는 모양은 그대로, 보이지 않는 누름 영역을 넓힘
+   자료실 영상 길이 10px → 12px(최소 글자 크기) */
+.gs-dots button::before { content: ""; position: absolute; inset: -10px; }
+.g-more, .sy-glass-go { position: relative; }
+:is(.g-more, .sy-glass-go)::after { content: ""; position: absolute; inset: -12px -4px; }
+html body .lb-dur { font-size: 12px; padding: 2px 5px; }
+
+/* ══ 11-25 폰 전체 QA — 공통 규칙(_workspace/qa-2026-11-25-mobile) ══ */
+@media (max-width: 900px) {
+  /* 1. 구간 리듬: 화면 높이 비례(14 ~ 16vh) 대신 고정값 — 구간 사이 250 ~ 370px 비던 것 → 위 80px */
+  html body .sg-sec:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-top: var(--opk-dimension-x20, 80px) !important; }
+  html body .hg-sec:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-top: 64px !important; padding-bottom: 64px !important; }
+  html body .sg-pager:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { margin-top: 80px !important; }
+  /* 2. 2칸 카드 · 숫자 묶음 바깥 끝선 = 제목 · 버튼과 같은 여백선(20px). 칸 안쪽 여백은 가운데 사이에만 */
+  html body :is(.g4.sg-cards, .sg-stats ul, .gsp-doors, .da2-grid) > li:nth-child(odd):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-left: 0 !important; }
+  html body :is(.g4.sg-cards, .sg-stats ul, .gsp-doors, .da2-grid) > li:nth-child(even):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-right: 0 !important; }
+  /* 3. 홀수로 혼자 남은 카드: 「사진 | 글」 두 칸으로 갈라 보이던 것 → 한 칸 폭 카드(사진 16:9 위, 글 아래) */
+  html body .sg-cards > li:last-child:nth-child(odd):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-left: 0 !important; padding-right: 0 !important; }
+  html body .sg-cards > li:last-child:nth-child(odd) > a:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9), html body .sg-cards > li:last-child:nth-child(odd):not(:has(> a)):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { display: block !important; }
+  html body .sg-cards > li:last-child:nth-child(odd) figure:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { grid-row: auto !important; aspect-ratio: 16 / 9; }
+  html body .sg-cards > li:last-child:nth-child(odd) .sg-card-k:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { margin-top: var(--opk-dimension-x4) !important; }
+  /* 4. 옆으로 넘기는 칩 줄: 오른쪽 끝을 흐려 더 있음을 보임(48px) */
+  html body :is(.gsp-tabs, .da2-chips .dl-chiptabs) .seed-chip-tabs__list:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 48px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 48px), transparent); padding-right: 40px; }
+  html body .da2-side ul:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 48px), transparent) !important; mask-image: linear-gradient(90deg, #000 calc(100% - 48px), transparent) !important; padding-right: 40px; }
+}
+/* M2 기간 막대: 단계 글 줄바꿈 허용(폰) — 「벽 공사까지 2~3일」이 화면 밖으로 나가던 것 */
+@media (max-width: 900px) { html body .fv-time li span { white-space: normal; word-break: keep-all; } html body .fv-time li:not(.fv-done) { padding-right: 8px; } }
+/* M3 홈 슬라이드 폰: 글이 나타나는 중(투명도 진행)에도 밝은 사진 위에서 읽히게 — 사진 막 38% → 위아래 어둡게(48 ~ 58%), 글 그림자 */
+@media (max-width: 900px) {
+  html body .gs-img::after { background: linear-gradient(180deg, rgba(10, 12, 14, .42), rgba(10, 12, 14, .48) 45%, rgba(10, 12, 14, .58)); }
+  html body .gs-txt :is(.gs-en, .gs-name, .gs-desc) { text-shadow: 0 1px 10px rgba(0, 0, 0, .45); }
+}
+@media (max-width: 900px) { html body .sg-band:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { margin-top: 48px !important; } } /* C1 이어서: 페이지 끝 띠 위 135px(16vh) → 48px(앞 구간 아래 여백 64 ~ 72 와 합쳐 약 120) */
+/* M6 엔터프라이즈 파트너 유형 다섯째(시공 기사) — 폰에서는 PC 가로 띠(사진 | 글 | 목록 | 문의) 대신 다른 카드와 같은 세로 카드(C3 와 같은 「혼자 남은 카드 = 한 칸 폭」) */
+@media (max-width: 900px) {
+  html body .sub .ep-list:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  html body .ep-list > li:nth-child(5) > a:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { display: block !important; padding-left: 0 !important; padding-right: 0 !important; }
+  html body .ep-list > li:nth-child(5) figure:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-right: 0 !important; margin: 0 0 var(--opk-dimension-x4) !important; aspect-ratio: 16 / 9; }
+  html body .ep-list > li:nth-child(5) figure img:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { position: absolute !important; inset: 0; width: 100%; height: 100%; object-fit: cover; aspect-ratio: auto; }
+  html body .ep-list > li:nth-child(5) :is(.ep-en, h3, .ep-who):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-left: 0 !important; }
+  html body .ep-list > li:nth-child(5) .ep-get:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { margin: var(--opk-dimension-x4) 0 var(--opk-dimension-x5) !important; padding: var(--opk-dimension-x3) 0 0 !important; border-left: 0 !important; border-top: 1px solid var(--opk-color-stroke-neutral-weak) !important; }
+  html body .ep-list > li:nth-child(5) .ep-go:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { display: inline-flex; margin-top: 0 !important; padding-left: 0 !important; }
+}
+@media (max-width: 900px) { html body .ep-list > li:nth-child(odd):not(:nth-child(5)) > a:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-left: 0 !important; padding-right: 8px !important; } html body .ep-list > li:nth-child(even) > a:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-left: 8px !important; padding-right: 0 !important; } }
+/* 정보 상자(SubBox) 표 — 폰에서는 항목 이름 아래 값(반반 2칸이라 값이 「(오픈 준비 / 중)」처럼 끊기던 것: 회사 OPK 코리아, 롤러 연구원 세 센터 …) */
+@media (max-width: 900px) {
+  html body .sg-box dl div:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { grid-template-columns: minmax(0, 1fr) !important; row-gap: 4px; }
+  html body .sg-box dt:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { font-size: var(--opk-text-caption); color: var(--opk-color-fg-neutral-faint); }
+}
+/* M8 OPK 마스터 첫 화면 폰 — 소개 글 폭이 「4칸 중 1칸」(약 70px)이라 2 ~ 4자마다 꺾이고 버튼 · 큰 글자와 겹치던 것 → 화면 폭, 「관심 등록」은 폭 꽉(A 버튼 폰 규칙) */
+@media (max-width: 900px) {
+  html body .mf-hero .mf-hero-lead:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { left: var(--gm); right: var(--gm); max-width: none !important; }
+  html body .mf-hero .mf-hero-lead p:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { font-size: 20px; line-height: 1.4; }
+  html body .mf-hero .mf-hero-lead span:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { font-size: var(--opk-text-sub); line-height: 1.6; }
+  html body .mf-hero .mf-hero-cta:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { left: var(--gm) !important; right: var(--gm); width: auto !important; display: flex !important; }
+}
+/* M10 시스템 레일 / 문짝 조합 표 폰 — 표를 조합마다 카드로(코드 + 그림 / 쓰는 방식 / 하중 · 폭 · 높이 · 레일 2칸, 이름표 data-k). 옆으로 밀기 안내 · 흐림은 뺌 */
+@media (max-width: 900px) {
+  html body .sy-ct-wrap:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { overflow: visible; -webkit-mask-image: none; mask-image: none; box-shadow: none !important; background: none; }
+  html body .sy-combo::after { content: none !important; }
+  html body .sy-ct:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { min-width: 0 !important; display: block; border-top: 1px solid var(--opk-color-stroke-neutral-strong); }
+  html body .sy-ct thead:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { display: none; }
+  html body .sy-ct tbody:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { display: block; }
+  html body .sy-ct tbody tr:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--opk-dimension-x4); padding: var(--opk-dimension-x4) 0; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+  html body .sy-ct tbody tr > *:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { display: block; padding: 0 !important; border: 0 !important; }
+  html body .sy-ct tbody th:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { grid-column: 1; align-self: center; }
+  html body .sy-ct td.sy-ic:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { grid-column: 2; align-self: center; justify-self: end; }
+  html body .sy-ct td.sy-mtd:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { grid-column: 1 / -1; margin-top: var(--opk-dimension-x2); }
+  html body .sy-ct td.sy-mtd small:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { display: inline; margin: 0 0 0 6px; }
+  html body .sy-ct td.sy-kv:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { margin-top: var(--opk-dimension-x2); font-size: 13px; }
+  html body .sy-ct td.sy-kv::before:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { content: attr(data-k); display: block; font-size: 12px; color: var(--opk-color-fg-neutral-faint); }
+}
+/* M9 시스템 구성도 폰 — 「분해 / 조립」 전환이 그림 속 「03 하드웨어」 표시와 겹치던 것 → 그림 위로 */
+@media (max-width: 900px) {
+  html body .sy-xray-tg:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { position: absolute !important; left: 12px; top: 12px; z-index: 6 !important; }
+  /* 번호 옆 부품 이름은 폰에서 숨김(고른 부품 이름은 아래 설명 띠에) — 전환 버튼 · 다른 번호와 부딪히지 않게 */
+  html body .sy-xray .sy-pin span:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { display: none !important; }
+}
+/* M11 쇼룸 「1시간」 폰 — 따라오는 사진(z 1)이 마지막 초록 안내 상자를 덮던 것 → 상자가 사진 위로 올라오며 지나가게 */
+@media (max-width: 900px) { html body .srx-calm:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { position: relative; z-index: 2; } }
+/* 권장 — 페이지 머리 요약(방식 / 가격 / 기간 …) 폰: 반쪽 2칸이라 가격이 4 ~ 5줄로 꺾이던 것 → 한 줄씩(이름 96px | 값), 줄마다 옅은 선 */
+@media (max-width: 900px) {
+  html body .sg-meta:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { grid-template-columns: minmax(0, 1fr) !important; }
+  html body .sg-meta div:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { grid-column: 1 / -1 !important; display: grid; grid-template-columns: 96px minmax(0, 1fr); column-gap: var(--opk-dimension-x3); align-items: baseline; padding: var(--opk-dimension-x3_5) 0 !important; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+  html body .sg-meta dd:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { margin-top: 0 !important; font-size: var(--opk-text-body) !important; line-height: 1.5; }
+}
+@media (max-width: 900px) { html body .sg-head:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-bottom: 48px !important; } } /* C1 이어서: 페이지 머리 아래 101px(12vh) → 48px */
+
+/* ══ 11-25 폰 QA 권장 — 문 페이지 ══ */
+@media (max-width: 900px) {
+  /* 다른 방식과 비교(카드): 지금 방식 줄만 안쪽 여백 14px 이라 들쭉날쭉 + 화살표가 제목 크기(28px) → 모든 줄 14px, 화살표 16px */
+  html body .mcmp-cards > li > *:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-left: var(--opk-dimension-x3_5) !important; padding-right: var(--opk-dimension-x3_5) !important; }
+  html body .mcmp-card-h i:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { font-size: 16px !important; font-weight: 400 !important; }
+  /* 상담 / 실측 → 제작 → 설치 → 보증 단계: 2칸이라 설명이 7줄까지 → 한 줄에 하나(사진 16:9) */
+  html body .sub .mg-steps:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { grid-template-columns: minmax(0, 1fr) !important; }
+  html body .mg-steps li:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding: var(--opk-dimension-x5) 0 !important; border-left: 0 !important; border-top: 1px solid var(--opk-color-stroke-neutral-weak); }
+  html body .mg-steps li:first-child:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { border-top: 0; padding-top: 0 !important; }
+  /* 준비하면 빨라져요 · 최종 가격은 실측 뒤에: 오른쪽 값이 여백선에 붙던 것 */
+  html body .cp-icons > li:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-right: var(--opk-dimension-x2) !important; }
+  /* 구간 머리 아침 / 저녁: 칩 묶음 안쪽 6px 때문에 x=26 → 여백선(20) */
+  html body .sg-sec-head .de-toggle:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding: 0 !important; margin-left: 0 !important; }
+  html body .sg-sec-head .de-toggle .seed-chip-tabs__list:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-left: 0 !important; margin-left: 0 !important; }
+}
+
+/* ══ 11-25 폰 QA 권장 — 엔터프라이즈 · 체험 ══ */
+@media (max-width: 900px) {
+  /* 파트너 원칙 「권장 소비자가표 제공」 꼬리표만 8px 들여써지던 것 → 줄 아래로 */
+  html body .pp-prin dd small:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { display: table; margin: 6px 0 0 !important; }
+  /* 자료실 「새 자료 공개 알림」 상자가 사진 오른쪽 아래 「AI 연출 이미지」를 덮던 것 → 이 사진만 표시를 오른쪽 위로 */
+  html body .lb-docs > .sg-note:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9), html body .lb-docs .sg-note:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { top: 12px; bottom: auto !important; }
+  /* 체험 마지막 장면 버튼: 글 칸 폭(355)에 묶여 다른 페이지보다 좁던 것 → 여백선(20 ~ 370) */
+  html body .x3d-acts:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { width: calc(100vw - var(--gm) * 2); max-width: none; }
+}
+
+/* ══ 11-25 폰 QA 권장 — 쇼룸 · OPK 마스터 ══ */
+@media (max-width: 900px) {
+  /* 쇼룸 방법 카드: 표 줄이 6px 들여써져(26) 「이런 분께 맞아요」(20)와 어긋나던 것 */
+  html body .srx-card-in > :is(.srx-no, h3, dl):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9), html body .srx-card-in > *:not(.srx-fit-k):not(.srx-fit):not(a):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-left: 0 !important; padding-right: 0 !important; }
+  /* 쇼룸에서 보내는 1시간: 단계 설명이 오른쪽 여백선에 붙던 것 */
+  html body .srx-day-list > li:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-right: var(--opk-dimension-x2) !important; }
+  /* 마스터 「주문 하나가 지나는 길」: 오른쪽 앱 화면이 여백을 넘던 것 → 여백 안, 조금 작게 */
+  /* 11-25 2차: 오른쪽 93px 로는 화면이 안 읽힘 → 큰 번호 아래 가운데 190px(약 2배), 아래 설명은 화면 맨 아래로 */
+  html body .mf-road-dev:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { left: 50% !important; right: auto !important; top: calc(var(--hh, 60px) + 236px) !important; transform: translateX(-50%) !important; }
+  html body .mf-road-dev .mf-dev:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { width: 190px !important; }
+  html body .mf-road-cap:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { top: auto !important; bottom: 44px !important; }
+  /* 마스터 규칙 말풍선이 왼쪽 6px 까지 나가던 것 → 여백선 안 */
+  html body .mf-rules-r .mf-rc.a:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { left: 0 !important; }
+}
+
+/* ══ 11-25 폰 QA 권장 — 홈 · 시스템 ══ */
+@media (max-width: 900px) {
+  /* 홈 슬라이드 설명 끝이 오른쪽 점(진행 표시)에 닿던 것 → 점 자리만큼 비움 */
+  html body .gs-desc:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding-right: 28px !important; }
+  /* 시스템 손잡이 3칸: 설명이 4 ~ 6자씩 꺾이던 것 → 한 줄에 하나(사진 96px | 이름 · 설명) */
+  html body .sy-ob-handle .sy-handle:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { grid-template-columns: minmax(0, 1fr) !important; }
+  html body .sy-ob-handle .sy-handle li:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { display: grid !important; grid-template-columns: 96px minmax(0, 1fr); column-gap: var(--opk-dimension-x3); row-gap: 2px; align-items: start; }
+  html body .sy-ob-handle .sy-handle li > img:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9), html body .sy-ob-handle .sy-handle li > figure:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { grid-row: 1 / span 3; margin: 0; }
+}
+
+/* ══ 11-25 시스템 치수 계산 결과 폰 — 답답함(회색 상자 안 흰 상자 이중 여백) · 3D 가 작음(16:10, 폭 300) ──
+   회색 결과 칸 좌우 여백 0 → 3D 가 칸 폭(350) 전체, 비율 5:4(모델이 그림 폭의 약 70%), 크기 글은 그림 아래로(모델을 덮지 않게),
+   범례는 「아이콘 + 이름」 묶음 한 줄 감싸기, 열림 보기는 범례 아래, 결과 카드 안쪽 여백 14px ── */
+@media (max-width: 900px) {
+  html body .sy-calc-out:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding: var(--opk-dimension-x5) 0 var(--opk-dimension-x6) !important; background: none !important; }
+  html body .sy-calc-out > .sy-view-tg:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { align-self: flex-start; margin-left: 0; }
+  html body .sy-3d-wrap:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { margin-bottom: 0; }
+  html body .sy-3d:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { aspect-ratio: 5 / 4; }
+  html body .sy-3d-chip.b:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { position: static; display: block; margin: 0; padding: var(--opk-dimension-x2_5) 0 0 !important; background: none; color: var(--opk-color-fg-neutral); font-size: var(--opk-text-sub); font-weight: 700; }
+  html body .sy-3d-wrap:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { overflow: visible; box-shadow: none !important; background: none !important; }
+  html body .sy-3d:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { background: radial-gradient(ellipse at 50% 30%, var(--opk-color-bg-layer), var(--opk-color-bg-neutral-weak) 80%); box-shadow: inset 0 0 0 1px var(--opk-color-stroke-neutral-weak); }
+  html body .sy-plan-bar:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { flex-direction: column; align-items: flex-start; gap: var(--opk-dimension-x3); margin: var(--opk-dimension-x4) 0 var(--opk-dimension-x5) !important; }
+  html body .sy-legend:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { gap: 6px 14px; font-size: 12px; }
+  html body .sy-legend > span:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+  html body .sy-legend i:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { margin-right: 0; }
+  html body .sy-res > li:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { padding: var(--opk-dimension-x3_5) !important; }
+}
+@media (max-width: 900px) {
+  /* 회색 바탕을 걷어 흰 위 흰이 된 것 — 열림 보기(B 도구 버튼 모양), 결과 카드 1px 선 */
+  html body .sy-oc:not(.on):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { background: var(--opk-color-bg-layer) !important; box-shadow: inset 0 0 0 1px var(--opk-color-stroke-neutral-strong) !important; color: var(--opk-color-fg-neutral) !important; }
+  html body .sy-res > li:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-neutral-weak) !important; }
+}
+
+/* ══ 11-25 앱 목업 모서리 통일(사용자: 「앱 목업은 기존처럼 둥글게」) — 휴대폰은 실제 물건이라 직각 규칙의 예외.
+   크기가 달라도 같은 모양이게 폭 / 높이 비율로: 틀 12% / 5.6%, 화면 10% / 4.6% (390 × 844 기준 틀 약 47px, 화면 약 39px)
+   대상: OPK 마스터 기기(.mf-dev), 끝까지 책임 휴대폰(.ca-phone), 사진 속 휴대폰 화면(.mf-hand-q) ══ */
+html body :is(.mf-dev, .ca-phone):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { border-radius: 12% / 5.6% !important; }
+html body :is(.mf-dev-scr, .ca-phone img):not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { border-radius: 10% / 4.6% !important; }
+html body .mf-dev-body:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { border-radius: 10% / 4.6% !important; overflow: hidden; }
+html body .mf-dev-island:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { border-radius: 999px !important; }
+html body .mf-dev-btn:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { border-radius: 2px !important; }
+html body .mf-hand-q:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { border-radius: 44px !important; }
+/* 11-25 마스터 마지막 구간 폰 — 목업이 오른쪽 아래 140px 라 화면이 안 읽히던 것 → 글 아래 가운데 190px(「주문 하나가 지나는 길」과 같은 크기), 기울기 없이 위아래 움직임만 */
+@media (max-width: 900px) {
+  html body .mf-end-in:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { top: calc(var(--hh, 60px) + 32px) !important; right: var(--gm); }
+  html body .mf-end-dev:not(#b1):not(#b2):not(#b3):not(#b4):not(#b5):not(#b6):not(#b7):not(#b8):not(#b9) { left: 50% !important; right: auto !important; top: calc(var(--hh, 60px) + 300px) !important; bottom: auto !important; width: 190px !important; transform: translate(-50%, calc((.6 - var(--v)) * 40px)) !important; }
+}
+
+/* ══ 11-25 폰 3D 열림 = ▶ 버튼 한 가지(사용자 의견: 실사를 먼저 보여야) ══
+   쇼룸 「문」 카드 · 맞는 방식 찾기 결과 카드도 디자인 카드(CardMotion)와 같은 ▶ / ■ 방식. 저절로 재생하는 썸네일 없음 */
+@media (hover: none) and (max-width: 600px) {
+  /* 찾기 결과는 사진이 작아(약 104px) ▶ 와 「3D 연출」 표시가 겹침 → 표시는 숨기고 ■ 버튼으로 재생 중을 알림 */
+  .df-ph > .cm-note { display: none; }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "opk-2026-10-28-v3",
+  "account_id": "<account_id 비공개>", // 11-26: 계정이 둘이 되어 v3 는 pmr7348 계정으로 고정
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-10-20",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    { "binding": "WORKER_SELF_REFERENCE", "service": "opk-2026-10-28-v3" }
+  ],
+  "observability": { "enabled": true }
+}

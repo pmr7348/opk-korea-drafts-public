@@ -1,0 +1,79 @@
+{
+ "component": "door-card",
+ "scene": "doorcard-states",
+ "generated": "2026-11-25",
+ "rows": [
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "video",
+   "prop": "opacity",
+   "value": "0",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "video",
+   "prop": "backgroundColor",
+   "value": "#f3f4f5",
+   "token": "color-bg-neutral-weak"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "ai-note",
+   "prop": "opacity",
+   "value": "1",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "3d-note",
+   "prop": "opacity",
+   "value": "0",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "3d-note",
+   "prop": "backgroundColor",
+   "value": "#0f100f 62%",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "3d-note",
+   "prop": "color",
+   "value": "#ffffff",
+   "token": "color-fg-inverted"
+  },
+  {
+   "group": "base",
+   "state": "재생",
+   "part": "video",
+   "prop": "opacity",
+   "value": "1",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "재생",
+   "part": "ai-note",
+   "prop": "opacity",
+   "value": "0",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "재생",
+   "part": "3d-note",
+   "prop": "opacity",
+   "value": "1",
+   "token": null
+  }
+ ]
+}

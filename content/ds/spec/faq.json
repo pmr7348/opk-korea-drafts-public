@@ -1,0 +1,247 @@
+{
+ "component": "faq",
+ "scene": "faq-states",
+ "generated": "2026-11-24",
+ "rows": [
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "list",
+   "prop": "borderTopWidth",
+   "value": "1px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "list",
+   "prop": "borderTopColor",
+   "value": "#dcdee3",
+   "token": "color-stroke-neutral-weak"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "item",
+   "prop": "borderBottomWidth",
+   "value": "1px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "item",
+   "prop": "borderBottomColor",
+   "value": "#dcdee3",
+   "token": "color-stroke-neutral-weak"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "question",
+   "prop": "minHeight",
+   "value": "64px",
+   "token": "dimension-x16"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "question",
+   "prop": "paddingTop",
+   "value": "24px",
+   "token": "dimension-x6"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "question",
+   "prop": "paddingBottom",
+   "value": "24px",
+   "token": "dimension-x6"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "question",
+   "prop": "fontSize",
+   "value": "18px",
+   "token": "font-size-t6"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "question",
+   "prop": "fontWeight",
+   "value": "500",
+   "token": "font-weight-medium"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "question",
+   "prop": "lineHeight",
+   "value": "27px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "question",
+   "prop": "color",
+   "value": "#111111",
+   "token": "color-fg-neutral"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "q-mark",
+   "prop": "width",
+   "value": "48px",
+   "token": "dimension-x12"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "q-mark",
+   "prop": "fontSize",
+   "value": "16px",
+   "token": "font-size-t5"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "q-mark",
+   "prop": "fontWeight",
+   "value": "600",
+   "token": "font-weight-semibold"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "q-mark",
+   "prop": "color",
+   "value": "#437d17",
+   "token": "color-fg-brand"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "icon",
+   "prop": "width",
+   "value": "14px",
+   "token": "dimension-x3_5"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "icon",
+   "prop": "height",
+   "value": "14px",
+   "token": "dimension-x3_5"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "icon",
+   "prop": "color",
+   "value": "#111111",
+   "token": "color-fg-neutral"
+  },
+  {
+   "group": "base",
+   "state": "올림",
+   "part": "question",
+   "prop": "color",
+   "value": "#437d17",
+   "token": "color-fg-brand"
+  },
+  {
+   "group": "base",
+   "state": "올림",
+   "part": "icon",
+   "prop": "color",
+   "value": "#437d17",
+   "token": "color-fg-brand"
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "question",
+   "prop": "outlineStyle",
+   "value": "solid",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "question",
+   "prop": "outlineColor",
+   "value": "#111111",
+   "token": "color-stroke-neutral-strong"
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "question",
+   "prop": "outlineWidth",
+   "value": "2px",
+   "token": "dimension-x0_5"
+  },
+  {
+   "group": "base",
+   "state": "초점",
+   "part": "question",
+   "prop": "outlineOffset",
+   "value": "3px",
+   "token": null
+  },
+  {
+   "group": "open",
+   "state": "열림",
+   "part": "answer",
+   "prop": "paddingLeft",
+   "value": "48px",
+   "token": "dimension-x12"
+  },
+  {
+   "group": "open",
+   "state": "열림",
+   "part": "answer",
+   "prop": "paddingRight",
+   "value": "48px",
+   "token": "dimension-x12"
+  },
+  {
+   "group": "open",
+   "state": "열림",
+   "part": "answer",
+   "prop": "paddingBottom",
+   "value": "24px",
+   "token": "dimension-x6"
+  },
+  {
+   "group": "open",
+   "state": "열림",
+   "part": "answer",
+   "prop": "fontSize",
+   "value": "16px",
+   "token": "font-size-t5"
+  },
+  {
+   "group": "open",
+   "state": "열림",
+   "part": "answer",
+   "prop": "lineHeight",
+   "value": "27.2px",
+   "token": null
+  },
+  {
+   "group": "open",
+   "state": "열림",
+   "part": "answer",
+   "prop": "color",
+   "value": "#555d6d",
+   "token": "color-fg-neutral-subtle"
+  }
+ ]
+}

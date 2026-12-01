@@ -1,0 +1,28 @@
+node_modules
+.next
+.open-next
+.wrangler
+*.log
+tsconfig.tsbuildinfo
+
+# 큰 원본 · 작업용 파일은 저장소에 올리지 않는다 (로컬 _assets에만)
+_assets/upscaled/
+_assets/incoming/
+_assets/render-test/
+_assets/hdri/
+_assets/textures/
+_assets/lightmaps/
+_assets/models/
+_assets/*.blend1
+_assets/*.zip
+_assets/*.blend
+_assets/original-images/
+# 소스 생성 작업(_assets/sources) — 후보 · 렌더 · 원본은 로컬에만, brief · prompts · scripts · README 만 저장소에
+_assets/sources/**/raw/*
+_assets/sources/**/work/*
+_assets/sources/**/renders/*
+_assets/sources/**/models/*
+_assets/sources/**/motion/**/*
+_assets/sources/**/select/*
+_assets/sources/**/export/*
+!_assets/sources/**/.gitkeep

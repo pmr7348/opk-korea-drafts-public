@@ -1,0 +1,32 @@
+import RiseIn from "@/components/c/RiseIn";
+import RevealImgs from "@/components/c/RevealImgs";
+import SketchTilt from "@/components/c/SketchTilt";
+import MShell from "@/components/m/MShell";
+import MFooter from "@/components/m/MFooter";
+import Preloader from "@/components/r/Preloader";
+import "./c.css";
+import "./pencil.css";
+import "./preloader.css";
+import "./r-base.css";
+import "./m.css";
+import "./sub-m.css";
+
+/**
+ * v2 (Mars Branding 컨셉) — 헤더 대신 세로 초록 띠 + 위 1px 상자(MShell), 푸터는 검정 「상담 신청」 + 초록 판(MFooter).
+ * 오른쪽 아래 상담 버튼(ConsultFab)은 띠와 겹쳐 뺌 — 위 상자의 「상담 신청」이 대신. 10-28 레이아웃: _assets/legacy-pages/layout-1028.tsx.txt
+ */
+export default function SiteLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <>
+      <Preloader />
+      <MShell />
+      <div className="m-wrap">
+        <main className="site-main c-main">{children}</main>
+        <MFooter />
+      </div>
+      <RiseIn />
+      <RevealImgs />
+      <SketchTilt />
+    </>
+  );
+}

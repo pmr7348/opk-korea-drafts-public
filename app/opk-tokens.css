@@ -1,0 +1,196 @@
+/* ─────────────────────────────────────────────────────────────
+ * OPK 디자인 토큰 (2026-11-23) — 화면 코드는 --opk-* 만 쓴다
+ *
+ *   1단 원색(primitive)  --opk-color-palette-* · --opk-font-size-t* · --opk-dimension-x* · --opk-radius-*
+ *   2단 의미(semantic)   --opk-color-fg-* · --opk-color-bg-* · --opk-color-stroke-*
+ *   3단 역할(role)       --opk-text-* · --opk-space-* · --opk-size-*
+ *
+ * 구조 · 이름 규칙은 당근 SEED(v3.4.0)를 따름(fg / bg / stroke, t1~t14, x1~x16).
+ * SEED 부품(체크박스 · 입력칸 …)은 --seed-* 를 읽으므로, 맨 아래 「SEED 연결」에서 --seed-* 를 OPK 토큰으로 덮어씀.
+ * 규칙 · 커스텀 기록: docs/design-system/README.md · custom-registry.md
+ * ───────────────────────────────────────────────────────────── */
+
+:root {
+  /* ── 1단 원색 ── */
+  /* OPK 초록 — 600 이 대표색 */
+  --opk-color-palette-green-100: #f1f8ea;
+  --opk-color-palette-green-200: #e2f1d4;
+  --opk-color-palette-green-300: #c5e3a8;
+  --opk-color-palette-green-400: #9fd06e;
+  --opk-color-palette-green-500: #84c447;
+  --opk-color-palette-green-600: #6eb92b;
+  --opk-color-palette-green-700: #5fa324;
+  --opk-color-palette-green-800: #4a8a1a;
+  --opk-color-palette-green-900: #437d17;
+  --opk-color-palette-green-1000: #2c520f;
+  /* 회색 — SEED 회색 단계 + OPK 잉크(#111) */
+  --opk-color-palette-gray-00: #fff;
+  --opk-color-palette-gray-100: #f7f8f9;
+  --opk-color-palette-gray-200: #f3f4f5;
+  --opk-color-palette-gray-300: #eeeff1;
+  --opk-color-palette-gray-400: #dcdee3;
+  --opk-color-palette-gray-500: #d1d3d8;
+  --opk-color-palette-gray-600: #b0b3ba;
+  --opk-color-palette-gray-650: #6b7079; /* OPK 추가: 작은 글 대비 4.9:1 */
+  --opk-color-palette-gray-700: #868b94;
+  --opk-color-palette-gray-800: #555d6d;
+  --opk-color-palette-gray-900: #2a3038;
+  --opk-color-palette-gray-1000: #111; /* OPK 잉크 (SEED #1a1c20 보다 진함) */
+  --opk-color-palette-red-100: #fdf0f0;
+  --opk-color-palette-red-300: #f6b9b9;
+  --opk-color-palette-red-700: #d6312f;
+
+  /* 글 크기 (rem — 사용자 글자 크기 설정을 따름) */
+  --opk-font-size-t1: .6875rem; /* 11 */
+  --opk-font-size-t2: .75rem; /* 12 */
+  --opk-font-size-t3: .8125rem; /* 13 */
+  --opk-font-size-t4: .875rem; /* 14 */
+  --opk-font-size-t5: 1rem; /* 16 */
+  --opk-font-size-t6: 1.125rem; /* 18 */
+  --opk-font-size-t7: 1.25rem; /* 20 */
+  --opk-font-size-t8: 1.375rem; /* 22 */
+  --opk-font-size-t9: 1.5rem; /* 24 */
+  --opk-font-size-t10: 1.625rem; /* 26 */
+  --opk-font-size-t11: 1.75rem; /* 28 */
+  --opk-font-size-t12: 2rem; /* 32 */
+  --opk-font-size-t13: 2.5rem; /* 40 */
+  --opk-font-size-t14: 3rem; /* 48 */
+  --opk-font-weight-regular: 400;
+  --opk-font-weight-medium: 500;
+  --opk-font-weight-semibold: 600; /* OPK 추가: 라벨 · 버튼 */
+  --opk-font-weight-bold: 700;
+
+  /* 간격 (4px 단위) */
+  --opk-dimension-x0_5: 2px;
+  --opk-dimension-x1: 4px;
+  --opk-dimension-x1_5: 6px;
+  --opk-dimension-x2: 8px;
+  --opk-dimension-x2_5: 10px;
+  --opk-dimension-x3: 12px;
+  --opk-dimension-x3_5: 14px;
+  --opk-dimension-x4: 16px;
+  --opk-dimension-x5: 20px;
+  --opk-dimension-x6: 24px;
+  --opk-dimension-x7: 28px;
+  --opk-dimension-x8: 32px;
+  --opk-dimension-x10: 40px;
+  --opk-dimension-x11: 44px; /* OPK 추가: 누르는 곳 최소 */
+  --opk-dimension-x12: 48px;
+  --opk-dimension-x14: 56px;
+  --opk-dimension-x16: 64px;
+  --opk-dimension-x18: 72px; /* OPK 추가: 폰 구간 여백 */
+
+  /* 모서리 — OPK 는 직각. 둥근 값은 원(라디오 · 점)에만 */
+  --opk-radius-none: 0px; /* 카드, 버튼, 칩, 입력칸, 사진 — 모든 네모 */
+  --opk-radius-full: 9999px; /* 원만 — 라디오, 상태 점 */
+
+  /* ── 2단 의미 ── */
+  --opk-color-fg-neutral: var(--opk-color-palette-gray-1000); /* 제목 · 강조 */
+  --opk-color-fg-neutral-muted: var(--opk-color-palette-gray-900); /* 본문 */
+  --opk-color-fg-neutral-subtle: var(--opk-color-palette-gray-800); /* 보조 · 설명 */
+  --opk-color-fg-neutral-faint: var(--opk-color-palette-gray-650); /* 캡션 · 라벨 */
+  --opk-color-fg-placeholder: var(--opk-color-palette-gray-650); /* 11-24 시각 QA V03: 흰 바탕 4.98:1 (gray-600 은 2.10) */
+  --opk-color-fg-disabled: var(--opk-color-palette-gray-500);
+  --opk-color-fg-inverted: var(--opk-color-palette-gray-00);
+  --opk-color-fg-brand: var(--opk-color-palette-green-900); /* 흰 바탕 위 초록 글자 5.0:1 (600 은 2.4:1) */
+  --opk-color-fg-on-brand: var(--opk-color-palette-gray-1000); /* 초록 바탕 위 글자 = 검정 7.8:1 (흰 글씨 2.4:1 ✗) */
+  --opk-color-fg-critical: var(--opk-color-palette-red-700);
+
+  --opk-color-bg-layer: var(--opk-color-palette-gray-00);
+  --opk-color-bg-neutral-weak: var(--opk-color-palette-gray-200); /* 회색 칸 */
+  --opk-color-bg-neutral-solid: var(--opk-color-palette-gray-1000); /* 검정 버튼 */
+  --opk-color-bg-footer: #0b0b0b; /* 푸터 띠 — 검정 구간(#111)보다 한 단계 깊게(T23) */
+  --opk-color-bg-brand-solid: var(--opk-color-palette-green-600);
+  --opk-color-bg-brand-solid-pressed: var(--opk-color-palette-green-700);
+  --opk-color-bg-brand-weak: var(--opk-color-palette-green-100);
+  --opk-color-bg-critical-weak: var(--opk-color-palette-red-100);
+
+  --opk-color-stroke-neutral-weak: var(--opk-color-palette-gray-400);
+  --opk-color-stroke-control: var(--opk-color-palette-gray-700); /* 11-27 누르는 칸의 경계(칩, 칩 탭, 파일 첨부 칸, 계산기 밑줄) — 흰 바탕 위 3.42:1, 입력칸 선과 같음(T33) */
+  --opk-color-stroke-field: var(--opk-color-palette-gray-700); /* 11-24 시각 QA V02: 입력칸 · 체크박스 경계 3.42:1 (구분선 gray-400 은 1.35) */ /* 칸 선 1px */
+  --opk-color-stroke-neutral-strong: var(--opk-color-palette-gray-1000); /* 묶음 위 진한 선 */
+  --opk-color-stroke-brand: var(--opk-color-palette-green-700);
+  --opk-color-stroke-critical: var(--opk-color-palette-red-700);
+
+  /* ── 3단 역할 (폰 기준) ── */
+  --opk-text-label: var(--opk-font-size-t2); /* 12 영문 라벨 · 번호 */
+  --opk-text-caption: var(--opk-font-size-t3); /* 13 캡션 · 출처 · 구간 설명 */
+  --opk-text-sub: var(--opk-font-size-t4); /* 14 카드 설명 · 표 값 · 버튼 */
+  --opk-text-body: var(--opk-font-size-t5); /* 16 본문 · 머리 설명 */
+  --opk-text-card-title: var(--opk-font-size-t6); /* 18 카드 제목 */
+  --opk-text-group-title: var(--opk-font-size-t7); /* 20 묶음 제목(폼 · 방침) */
+  --opk-text-section-title: var(--opk-font-size-t10); /* 26 구간 제목 */
+  --opk-text-number: var(--opk-font-size-t13); /* 40 큰 숫자 */
+
+  --opk-space-label-title: var(--opk-dimension-x2); /* 8 라벨 → 제목 */
+  --opk-space-title-desc: var(--opk-dimension-x3); /* 12 제목 → 설명 */
+  --opk-space-cell: var(--opk-dimension-x3_5); /* 14 격자 칸 안쪽 */
+  --opk-space-gutter: var(--opk-dimension-x5); /* 20 폰 좌우 */
+  --opk-space-head-content: var(--opk-dimension-x10); /* 40 구간 제목 → 내용 */
+  --opk-space-section: var(--opk-dimension-x18); /* 72 폰 구간 위아래 */
+
+  --opk-size-tap: var(--opk-dimension-x11); /* 44 누르는 곳 최소 */
+  --opk-size-control: var(--opk-dimension-x11); /* 44 칩 */
+  --opk-size-button: 46px; /* 두 칸 버튼 [글 | →] */
+  --opk-size-field: var(--opk-dimension-x14); /* 56 입력칸 */
+  --opk-radius: var(--opk-radius-none); /* 부품 기본 모서리(= none) */
+}
+
+/* 사이트 옛 변수(--g · --ink)도 OPK 토큰을 따르게 — g.css :root 보다 우선 */
+html:root {
+  --g: var(--opk-color-bg-brand-solid);
+  --ink: var(--opk-color-fg-neutral);
+}
+
+/* ── SEED 연결: SEED 부품이 읽는 --seed-* 를 OPK 토큰으로 (이 아래만 --seed-* 를 씀) ── */
+:root,
+:root[data-seed-color-mode="light-only"] {
+  --seed-color-fg-neutral: var(--opk-color-fg-neutral);
+  --seed-color-fg-neutral-muted: var(--opk-color-fg-neutral-subtle);
+  --seed-color-fg-neutral-subtle: var(--opk-color-fg-neutral-faint);
+  --seed-color-fg-placeholder: var(--opk-color-fg-placeholder);
+  --seed-color-fg-disabled: var(--opk-color-fg-disabled);
+  --seed-color-fg-brand: var(--opk-color-fg-brand);
+  --seed-color-fg-brand-contrast: var(--opk-color-palette-green-1000);
+  --seed-color-fg-on-brand-solid: var(--opk-color-fg-on-brand);
+  --seed-color-fg-critical: var(--opk-color-fg-critical);
+  --seed-color-bg-layer-default: var(--opk-color-bg-layer);
+  --seed-color-bg-neutral-weak: var(--opk-color-bg-neutral-weak);
+  --seed-color-bg-neutral-solid: var(--opk-color-bg-neutral-solid);
+  --seed-color-bg-neutral-inverted: var(--opk-color-bg-neutral-solid);
+  --seed-color-bg-brand-solid: var(--opk-color-bg-brand-solid);
+  --seed-color-bg-brand-solid-pressed: var(--opk-color-bg-brand-solid-pressed);
+  --seed-color-bg-brand-weak: var(--opk-color-bg-brand-weak);
+  --seed-color-bg-brand-weak-pressed: var(--opk-color-palette-green-200);
+  --seed-color-bg-critical-weak: var(--opk-color-bg-critical-weak);
+  --seed-color-stroke-neutral-weak: var(--opk-color-stroke-neutral-weak);
+  --seed-color-stroke-neutral-contrast: var(--opk-color-stroke-neutral-strong);
+  --seed-color-stroke-brand-solid: var(--opk-color-stroke-brand);
+  --seed-color-stroke-brand-weak: var(--opk-color-palette-green-300);
+  --seed-color-stroke-critical-solid: var(--opk-color-stroke-critical);
+  --seed-color-stroke-critical-weak: var(--opk-color-palette-red-300);
+  --seed-color-stroke-focus-ring: var(--opk-color-stroke-neutral-strong); /* 11-24: SEED 키보드 초점 테두리 파랑 → OPK 잉크(버튼과 같게) — custom-registry T15 */
+  /* 모서리: SEED 부품 기본(r1~r3 · full)을 OPK 직각으로 — 원형이 필요한 라디오는 부품 CSS 에서 따로 */
+  --seed-radius-r0_5: var(--opk-radius-none);
+  --seed-radius-r1: var(--opk-radius-none);
+  --seed-radius-r1_5: var(--opk-radius-none);
+  --seed-radius-r2: var(--opk-radius-none);
+  --seed-radius-r2_5: var(--opk-radius-none);
+  --seed-radius-r3: var(--opk-radius-none);
+  --seed-radius-r3_5: var(--opk-radius-none);
+  --seed-radius-r4: var(--opk-radius-none);
+  --seed-font-family: inherit;
+}
+
+/* 옛 사이트 변수(globals.css :root)도 OPK 원색 토큰을 따르게 — html:root 가 :root 보다 우선 */
+html:root {
+  --t-body: var(--opk-text-body); /* 11-24: 사이트 본문 기본 글 clamp(17px, 1.1vw, 18px) → 토큰 16px — custom-registry T19 */
+  --bg: var(--opk-color-palette-gray-00);
+  --bg-2: var(--opk-color-palette-gray-200);
+  --bg-3: var(--opk-color-palette-gray-300);
+  --ink-2: var(--opk-color-palette-gray-900);
+  --muted: var(--opk-color-palette-gray-700);
+  --line: var(--opk-color-palette-gray-400);
+  --green: var(--opk-color-palette-green-600);
+  --dark: var(--opk-color-palette-gray-1000);
+}

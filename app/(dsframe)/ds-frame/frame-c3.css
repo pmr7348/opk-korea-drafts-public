@@ -1,0 +1,99 @@
+/* 11-26 갈래 3 미리보기 장면 CSS — dsf-c3- 로 시작하는 클래스만 */
+
+/* 넓은 부품의 상태 줄 — 왼쪽 이름, 오른쪽 부품 */
+.dsf-c3-v { margin: 0 var(--gm); border-top: 1px solid var(--opk-color-stroke-neutral-strong); }
+.dsf-c3-vrow { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 24px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+.dsf-c3-vk { font: 600 13px/1.3 "Satoshi", "Pretendard Variable", sans-serif; color: var(--opk-color-fg-neutral-subtle); }
+.dsf-c3-vv { min-width: 0; }
+html body .dsf .dsf-c3-vv .mg-faq:not(#c3) { padding: 0 !important; margin: 0 !important; }
+html body .dsf .dsf-c3-vv .mg-faq > div:not(#c3):not(#c3b):not(#c3c):not(#c3d):not(#c3e):not(#c3f):not(#c3g):not(#c3h):not(#c3i) { margin: 0 !important; }
+@media (max-width: 700px) { .dsf-c3-vrow { grid-template-columns: 1fr; gap: 10px; } }
+.dsf-c3-note { font-size: 13px; color: var(--opk-color-fg-neutral-faint); }
+.dsf-c3-form { display: grid; gap: 12px; max-width: 520px; }
+html body .dsf .dsf-c3-form .cf-err-sum:not(#c3) { margin-top: 0; }
+.dsf-c3-form .ct-submit { margin-top: 0; }
+
+/* 쓰는 법 그림의 작은 제목 줄 */
+.dsf-c3-title { gap: 10px; }
+.dsf-c3-title b { font-size: 18px; font-weight: 700; }
+
+/* 배지 — 사진 위 */
+.dsf-c3-ph { position: relative; display: block; width: 180px; aspect-ratio: 4 / 5; overflow: hidden; }
+.dsf-c3-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* 비교함 — 사진 위 담기 */
+.dsf-c3-cardph { list-style: none; margin: 0; padding: 0; }
+.dsf-c3-cardph li { position: relative; width: 200px; aspect-ratio: 4 / 3; overflow: hidden; }
+.dsf-c3-cardph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* 카드 링크와 담기 버튼 — 누르는 곳 표시 */
+.dsf-c3-cardwrap { padding-left: var(--gm); padding-right: var(--gm); }
+.dsf-c3-card { position: relative; display: inline-grid; gap: 8px; width: 260px; }
+.dsf-c3-link { position: relative; display: grid; gap: 8px; outline: 2px dashed var(--opk-color-palette-green-600); outline-offset: 4px; }
+.dsf-c3-link img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.dsf-c3-link b { font-size: 15px; font-weight: 600; }
+html body .dsf .dsf-c3-card .ctg.inline.dsf-c3-in:not(#c3) { position: absolute; top: 12px; right: 12px; margin: 0; height: 36px !important; }
+.dsf-c3-zone { margin-top: 6px; font-size: 12px; color: var(--opk-color-palette-green-900); }
+.dsf-c3-trayone { padding-top: 8px; }
+
+/* 옆 패널 — 여는 버튼(원래 화면 아래에 떠 있음)을 제자리에 */
+.dsf-c3-czwrap { display: block; min-height: 48px; }
+html body .dsf .czp-fixed.dsf-c3-czp:not(#c3) { position: static; right: auto; bottom: auto; }
+.dsf-c3-czchips { flex: 1 1 100%; min-width: 0; }
+.dsf-c3-czchips .cz-group, .dsf-c3-panel .cz-group { padding-top: 0; border-top: 0 !important; }
+.dsf-c3-panel { margin: 8px var(--gm); padding: 20px; max-width: 420px; border: 1px solid var(--opk-color-stroke-neutral-weak); box-shadow: -8px 0 24px rgba(0, 0, 0, .08); background: var(--opk-color-bg-layer); }
+.dsf-c3-panel-h { display: grid; gap: 4px; margin-bottom: 16px; }
+.dsf-c3-panel-h b { font-size: 20px; font-weight: 700; }
+.dsf-c3-panel-h small { font-size: 14px; color: var(--opk-color-fg-neutral-subtle); }
+.dsf-c3-panel .ct-step { margin-top: 0; padding-bottom: 8px; }
+.dsf-c3-panel .ct-step-h { margin-bottom: 8px; }
+.dsf-c3-page { position: relative; height: 200px; margin: 8px var(--gm); overflow: hidden; border: 1px solid var(--opk-color-stroke-neutral-weak); background: var(--opk-color-bg-layer); }
+.dsf-c3-lines { display: grid; gap: 12px; padding: 20px; }
+.dsf-c3-lines i { display: block; height: 10px; background: var(--opk-color-bg-neutral-weak); }
+.dsf-c3-lines i:nth-child(2n) { width: 70%; }
+.dsf-c3-foot { position: absolute; left: 0; right: 0; bottom: 0; display: grid; gap: 6px; padding: 16px 20px; background: var(--opk-color-palette-gray-1000, #151715); color: rgba(255, 255, 255, .7); font-size: 12px; }
+html body .dsf .czp-fixed.dsf-c3-float:not(#c3) { position: absolute; right: 16px; bottom: 16px; }
+
+/* 홈 슬라이드 — 작은 판(같은 사진 막 .gs-img::after, 같은 덮기 clip-path) */
+.dsf-c3-slide { position: relative; width: 300px; aspect-ratio: 16 / 10; overflow: hidden; background: var(--opk-color-palette-gray-1000, #151715); color: #fff; }
+.dsf .dsf-c3-gimg img { transform: none !important; }
+.dsf .dsf-c3-gimg { transition: none !important; }
+.dsf-c3-stxt { position: absolute; z-index: 5; left: 20px; right: 20px; bottom: 18px; display: grid; gap: 6px; }
+.dsf-c3-sen { font-size: 30px; line-height: 1.04; letter-spacing: -0.04em; }
+.dsf-c3-sname { font-size: 13px; font-weight: 700; }
+.dsf-c3-sdesc { font-size: 12px; line-height: 1.6; max-width: 240px; word-break: keep-all; }
+.dsf-c3-sdl { display: grid; gap: 2px; font-size: 11px; }
+.dsf-c3-sdl div { display: grid; grid-template-columns: 64px 1fr; gap: 6px; border-bottom: 1px solid rgba(255, 255, 255, .25); padding: 2px 0; }
+.dsf-c3-gsst .dsf-c3-slide { width: 220px; }
+/* 점 하나 — 사이트 .gs-dots 는 판 오른쪽에 붙어 있어 제자리로 */
+html body .dsf .gs-dots.dsf-c3-dots:not(#c3) { position: static; transform: none; width: auto; opacity: 1; padding: 8px 12px; margin: 0; }
+.dsf-c3-more { color: #fff; }
+
+/* 단계형 폼 */
+.dsf-c3-ct { padding-top: 0 !important; }
+.dsf-c3-way { width: 220px; }
+.dsf-c3-way .ct-way-ph { aspect-ratio: 16 / 10; }
+.dsf-c3-subfig { width: 280px; }
+.dsf-c3-subfig .ct-submit { margin-top: 0; }
+.dsf-c3-sum { width: 280px; }
+.dsf-c3-errfig { width: 320px; }
+html body .dsf .dsf-c3-errfig .cf-err-sum:not(#c3) { margin-top: 0; }
+.dsf-c3-step { margin-top: 0 !important; padding-bottom: 0 !important; }
+.dsf-c3-ct.dsf-pad { padding-left: var(--gm); padding-right: var(--gm); }
+
+/* 사진 위 담기 「올림」 — 마우스 화면 규칙(method-1123.css .sub li.has-ctg:hover .ctg)과 같은 값.
+   ForceStates 가 (hover: none) 터치 규칙까지 함께 걸어 펼침이 접혀 보이므로, 이 장면만 마우스 화면 값을 그대로 옮겨 둠 */
+html body .dsf .sub .dsf-c3-cardph li.dsf-c3-hv .ctg:not(.inline):not(#c3) { padding: 0 12px 0 10px !important; gap: 5px; }
+html body .dsf .sub .dsf-c3-cardph li.dsf-c3-hv .ctg:not(.inline):not(#c3) .ctg-t { max-width: 120px; opacity: 1; }
+.sub > .dsf-c3-slide { margin: 8px var(--gm); }
+/* 상태 줄의 figure 규칙(min-width: max-content)이 사진 판(figure.gs-img)까지 넓히지 않게 */
+html body .dsf .dsf-state-row .dsf-c3-slide figure.dsf-c3-gimg:not(#c3) { min-width: 0 !important; display: block; }
+
+/* 11-27 검수: 이렇게 / 하지 않아요가 그림으로 구분되게 — 담기 버튼이 따로인지(실선) 링크 안인지(점선 안, 빨간 표시) */
+.dsf-c3-card:not(.bad) .ctg.inline.dsf-c3-in { outline: 2px solid var(--opk-color-fg-neutral); outline-offset: 3px; }
+.dsf-c3-card.bad .ctg.inline.dsf-c3-in { outline: 2px solid var(--opk-color-fg-critical, #c42b1c); outline-offset: 3px; }
+.dsf-c3-zone2 { font-size: 12px; color: var(--opk-color-fg-neutral); }
+.dsf-c3-zone2.bad { color: var(--opk-color-fg-critical, #c42b1c); }
+/* 좁은 칸에서도 비교함 안내 글이 보이게(사이트는 600px 아래에서 숨김) — 이렇게 / 하지 않아요의 차이가 이 글 */
+html body .dsf .dsf-c3-trayone .ctray-n:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9) { display: grid; gap: 2px; }
+html body .dsf .dsf-c3-trayone .ctray .ctray-n .ctray-msg:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9) { display: block !important; font-size: 12px; white-space: normal; }
+html body .dsf .dsf-c3-trayone .ctray:not(#z0):not(#z1):not(#z2):not(#z3):not(#z4):not(#z5):not(#z6):not(#z7):not(#z8):not(#z9) { height: auto !important; min-height: 64px; flex-wrap: wrap; row-gap: 10px; padding-top: 10px !important; padding-bottom: 10px !important; }

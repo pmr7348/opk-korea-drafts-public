@@ -1,0 +1,375 @@
+/* ─────────────────────────────────────────────────────────────
+ * 2026-11-23 모바일 QA 고침 (360 · 393 기준)
+ * 근거: _workspace/qa-2026-11-23-mobile/issues.md · 이전 | 이후 = compare/
+ * layout.tsx 에서 가장 마지막에 불러옴 — 앞 파일의 !important 규칙을 이기려고 일부 선택자를 겹쳐 둠
+ * ───────────────────────────────────────────────────────────── */
+
+/* #3 동의 줄 — 체크 24px + 글 8px 간격, 줄 높이 44px, 방침 링크는 줄 밖(새 창) */
+.cf-agree-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 16px; margin-top: 16px; }
+html body .cf .cf-agree { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; margin: 0 !important; font-size: 17px !important; cursor: pointer; }
+html body .cf .cf-agree input { flex: none; width: 24px; height: 24px; margin: 0; accent-color: var(--ink); }
+.cf-agree-link { display: inline-flex; align-items: center; min-height: var(--opk-size-tap); font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral-faint); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+
+/* #2 제출 실패 요약 — 버튼 바로 위 */
+.cf-err-sum { margin-top: 32px; padding: 14px 16px; border: 1px solid var(--opk-color-palette-red-300); background: var(--opk-color-bg-critical-weak); color: var(--opk-color-fg-critical); font-size: var(--opk-text-sub); font-weight: 600; line-height: 1.5; text-align: center; }
+.cf-err-sum + .cf-submit { margin-top: 20px; }
+.cf-done { scroll-margin-top: calc(var(--hh) + 40px); }
+
+/* #8 이메일 칸 — 다른 칸과 같은 모양 */
+.cf input[type="email"] { width: 100%; height: 60px; padding: 0 20px; border: 1px solid #d4d6d9; border-radius: 0; background: #fff; font: inherit; font-size: 18px; color: var(--ink); transition: border-color .2s; appearance: none; }
+
+/* 360 도면 첨부 — 「파일 선택」 꺾이지 않게, 안내 글은 한 줄로 줄임 */
+.cf-file span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cf-file b { flex: none; white-space: nowrap; }
+
+/* #4 / 신청서 바로 쓰기 — 헤더 아래로 떨어지게 */
+.cf#form { scroll-margin-top: calc(var(--hh) + 24px); }
+
+/* #7 맞춤 옵션 떠 있는 버튼 — 푸터 보일 때 숨김(.off) 은 globals.css */
+
+/* #10 자료실 — 분류 칩 + 폰 한 줄 카드 */
+.rl-bar { margin-top: 28px; }
+.rl-bar + .dl-count { margin-top: 20px; }
+@media (max-width: 900px) {
+  /* 칩 5개(약 410px) — 가로 스크롤이면 360 에서 「규격」이 화면 밖이라 두 줄로 감쌈 */
+  .rl-bar .dl-chips { flex-wrap: wrap; gap: 8px 6px; }
+  .rl-bar .dl-chips button { height: 40px; }
+  /* 한 건 = 줄 하나: 칸(td)마다 깔린 예전 연필 선 배경을 지우고 줄(tr) 아래 한 줄만 */
+  html body .rl-table tr { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px 10px; padding: 16px 0; border-bottom: 1px solid #e3e5e8; background: none; }
+  html body .rl-table td { padding: 0; border: 0; background: none !important; }
+  .rl-table td.c { grid-column: 1; grid-row: 1; }
+  .rl-table td.f { grid-column: 2; grid-row: 1; font-size: 13px; color: #8a8f96; }
+  .rl-table td.s { grid-column: 3; grid-row: 1; text-align: right; }
+  .rl-table td.t { grid-column: 1 / -1; grid-row: 2; font-size: 16px; line-height: 1.45; }
+  .rl-table .bd-wait { font-size: 13px; }
+}
+
+/* #6 누르는 곳 넓히기(보이는 크기는 그대로, 폰) */
+@media (max-width: 900px) {
+  /* 전체 메뉴 하위 링크 19 → 44 */
+  .gh-panel ul { gap: 0 20px; margin-top: 6px; }
+  .gh-panel li a { display: inline-flex; align-items: center; min-height: 44px; }
+  /* 푸터 사이트 지도 · 법적 링크 16 → 40 */
+  .gf-map { gap: 6px; }
+  .gf-row { align-items: start; }
+  .gf-row ul { gap: 0 18px; }
+  .gf-g, .gf-row li a, .gf-legal a { display: inline-flex; align-items: center; min-height: 40px; }
+  .gf-legal { gap: 0 20px; }
+  /* 홈 Consult 파트너 문의 21 → 44 */
+  .hg-stock-bot a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+/* 이동 경로 · 같은 묶음 목록 — 위아래 12px 넓힘(겉보기 그대로) */
+.sg-crumbs a { display: inline-block; padding: 12px 6px; margin: -12px -6px; }
+.sg-tabs a { display: inline-block; padding-block: 12px; margin-block: -12px; } /* 11-24 V21: 왼쪽 --gp 를 지우지 않게 위아래만 */
+.sg-crumbs a + a::before { margin: 0 16px 0 10px; }
+/* 홈 슬라이드 점 14 → 44x34 (점 모양 그대로) */
+.gs-dots button::before { content: ""; position: absolute; inset: -10px -15px; }
+
+/* 쇼룸 지도 링크 — 높이 44, ↗ 떨어지지 않게 */
+.sg-box dd .sbx-link { display: inline-flex; align-items: center; min-height: 44px; margin: -13px 0; white-space: nowrap; }
+
+/* #9 3D 체험 — 폰에서 글 뒤에 바탕 띠, 3D 문틀이 글을 가로지르지 않게 */
+@media (max-width: 700px) {
+  .x3d-stage::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 62%; z-index: 1; pointer-events: none; background: linear-gradient(to top, var(--bg) 0%, var(--bg) 58%, rgba(255, 255, 255, 0) 100%); }
+  .x3d-copy, .x3d-prog { z-index: 2; }
+  .x3d-desc { color: var(--ink); }
+}
+
+/* 360 사양 숫자 — 단위가 다음 줄로 떨어지지 않게 */
+.sg-stat-v { flex-wrap: nowrap; white-space: nowrap; }
+.sg-stat-v.t { white-space: normal; flex-wrap: wrap; }
+@media (max-width: 400px) { .sg-stat-v:not(.t) { font-size: 38px; } }
+
+/* 360 계획 표 — 제목 + 설명 줄은 폰에서 위아래로 쌓기 */
+.sg-dd-t { display: block; font-weight: 700; color: var(--ink); }
+@media (max-width: 900px) {
+  .sg-box dl div:has(.sg-dd-t) { grid-template-columns: minmax(0, 1fr); row-gap: 6px; }
+}
+
+/* 360 비교 select — 이름만, 공간은 표 첫 줄로 */
+@media (max-width: 900px) {
+  .cmp-side select { margin: 12px 10px 0; width: calc(100% - 20px); padding: 0 8px; font-size: 15px; }
+  .cmp-side dl { margin: 12px 10px 0; }
+}
+
+/* 360 홈 「왜 이렇게 부드럽지?」 — 폰 1열 */
+@media (max-width: 900px) {
+  .hg-why li { grid-column: 1 / -1; padding: 24px var(--gp) 28px; }
+  .hg-why h3 { margin-top: 10px; }
+  .hg-why p { margin-top: 8px; }
+}
+
+/* 사진 위 「AI 연출 이미지」 11 → 12px + 유리 배지 */
+.sg-note, .staged-mark { font-size: 12px; line-height: 1; padding: 6px 8px; color: #fff; text-shadow: none; background: rgba(15, 16, 15, .42); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.rl-table td.s { white-space: nowrap; padding-right: 2px !important; }
+
+/* ─────────────────────────────────────────────────────────────
+ * 2차 — UI 시각 디테일 (근거: _workspace/qa-2026-11-23-mobile/visual/README.md, 이전 | 이후 = visual/compare/)
+ * 폰(≤900) 기준. V번호 = README 「먼저 고칠 것」 번호
+ * ───────────────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  /* V1 왼쪽 제목 구간 사진 — 반 칸(177) → 2칸 폭 가로 4:3, 오른쪽 빈 칸 없앰 */
+  .sg-split-l figure { width: 100%; aspect-ratio: 4 / 3; }
+
+  /* V3 /doors 문 카드 = 상세 「다른 방식도 보기」 카드와 같은 모양(테두리 없음 · 라벨 + → · 17/700 · 14 회색) */
+  html body .sub .dl-grid { gap: clamp(44px, 7vh, 80px) 0; border: 0; }
+  html body .sub .dl-grid > li { padding: 0 var(--gp) !important; border: 0 !important; }
+  html body .sub .dl-grid > li:hover { background-color: transparent !important; }
+  html body .sub .dl-grid figure { border-bottom: 0 !important; }
+  html body .sub .dl-grid h3 { padding: 0 !important; margin-top: 8px; font-size: var(--opk-text-card-title); font-weight: 700; letter-spacing: -0.025em; word-break: keep-all; }
+  html body .sub .dl-grid li p:not(.sg-card-k) { padding: 0 !important; margin-top: 6px; font-size: var(--opk-text-sub); line-height: 1.6; color: var(--opk-color-fg-neutral-faint); word-break: keep-all; }
+  html body .sub .dl-grid .sg-card-k { padding: 0 !important; }
+
+  /* V4 홈 슬라이드 — 밝은 사진(포켓 · 행거)에서도 흰 글이 읽히게: 아래쪽 진하게 + 글 그림자 */
+  .gs-img::after { background: linear-gradient(to bottom, rgba(10, 12, 14, .28) 0%, rgba(10, 12, 14, .34) 38%, rgba(10, 12, 14, .66) 72%, rgba(10, 12, 14, .6) 100%); }
+  .gs-txt { text-shadow: 0 1px 10px rgba(0, 0, 0, .28); }
+
+  /* V5 파트너 문의 — 안내 목록 아래 빈 띠 · 신청서 묶음 사이 옅은 두 줄(예전 연필 선) 정리 */
+  html body .sub .sub-notice + .cf { margin-top: 0; background-image: none; }
+  html body .sub .cf-sec { background-image: none; border-bottom: 1px solid var(--ln); }
+
+  /* V6 동의 표 — 칸 경계를 격자(1칸 | 2칸)에, 글 시작 34 / 211 = 다른 상자와 같게 */
+  html body .sub .cf-table th { width: 50%; padding: 16px var(--gp); text-align: left; }
+  html body .sub .cf-table td { padding: 16px var(--gp); }
+
+  /* V8 홈 소개 글 → 문 방식 슬라이드 사이 흰 칸 약 330 → 약 200 */
+  html body .hg-sec.hg-sec-2 { padding-bottom: 48px; }
+  html body .gs { margin-top: -96px; } /* 첫 사진이 화면 가운데서 작게 시작 — 섹션을 조금 당겨 빈 칸 줄임 */
+
+  /* V9 글 단계 정리 — 캡션 13 · 보조 14 · 본문 16 / 카드 제목 17 · 묶음 제목 20 · 구간 제목 26, 회색 #333 · #6b6e72 · #8a8d91 */
+  .sg-sec-note { font-size: var(--opk-text-caption); }
+  .sg-box dd { font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral-muted); }
+  html body .sub .sg-desc { font-size: var(--opk-text-body); color: var(--opk-color-fg-neutral-faint); }
+  .sg-crumbs { color: var(--opk-color-fg-neutral-faint); }
+  .cmp-side dt { color: var(--opk-color-fg-neutral-faint); }
+  .hg-why h3, .hg-make h3 { font-size: var(--opk-text-card-title); }
+  .g-h2, .g-h2-s, .hg-stock-top h2 { font-size: var(--opk-text-section-title); }
+  html body .sbx-prose h2 { font-size: var(--opk-text-group-title); }
+
+  /* V10 구간 제목 → 내용 40 하나로 (35 · 37 · 48 · 51 · 68 → 40) */
+  .sg-sec-head { margin-bottom: var(--opk-space-head-content); }
+  .sg-split-r { margin-top: var(--opk-space-head-content); padding-top: 0; }
+  .sg-split-r > .sg-box:first-child { margin-top: 0; }
+  .sg-split-r > p:first-child { margin-top: 0; }
+  .rl-bar { margin-top: 0; }
+
+  /* V11 부품 모양 하나로 */
+  /* 고르는 칩 = 44px · 15/500 (파트너 문의 48/17, 자료실 40/15 → 44/15) */
+  html body .cf-chips span { height: var(--opk-size-control); padding: 0 16px; font-size: var(--opk-text-sub); font-weight: 500; }
+  html body .dl-chips button { height: var(--opk-size-control); }
+  /* 자료 분류 표시는 누르는 칩처럼 보이지 않게 — 테두리 없는 작은 글 */
+  html body .sub .rl-table .bd-cat { height: auto; padding: 0 !important; border: 0 !important; background: none !important; font-size: var(--opk-text-caption); font-weight: 600; color: var(--opk-color-fg-neutral-muted); }
+  html body .sub .rl-table .bd-cat::before, html body .sub .rl-table .bd-cat::after { display: none !important; }
+  /* 어두운 띠 버튼 두 개 같은 폭 */
+  .sg-band-acts { display: grid; grid-template-columns: minmax(0, 1fr); width: min(100%, 300px); }
+  .sg-band-acts .btn2 { width: 100%; }
+  .sg-band-acts .btn2 .btn2-t { flex: 1; }
+  /* 큰 숫자 — 홈 44 · 상세 38 → 폰 40 하나 */
+  .hg-stat strong, .sg-stat-v:not(.t) { font-size: var(--opk-text-number); }
+
+  /* V12 2칸 격자에 홀수 → 마지막은 2칸 폭 */
+  .sg-meta div:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .sg-cards > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .sg-cards > li:last-child:nth-child(odd) > a, .sg-cards > li:last-child:nth-child(odd):not(:has(> a)) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: calc(var(--gp) * 2); align-content: start; }
+  .sg-cards > li:last-child:nth-child(odd) figure { grid-row: 1 / span 4; }
+  .sg-cards > li:last-child:nth-child(odd) .sg-card-k { margin-top: 0; }
+}
+@media (max-width: 400px) { .hg-stat strong, .sg-stat-v:not(.t) { font-size: 38px; } }
+
+/* V7 떠 있는 「맞춤 옵션」 — 둥근 알약 + 그림자 → 사이트 버튼과 같은 네모 · 1px 선 */
+.czp-fixed { border-radius: var(--opk-radius); box-shadow: none; border: 1px solid var(--ink); background: #fff; }
+/* 「확인 중」 표시 하나로 — 모서리 0 */
+.tag-ga { border-radius: var(--opk-radius); }
+
+/* ─────────────────────────────────────────────────────────────
+ * 3차 — 남은 다듬기 (issues.md 「다듬기」 중 결정이 필요 없는 것)
+ * ───────────────────────────────────────────────────────────── */
+/* _common#6 메뉴 닫기 아이콘 = X 두 줄 */
+.gh-menu i { position: relative; }
+.gh-menu[aria-expanded="true"] i { height: 8px; border: 0; transform: none; }
+.gh-menu[aria-expanded="true"] i::before, .gh-menu[aria-expanded="true"] i::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid currentColor; }
+.gh-menu[aria-expanded="true"] i::before { transform: rotate(45deg); }
+.gh-menu[aria-expanded="true"] i::after { transform: rotate(-45deg); }
+/* _common#4 전체 메뉴 지금 위치 — 넓은 화면 헤더처럼 초록 네모 점 + 진하게 */
+.gh-panel-t[aria-current], .gh-panel li a[aria-current] { color: var(--ink); font-weight: 700; }
+.gh-panel li a[aria-current]::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 6px; background: var(--g); vertical-align: 2px; }
+/* _common#8 ↓/↑ 버튼 — 글 시작선(왼쪽 20)을 덮지 않게 폰에서는 오른쪽 아래 작게 */
+@media (max-width: 900px) {
+  .g-jump { left: auto; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); width: 44px; height: 44px; } /* 11-24 V01: 누르는 영역 44 */
+}
+/* brand#5 이전 페이지가 없으면 「다음」을 한 줄 전체로 */
+.sg-pager > i { display: none; }
+html body .sg-pager > i + .next { grid-column: 1 / -1 !important; }
+/* doors#4 카드 목록 끝 → 쇼룸 띠 사이 흰 칸 줄임 */
+@media (max-width: 900px) { html body .sub .dl { padding-bottom: 72px; } }
+/* d1#4 맞춤 패널 위 미리보기 — 폰에서는 작게, 옵션 볼 자리 넓힘 */
+@media (max-width: 900px) { .czp .cz-sum .dp svg { max-height: 18vh; } .czp .cz-sum { padding: 12px 20px 14px; } }
+/* doors-perfect-sliding#3 비교 표 — 두 열 사이 띄움 */
+@media (max-width: 900px) { .cmp-side dl { margin: 12px 14px 0; } .cmp-side dd { text-align: right; } }
+/* showroom-consult#5 폰에서 누른 뒤 hover(예전 연필 알약)가 남지 않게 */
+@media (hover: none) {
+  html body .cf-submit .btn:hover, html body .cf-done-acts .btn-dark:hover { background-image: none !important; background-color: #151715 !important; color: #fff !important; }
+}
+/* showroom-consult#7 폼 위 쇼룸 정보 칸 — 다른 칸처럼 안쪽 여백 */
+@media (max-width: 900px) { html body .sub .sub-side .sub-info > div { padding: 0 var(--gp); } }
+/* d1#5 「나만의 문으로 바꾸기」 = 두 칸 버튼(button 요소) */
+button.btn2 { display: inline-flex; align-items: stretch; padding: 0; font: inherit; font-size: var(--opk-text-sub); font-weight: 600; cursor: pointer; }
+button.btn2 .btn2-t, button.btn2 .btn2-a { display: flex; align-items: center; justify-content: center; } /* 11-24 V12: 글자가 위에 붙던 것 */
+/* 디자인 상세 사진 두 장 — 같은 디자인 사진을 가까이 당겨 두 곳으로(프레임 · 유리 결 / 손잡이 쪽) */
+.sg-pair .sg-pair-crop { grid-column: span 2; margin: 0; aspect-ratio: 4 / 3; overflow: hidden; }
+.sg-pair .sg-pair-crop img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; }
+.sg-pair .sg-pair-crop.detail img { transform: scale(2.4); transform-origin: 70% 86%; }
+@media (max-width: 900px) { .sg-pair .sg-pair-crop { grid-column: 1 / 3; } .sg-pair .sg-pair-crop + .sg-pair-crop { margin-top: 12px; } }
+
+/* ── 4차 다듬기 (11-23) ── */
+/* home#6 첫 화면 할 일 버튼 */
+.hg-hero-act { grid-column: 1 / 3; margin-top: var(--opk-dimension-x6); animation: hg-rise 1.2s cubic-bezier(.2, .7, .2, 1) both; animation-delay: 1s; }
+@media (min-width: 901px) { .hg-hero-act { grid-column: 3 / 5; padding-left: var(--gp); } }
+/* showroom-consult 시각#2 · _measure#6 제출 버튼 — 가운데 떠 있던 검정 상자 → 폼 칸과 같은 왼쪽 · 폰은 전체 폭 56 */
+html body .cf-submit { justify-content: flex-start; }
+@media (max-width: 900px) { html body .cf-submit .btn { width: 100%; height: var(--opk-size-field); font-size: var(--opk-text-body); } }
+html body .cf-submit .btn[disabled] { opacity: .6; cursor: progress; }
+/* home#3 슬라이드 글 — 상자가 거의 다 넓어진 뒤(85%)에 나타나게 (예전 65%) */
+.gs-txt { opacity: clamp(0, calc((var(--e, 0) - .85) * 6.7), 1); }
+
+/* ── 기획 반영 3단계 홈 (11-23) ── */
+.hg-stock-txt { margin-top: var(--opk-dimension-x5); max-width: 640px; font-size: var(--opk-text-body); line-height: 1.75; color: var(--opk-color-fg-neutral-subtle); word-break: keep-all; }
+/* 공간마다 어울리는 문 (GSpaces) */
+.gsp-tabs { margin: 0 var(--gm) var(--opk-dimension-x6); }
+.gsp-body { row-gap: var(--opk-dimension-x6); border-top: 1px solid var(--opk-color-stroke-neutral-strong); padding-top: var(--opk-dimension-x6); }
+.gsp-ph { grid-column: 1 / 2; margin: 0; position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--opk-color-bg-neutral-weak); }
+.gsp-ph img { width: 100%; height: 100%; object-fit: cover; }
+.gsp-txt { grid-column: 2 / 3; padding: 0 var(--gp); }
+.gsp-en { font-size: var(--opk-text-label); font-weight: var(--opk-font-weight-bold); letter-spacing: .06em; color: var(--opk-color-fg-brand); text-transform: uppercase; }
+.gsp-txt h3 { margin-top: var(--opk-space-label-title); font-size: var(--opk-text-section-title); font-weight: var(--opk-font-weight-bold); }
+.gsp-lead { margin-top: var(--opk-space-title-desc); font-size: var(--opk-text-body); line-height: 1.75; color: var(--opk-color-fg-neutral-subtle); word-break: keep-all; }
+.gsp-tips { margin-top: var(--opk-dimension-x6); border-top: 1px solid var(--opk-color-stroke-neutral-weak); }
+.gsp-tips div { padding: var(--opk-dimension-x3) 0; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+.gsp-tips dt { font-size: var(--opk-text-sub); font-weight: var(--opk-font-weight-bold); }
+.gsp-tips dd { margin-top: var(--opk-dimension-x1); font-size: var(--opk-text-sub); line-height: 1.65; color: var(--opk-color-fg-neutral-subtle); word-break: keep-all; }
+.gsp-doors { grid-column: 3 / 5; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--opk-dimension-x6) 0; }
+.gsp-doors li { padding: 0 var(--gp); }
+.gsp-doors figure { margin: 0; aspect-ratio: 4 / 5; overflow: hidden; background: var(--opk-color-bg-neutral-weak); }
+.gsp-doors img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease, ease); }
+.gsp-doors a:hover img { transform: scale(1.04); }
+.gsp-doors h4 { margin-top: var(--opk-space-label-title); font-size: var(--opk-text-card-title); font-weight: var(--opk-font-weight-bold); }
+@media (max-width: 900px) {
+  .gsp-ph { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
+  .gsp-txt { grid-column: 1 / -1; padding: 0; }
+  .gsp-doors { grid-column: 1 / -1; }
+  .gsp-tabs .seed-chip-tabs__list { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+}
+.gsp { margin-top: var(--opk-space-head-content); }
+/* 홈 시각 다듬기 (11-23) — home-g.css 가 페이지에서 나중에 불려 html body 로 우선순위 올림 */
+@media (max-width: 900px) {
+  /* 「왜 이렇게 부드럽지?」 — 폰엔 손을 올릴 수 없으니 사진을 늘 보이게(폭 가득 4:3 → 번호 · 제목 · 설명) */
+  html body .hg-why li { display: block; padding: var(--opk-dimension-x6) 0 var(--opk-dimension-x8) !important; }
+  html body .hg-why-ph { position: relative; inset: auto; aspect-ratio: 4 / 3; margin: 0 0 var(--opk-dimension-x4); clip-path: none; }
+  html body .hg-why-ph img { transform: none; }
+  html body .hg-why-ph::after { display: none; }
+  html body .hg-why li :is(h3, p, .g-num) { color: inherit; }
+  html body .hg-why h3 { margin-top: var(--opk-dimension-x1); }
+  html body .hg-why p { margin-top: var(--opk-dimension-x1_5); font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral-subtle); }
+  /* 「만드는 과정」 — 엇갈려 움직임을 끄고 2칸 같은 높이 · 사진 4:3 */
+  html body .hg-make li:nth-child(even) { margin-top: 0; }
+  html body .hg-make-in, html body .hg-make .g-door-pan { transform: none !important; }
+  html body .hg-make figure { aspect-ratio: 4 / 3; margin-bottom: var(--opk-dimension-x3); }
+  html body .hg-make h3 { font-size: var(--opk-text-card-title); }
+  html body .hg-make p { font-size: var(--opk-text-sub); line-height: 1.65; }
+}
+/* PC 펼침 메뉴 — 도어 하위 10개(전체 + 8가지 + 3D)가 배경 띠(230px)를 넘던 것 → 2단 5줄 (11-23) */
+@media (min-width: 901px) {
+  .gh-col:first-child .gh-sub { grid-template-columns: repeat(2, max-content); column-gap: var(--opk-dimension-x6); right: auto; }
+}
+
+/* ── 기획 반영 3단계 도어: 우리 집에 맞는 문 찾기 (DoorFinder, 11-23) — v3 4칸 격자 · 1px 선 ── */
+.df { padding: var(--opk-dimension-x16) 0 var(--opk-dimension-x18); border-top: 1px solid var(--opk-color-stroke-neutral-strong); align-items: start; row-gap: var(--opk-dimension-x10); }
+.df-l { grid-column: 1 / 3; padding-right: var(--gp); }
+.df-r { grid-column: 3 / 5; padding-left: var(--gp); min-height: 320px; }
+.df-k { font-size: var(--opk-text-label); font-weight: var(--opk-font-weight-bold); letter-spacing: .06em; color: var(--opk-color-fg-brand); text-transform: uppercase; }
+.df h2 { margin-top: var(--opk-space-label-title); font-size: var(--opk-text-section-title); font-weight: var(--opk-font-weight-bold); letter-spacing: -0.03em; }
+.df-d { margin-top: var(--opk-space-title-desc); font-size: var(--opk-text-body); color: var(--opk-color-fg-neutral-subtle); line-height: 1.7; }
+.df-qs { list-style: none; margin-top: var(--opk-space-head-content); border-top: 1px solid var(--opk-color-stroke-neutral-weak); }
+.df-qs > li { padding: var(--opk-dimension-x5) 0; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+.df-q { display: flex; gap: var(--opk-dimension-x3); font-size: var(--opk-text-body); font-weight: var(--opk-font-weight-bold); }
+.df-q em { font-style: normal; font-size: var(--opk-text-caption); font-weight: var(--opk-font-weight-regular); color: var(--opk-color-fg-neutral-faint); padding-top: 2px; }
+.df-hint { margin-top: var(--opk-dimension-x1_5); font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral-subtle); line-height: 1.6; }
+.df-seg { margin-top: var(--opk-dimension-x3); }
+.df-empty { padding: var(--opk-dimension-x8) var(--opk-dimension-x6); background: var(--opk-color-bg-neutral-weak); font-size: var(--opk-text-body); color: var(--opk-color-fg-neutral-subtle); line-height: 1.7; }
+.df-list { list-style: none; display: grid; gap: var(--opk-dimension-x4); }
+.df-card { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: var(--opk-dimension-x4); padding-bottom: var(--opk-dimension-x4); border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+.df-ph { position: relative; margin: 0; aspect-ratio: 1; overflow: hidden; background: var(--opk-color-bg-neutral-weak); }
+.df-ph img, .df-ph video, .df-ph svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.df-tag { display: inline-flex; align-items: center; height: 22px; padding: 0 var(--opk-dimension-x2); background: var(--opk-color-bg-brand); color: var(--opk-color-fg-on-brand); font-size: var(--opk-text-label); font-weight: var(--opk-font-weight-bold); }
+.df-tag.near { background: var(--opk-color-bg-neutral-weak); color: var(--opk-color-fg-neutral-subtle); }
+.df-txt h3 { margin-top: var(--opk-dimension-x2); font-size: var(--opk-text-card-title); font-weight: var(--opk-font-weight-bold); }
+.df-alias { font-size: var(--opk-text-caption); color: var(--opk-color-fg-neutral-faint); }
+.df-pick { margin-top: var(--opk-dimension-x1_5); font-size: var(--opk-text-sub); line-height: 1.6; color: var(--opk-color-fg-neutral-muted); }
+.df-miss { margin-top: var(--opk-dimension-x1); font-size: var(--opk-text-caption); color: var(--opk-color-fg-critical); }
+.df-go { display: inline-block; margin-top: var(--opk-dimension-x2); font-size: var(--opk-text-sub); font-weight: var(--opk-font-weight-semibold); }
+.df-card:hover h3 { color: var(--opk-color-fg-brand); }
+.df-more { margin-top: var(--opk-dimension-x3); font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral-subtle); }
+.df-foot { margin-top: var(--opk-dimension-x6); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--opk-dimension-x3); }
+.df-foot > p { font-size: var(--opk-text-caption); color: var(--opk-color-fg-neutral-faint); }
+.df-acts { display: flex; align-items: center; gap: var(--opk-dimension-x4); }
+.df-reset { min-height: var(--opk-size-tap); font-size: var(--opk-text-sub); text-decoration: underline; text-underline-offset: 3px; color: var(--opk-color-fg-neutral-subtle); }
+@media (max-width: 900px) {
+  .df { padding: var(--opk-space-section) 0; }
+  .df-l, .df-r { grid-column: 1 / -1; padding: 0; }
+  .df-card { grid-template-columns: 104px minmax(0, 1fr); }
+}
+
+/* ── 문 고르기 /doors/all (DoorsAll, 11-23) ── */
+.da { padding: var(--opk-dimension-x10) 0 var(--opk-dimension-x16); }
+.da-filters { margin: 0 var(--gm); border-top: 1px solid var(--opk-color-stroke-neutral-strong); }
+.da-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); align-items: center; gap: var(--opk-dimension-x4); padding: var(--opk-dimension-x3) 0; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+.da-k { font-size: var(--opk-text-sub); font-weight: var(--opk-font-weight-bold); }
+.da-bar { display: flex; align-items: center; justify-content: space-between; margin: var(--opk-dimension-x6) var(--gm) var(--opk-dimension-x6); }
+.da-bar .dl-count { margin: 0; padding: 0; border: 0; background: none; }
+.da-reset { min-height: var(--opk-size-tap); font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral-subtle); text-decoration: underline; text-underline-offset: 3px; }
+.da-empty { margin: 0 var(--gm); padding: var(--opk-dimension-x10) var(--opk-dimension-x6); background: var(--opk-color-bg-neutral-weak); font-size: var(--opk-text-body); color: var(--opk-color-fg-neutral-subtle); line-height: 1.7; }
+@media (max-width: 900px) {
+  .da-row { grid-template-columns: minmax(0, 1fr); gap: var(--opk-dimension-x2); }
+  .da-row .seed-chip-tabs__list { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+}
+
+/* ── GNB 도어 메가 메뉴 (기획 CHeader 구성 · v3 4칸 격자, 11-23) ── */
+.gh-mega-all { display: inline-flex; align-items: center; gap: var(--opk-dimension-x1_5); padding-bottom: var(--opk-dimension-x2); margin-bottom: var(--opk-dimension-x6); border-bottom: 1px solid var(--opk-color-stroke-neutral-strong); font-size: var(--opk-text-body); font-weight: var(--opk-font-weight-bold); }
+.gh-mega-all em { font-style: normal; font-weight: var(--opk-font-weight-regular); font-size: var(--opk-text-caption); color: var(--opk-color-fg-neutral-faint); }
+.gh-mega-all i { font-style: normal; transition: transform .3s; }
+.gh-mega-all:hover i { transform: translateX(3px); }
+.gh-mega-t { margin-bottom: var(--opk-dimension-x3); font-size: var(--opk-text-caption); font-weight: var(--opk-font-weight-bold); color: var(--opk-color-fg-brand); }
+.gh-mega-ul { list-style: none; display: grid; gap: var(--opk-dimension-x2_5); }
+.gh-mega-ul.two { grid-template-columns: repeat(2, minmax(0, max-content)); column-gap: var(--opk-dimension-x5); }
+.gh-mega-ul a { font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral-muted); transition: color .2s; }
+.gh-mega-ul a:hover { color: var(--opk-color-fg-brand); }
+.gh-mega-ul em { margin-left: 2px; font-style: normal; font-size: var(--opk-text-label); color: var(--opk-color-fg-neutral-faint); }
+/* 여는 방식 2단 = 「공간」 칸과 같은 높이에서 시작하도록 첫 칸 「문 전체 보기」 줄 높이만큼 내림 */
+.gh-mega-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(0, 0, 0, .45)); }
+.gh-mega-card span { z-index: 1; }
+.gh-mega-card { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; margin-bottom: var(--opk-dimension-x5); }
+.gh-mega-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s; }
+.gh-mega-card:hover img { transform: scale(1.04); }
+.gh-mega-card span { position: absolute; left: var(--opk-dimension-x3); right: var(--opk-dimension-x3); bottom: var(--opk-dimension-x3); display: flex; flex-direction: column; align-items: flex-start; gap: var(--opk-dimension-x1_5); color: var(--opk-color-fg-inverted); font-size: var(--opk-text-caption); font-weight: var(--opk-font-weight-semibold); text-shadow: 0 1px 6px rgba(0, 0, 0, .35); }
+.gh-mega-card b { padding: 2px 6px; border: 1px solid rgba(255, 255, 255, .8); font-size: var(--opk-text-label); letter-spacing: .04em; text-shadow: none; }
+.gh-mega-help { list-style: none; border-top: 1px solid var(--opk-color-stroke-neutral-weak); }
+.gh-mega-help a { display: flex; justify-content: space-between; align-items: center; min-height: 40px; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); font-size: var(--opk-text-sub); }
+.gh-mega-help a:hover { color: var(--opk-color-fg-brand); }
+.gh-mega-help i { font-style: normal; }
+/* 폰 전체 메뉴 — 도어 묶음(메가 메뉴와 같은 구성) */
+.gh-pm { margin-top: var(--opk-dimension-x3); }
+.gh-pm-all { display: inline-flex; align-items: center; gap: var(--opk-dimension-x1_5); min-height: var(--opk-size-tap); font-size: var(--opk-text-body); font-weight: var(--opk-font-weight-bold); border-bottom: 1px solid var(--opk-color-stroke-neutral-strong); }
+.gh-pm-all em, .gh-pm em { font-style: normal; font-size: var(--opk-text-label); color: var(--opk-color-fg-neutral-faint); margin-left: 3px; }
+.gh-pm-all i { font-style: normal; }
+.gh-pm-g { margin-top: var(--opk-dimension-x4); }
+.gh-pm-t { font-size: var(--opk-text-caption); font-weight: var(--opk-font-weight-bold); color: var(--opk-color-fg-brand); }
+html body .gh-panel .gh-pm ul { margin-top: var(--opk-dimension-x1); }
+
+/* 11-24 문 고르기 — 공간 · 느낌을 고르면 그 안내 페이지로 */
+.da-guide { display: flex; flex-wrap: wrap; gap: var(--opk-dimension-x2) var(--opk-dimension-x6); margin-top: var(--opk-dimension-x4); }
+.da-guide a { display: inline-flex; align-items: center; gap: var(--opk-dimension-x1_5); min-height: var(--opk-dimension-x11); font-size: var(--opk-text-sub); font-weight: var(--opk-font-weight-bold); color: var(--opk-color-fg-brand); }
+.da-guide a:hover span { transform: translateX(4px); }
+.da-guide span { transition: transform .3s; }
+.gsp-more { display: inline-flex; align-items: center; gap: var(--opk-dimension-x1_5); min-height: var(--opk-dimension-x11); margin-top: var(--opk-dimension-x4); font-size: var(--opk-text-sub); font-weight: var(--opk-font-weight-bold); color: var(--opk-color-fg-brand); }
+.gsp-more span { transition: transform .3s; }
+.gsp-more:hover span { transform: translateX(4px); }

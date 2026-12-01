@@ -1,0 +1,129 @@
+/**
+ * 11-23 기획(dasom-v2) 브랜드 구간을 v3 결로 — 연대기(.bc) · 편집 쪽 보조(.bx-*) · 일반 중문과 비교(.bp-table) · 달고 난 뒤(.bp-after)
+ * 4칸 격자 · 직각 · 1px 선 · --opk-* 토큰
+ */
+
+/* 연대기 — 4칸 × 2줄, 사진 4:3 → 연도(큰 숫자 · 영문) → 제목 → 설명 → 「그래서」 */
+.bc-list { list-style: none; row-gap: var(--opk-dimension-x12); border-top: 1px solid var(--opk-color-stroke-neutral-strong); padding-top: var(--opk-dimension-x6); }
+.bc-list > li { display: flex; flex-direction: column; padding: 0 var(--gp); }
+.bc-list > li:nth-child(4n + 1) { padding-left: 0; }
+.bc-list > li:nth-child(4n) { padding-right: 0; }
+.bc-list figure { position: relative; margin: 0 0 var(--opk-dimension-x4); aspect-ratio: 4 / 3; overflow: hidden; background: var(--opk-color-bg-neutral-weak); }
+.bc-list figure img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1s cubic-bezier(.2, .75, .2, 1); }
+.bc-list > li:hover figure img { transform: scale(1.05); }
+.bc-y { display: flex; align-items: baseline; gap: var(--opk-dimension-x2); font-size: clamp(28px, 2.4vw, 40px); font-weight: var(--opk-font-weight-bold); line-height: 1.1; letter-spacing: -0.02em; }
+.bc-y span { font-size: var(--opk-text-label); font-weight: var(--opk-font-weight-bold); color: var(--opk-color-fg-brand); letter-spacing: 0; text-transform: uppercase; }
+.bc-list h3 { margin-top: var(--opk-dimension-x3); font-size: var(--opk-text-card-title); font-weight: var(--opk-font-weight-bold); word-break: keep-all; }
+.bc-d { margin-top: var(--opk-dimension-x2); font-size: var(--opk-text-sub); line-height: 1.65; color: var(--opk-color-fg-neutral-subtle); word-break: keep-all; }
+.bc-so { margin-top: auto; padding-top: var(--opk-dimension-x4); display: grid; gap: var(--opk-dimension-x1); font-size: var(--opk-text-sub); line-height: 1.6; word-break: keep-all; }
+.bc-so b { display: block; padding-top: var(--opk-dimension-x3); border-top: 1px solid var(--opk-color-stroke-neutral-weak); font-size: var(--opk-text-label); color: var(--opk-color-fg-brand); }
+
+/* 편집 쪽 — 영문 한 줄 · 넓은 사진 · 사진 셋 */
+.sub .bx-en { font-size: var(--opk-text-label); font-weight: var(--opk-font-weight-bold); color: var(--opk-color-fg-brand); }
+.bx-wide { position: relative; margin: var(--opk-dimension-x8) 0 0; aspect-ratio: 16 / 9; overflow: hidden; background: var(--opk-color-bg-neutral-weak); }
+.bx-wide img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.sub .bx-trio { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--opk-dimension-x2); margin-top: var(--opk-dimension-x8); }
+.bx-trio li { display: grid; gap: 2px; }
+.bx-trio figure { position: relative; margin: 0 0 var(--opk-dimension-x3); aspect-ratio: 3 / 4; overflow: hidden; background: var(--opk-color-bg-neutral-weak); }
+.bx-trio img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.bx-trio b { font-size: var(--opk-text-sub); font-weight: var(--opk-font-weight-bold); }
+.bx-trio span { font-size: var(--opk-text-caption); color: var(--opk-color-fg-neutral-faint); }
+
+/* 일반 중문과 비교 — 항목(1칸) | 일반(1.5칸) | OPK(1.5칸) */
+.bp-table { margin: 0 var(--gm); border-top: 1px solid var(--opk-color-stroke-neutral-strong); }
+.bp-row { display: grid; grid-template-columns: 1fr 1.5fr 1.5fr; align-items: center; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+.bp-row > * { padding: var(--opk-dimension-x5) var(--gp) var(--opk-dimension-x5) 0; word-break: keep-all; }
+.bp-th > span { padding-top: var(--opk-dimension-x3); padding-bottom: var(--opk-dimension-x3); font-size: var(--opk-text-caption); font-weight: var(--opk-font-weight-semibold); color: var(--opk-color-fg-neutral-faint); }
+.bp-th > span:last-child { color: var(--opk-color-fg-brand); }
+.bp-row > b { font-size: var(--opk-text-body); font-weight: var(--opk-font-weight-bold); }
+.bp-row > p { display: flex; align-items: baseline; gap: var(--opk-dimension-x2_5); font-size: var(--opk-text-body); line-height: 1.6; }
+.bp-row > p i { flex: none; display: grid; place-items: center; width: 20px; height: 20px; transform: translateY(3px); }
+.bp-b { color: var(--opk-color-fg-neutral-faint); }
+.bp-b i { color: var(--opk-color-fg-neutral-faint); }
+.bp-a { color: var(--opk-color-fg-neutral); font-weight: var(--opk-font-weight-semibold); }
+.bp-a i { color: var(--opk-color-palette-green-800); }
+.bp-row:not(.bp-th) > .bp-a { background: linear-gradient(var(--opk-color-bg-brand-weak), var(--opk-color-bg-brand-weak)) no-repeat; padding-left: var(--gp); }
+
+/* 달고 난 뒤의 약속 — 3칸 */
+.bp-after-list { list-style: none; border-top: 1px solid var(--opk-color-stroke-neutral-strong); }
+.bp-after-list > li { display: grid; align-content: start; gap: var(--opk-dimension-x2); padding: var(--opk-dimension-x6) var(--gp) var(--opk-dimension-x8); }
+.bp-after-list > li:first-child { padding-left: 0; }
+.bp-after-list > li + li { border-left: 1px solid var(--opk-color-stroke-neutral-weak); }
+.bp-ak { font-size: var(--opk-text-caption); font-weight: var(--opk-font-weight-semibold); color: var(--opk-color-fg-brand); }
+.bp-after-list b { font-size: var(--opk-text-group-title); font-weight: var(--opk-font-weight-bold); line-height: 1.4; word-break: keep-all; }
+.bp-after-list p:not(.bp-ak) { font-size: var(--opk-text-sub); line-height: 1.65; color: var(--opk-color-fg-neutral-subtle); word-break: keep-all; }
+
+@media (max-width: 900px) {
+  .bc-list { row-gap: var(--opk-dimension-x8); }
+  .bc-list > li, .bc-list > li:nth-child(4n + 1), .bc-list > li:nth-child(4n) { padding: 0 var(--opk-dimension-x1_5) 0 0; }
+  .bc-list > li:nth-child(even) { padding: 0 0 0 var(--opk-dimension-x1_5); }
+  .bc-y { font-size: 24px; flex-direction: column; gap: 2px; }
+  .bc-list h3 { font-size: var(--opk-text-body); }
+  .bc-d, .bc-so { font-size: var(--opk-text-caption); }
+  .sub .bx-trio { gap: var(--opk-dimension-x1_5); }
+  .bp-row { grid-template-columns: 1fr; padding: var(--opk-dimension-x4) 0; }
+  .bp-row > * { padding: 0; }
+  .bp-row > p { margin-top: var(--opk-dimension-x1_5); font-size: var(--opk-text-sub); }
+  .bp-row:not(.bp-th) > .bp-a { padding: var(--opk-dimension-x2) var(--opk-dimension-x3); }
+  .bp-th { display: none; }
+  .bp-after-list > li, .bp-after-list > li:first-child { grid-column: 1 / -1; padding: var(--opk-dimension-x5) 0; }
+  .bp-after-list > li + li { border-left: 0; border-top: 1px solid var(--opk-color-stroke-neutral-weak); }
+}
+
+/* ════════ 끝까지 책임 — OPK MASTER 앱(.ca-*) ════════ */
+/* 휴대폰 틀 */
+.ca-phone { position: relative; width: 100%; max-width: 220px; aspect-ratio: 9 / 19.5; padding: 6px; background: var(--opk-color-palette-gray-1000); border-radius: 26px; box-shadow: 0 18px 40px rgba(21, 23, 21, .18); }
+.ca-phone img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 20px; background: var(--opk-color-bg-layer); }
+
+/* 보증서 — 종이 카드(2칸) | 건네는 사진(2칸) */
+.ca-cert-in { align-items: stretch; border-top: 1px solid var(--opk-color-stroke-neutral-strong); padding-top: var(--opk-dimension-x6); }
+.ca-cert-card { grid-column: 1 / 3; display: flex; flex-direction: column; padding: var(--opk-dimension-x8); margin-right: var(--gp); background: var(--opk-color-bg-neutral-weak); }
+.ca-cert-top { display: flex; align-items: baseline; justify-content: space-between; padding-bottom: var(--opk-dimension-x5); border-bottom: 1px solid var(--opk-color-stroke-neutral-strong); }
+.ca-cert-top span { font-size: var(--opk-text-label); font-weight: var(--opk-font-weight-bold); color: var(--opk-color-fg-brand); letter-spacing: .08em; }
+.ca-cert-top b { font-size: var(--opk-text-section-title); font-weight: var(--opk-font-weight-bold); }
+.ca-cert-card dl { margin-top: var(--opk-dimension-x2); }
+.ca-cert-card dl > div { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: var(--opk-dimension-x4); padding: var(--opk-dimension-x3_5) 0; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+.ca-cert-card dt { font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral-faint); }
+.ca-cert-card dd { font-size: var(--opk-text-body); font-weight: var(--opk-font-weight-semibold); line-height: 1.55; word-break: keep-all; }
+.ca-cert-ph { grid-column: 3 / 5; position: relative; margin: 0; min-height: 360px; overflow: hidden; background: var(--opk-color-bg-neutral-weak); }
+.ca-cert-ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* 왜 앱인가요 — 큰 문장 + 휴대폰 | 세 줄 */
+.sub .ca-big { font-size: clamp(20px, 1.7vw, 26px); font-weight: var(--opk-font-weight-bold); line-height: 1.45; color: var(--opk-color-fg-neutral); word-break: keep-all; }
+.ca-why { display: grid; grid-template-columns: minmax(140px, 200px) minmax(0, 1fr); align-items: center; gap: var(--opk-dimension-x8); margin-top: var(--opk-dimension-x8); }
+.sub .ca-why ul { list-style: none; border-top: 1px solid var(--opk-color-stroke-neutral-strong); }
+.ca-why li { display: grid; gap: var(--opk-dimension-x1); padding: var(--opk-dimension-x4) 0; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+.ca-why b { font-size: var(--opk-text-card-title); font-weight: var(--opk-font-weight-bold); }
+.ca-why span { font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral-subtle); }
+
+/* 다섯 화면 — 사진 위 오른쪽 아래에 휴대폰 */
+.ca-step-list { list-style: none; row-gap: 0; border-top: 1px solid var(--opk-color-stroke-neutral-strong); }
+.ca-step-list > li { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: auto auto 1fr; align-items: start; padding: var(--opk-dimension-x6) 0; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); }
+.ca-step-list figure { grid-column: 1 / 3; grid-row: 1 / 4; position: relative; margin: 0; aspect-ratio: 16 / 10; overflow: hidden; background: var(--opk-color-bg-neutral-weak); }
+.ca-step-list figure > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ca-step-list .ca-phone { position: absolute; right: 5%; bottom: 6%; width: 22%; max-width: 160px; }
+.ca-step-k, .ca-step-list h3, .ca-step-d { grid-column: 3 / 5; padding-left: var(--gp); }
+.ca-step-k { display: flex; align-items: baseline; gap: var(--opk-dimension-x2); font-size: var(--opk-text-caption); font-weight: var(--opk-font-weight-semibold); color: var(--opk-color-fg-brand); }
+.ca-step-k em { font-style: normal; font-size: var(--opk-text-label); }
+.ca-step-list h3 { margin-top: var(--opk-space-label-title); font-size: clamp(20px, 1.7vw, 26px); font-weight: var(--opk-font-weight-bold); line-height: 1.4; word-break: keep-all; }
+.ca-step-d { margin-top: var(--opk-space-title-desc); max-width: 32em; font-size: var(--opk-text-body); line-height: 1.7; color: var(--opk-color-fg-neutral-subtle); word-break: keep-all; }
+
+@media (max-width: 900px) {
+  .ca-cert-card { grid-column: 1 / -1; margin: 0; padding: var(--opk-dimension-x6) var(--opk-dimension-x5); }
+  .ca-cert-card dl > div { grid-template-columns: 72px minmax(0, 1fr); }
+  .ca-cert-ph { grid-column: 1 / -1; min-height: 0; aspect-ratio: 4 / 3; margin-top: var(--opk-dimension-x2); }
+  .ca-why { grid-template-columns: 112px minmax(0, 1fr); gap: var(--opk-dimension-x5); }
+  .ca-why b { font-size: var(--opk-text-body); }
+  .ca-step-list > li { grid-template-columns: 1fr; padding: var(--opk-dimension-x5) 0 var(--opk-dimension-x6); }
+  .ca-step-list figure { grid-column: 1; grid-row: auto; margin-bottom: var(--opk-dimension-x1); }
+  .ca-step-list .ca-phone { width: 26%; bottom: 6%; }
+  .ca-step-k, .ca-step-list h3, .ca-step-d { grid-column: 1; padding-left: 0; }
+  .ca-step-k { margin-top: var(--opk-dimension-x4); }
+  .ca-step-list h3 { font-size: var(--opk-text-group-title); }
+}
+
+/* 11-24 E-02: 표 칸 1 : 1.5 : 1.5 라 「도입 후」 초록 칸이 3칸 한가운데서 시작하던 것 → 4칸 격자에 맞춤(항목 1칸 / 전 1칸 / 후 2칸). /brand 비교 표도 같이 */
+@media (min-width: 901px) {
+  .bp-row { grid-template-columns: 1fr 1fr 2fr; }
+  .bp-th > span:last-child { padding-left: var(--gp); }
+}

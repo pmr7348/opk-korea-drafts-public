@@ -1,0 +1,217 @@
+/* ─────────────────────────────────────────────────────────────
+ * OPK 부품 — SEED 부품 위에 OPK 모양(직각 · 1px 선 · 잉크 · 초록 포인트)을 입힘 (2026-11-23)
+ * 값은 모두 --opk-* 토큰. 무엇을 왜 바꿨는지: docs/design-system/custom-registry.md
+ * ───────────────────────────────────────────────────────────── */
+
+/* ── 입력칸 (SEED TextField) ── 높이 56 · 1px 회색 선 · 직각 · 초점 = 잉크 선 */
+.opk-form .seed-text-input__root {
+  min-height: var(--opk-size-field);
+  padding-inline: var(--opk-dimension-x4);
+  border-radius: var(--opk-radius);
+  background: var(--opk-color-bg-layer);
+  box-shadow: inset 0 0 0 1px var(--opk-color-stroke-field);
+}
+.opk-form .seed-text-input__root:focus-within { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-neutral-strong); }
+.opk-form .seed-text-input__root[data-invalid] { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-critical); }
+/* 예전 .cf input · textarea 규칙(테두리 · 높이 60)이 SEED 안쪽 칸에 겹치지 않게 */
+html body .opk-form .seed-text-input__root :is(input, textarea) { height: auto !important; min-height: 0; padding: 0 !important; border: 0 !important; background: transparent !important; box-shadow: none; font-size: var(--opk-text-body); color: var(--opk-color-fg-neutral); }
+html body .opk-form .seed-text-input__root textarea { min-height: 160px; padding: var(--opk-dimension-x4) 0; }
+.opk-form .seed-field-label__root { font-size: var(--opk-text-body); font-weight: var(--opk-font-weight-semibold); color: var(--opk-color-fg-neutral); }
+
+/* ── 칩 (SEED Chip.Toggle · RadioItem) ── 44 높이 · 직각 · 1px 선, 고르면 잉크 바탕 + 흰 글 */
+.opk-chips { display: flex; flex-wrap: wrap; gap: var(--opk-dimension-x2); }
+.seed-chip__root { border-radius: var(--opk-radius) !important; }
+.seed-chip__root--size_large { min-height: var(--opk-size-control); padding-inline: var(--opk-dimension-x4); }
+.seed-chip__root--variant_outlineWeak { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-neutral-weak); background: var(--opk-color-bg-layer); }
+.opk-chips .seed-chip__root--variant_outlineWeak[data-checked] { background: var(--opk-color-bg-neutral-solid); box-shadow: none; }
+.opk-chips .seed-chip__root--variant_outlineWeak[data-checked] .seed-chip__label { color: var(--opk-color-fg-inverted); }
+.seed-chip__label { font-size: var(--opk-text-sub); font-weight: var(--opk-font-weight-medium); }
+
+/* ── 체크박스 (SEED Checkbox) ── 직각 네모, 고르면 OPK 초록 + 검정 체크 */
+.seed-checkmark__root { border-radius: var(--opk-radius) !important; }
+.seed-checkbox__root { min-height: var(--opk-size-tap); }
+.seed-checkbox__root.seed-checkbox__root--size_large { min-height: var(--opk-size-tap); } /* 11-24: SEED large(36px)가 같은 무게로 이기던 것 → 44px — custom-registry T16 */
+
+/* ── 라디오 (SEED RadioGroup) ── 동그라미는 그대로(원형 = 하나만 고름), 줄 높이 44 */
+.opk-form .seed-radio__root { min-height: var(--opk-size-tap); }
+.opk-form .seed-radio-group { column-gap: var(--opk-dimension-x6); }
+
+/* ── 안내 상자 (SEED Callout) · 배지 (SEED Badge) ── 직각 */
+.seed-callout__root, .seed-badge__root { border-radius: var(--opk-radius) !important; }
+html body .seed-callout__root { font-size: var(--opk-text-body); } /* 11-24: body 17px 를 물려받던 것 → 본문 16px — custom-registry T18 */
+.opk-form .seed-callout__root { margin-top: var(--opk-dimension-x8); }
+
+/* ── 아직 SEED 부품이 아닌 칸도 같은 기준(select · 파일 칸 · 묶음 라벨) ── */
+html body .opk-form select { height: var(--opk-size-field); padding: 0 var(--opk-dimension-x4); border: 1px solid var(--opk-color-stroke-field); border-radius: var(--opk-radius); font-size: var(--opk-text-body); color: var(--opk-color-fg-neutral); background-color: var(--opk-color-bg-layer); }
+html body .opk-form :is(.cf-field > label, .cf-field > legend) { font-size: var(--opk-text-body); font-weight: var(--opk-font-weight-semibold); color: var(--opk-color-fg-neutral); margin-bottom: var(--opk-dimension-x2); }
+html body .opk-form .cf-file { height: var(--opk-size-field); font-size: var(--opk-text-body) !important; border-color: var(--opk-color-stroke-field); }
+html body .opk-form .err { font-size: var(--opk-text-caption); color: var(--opk-color-fg-critical); }
+
+/* ── 배지 「확인 중」(.tag-ga) — SEED Badge(neutral · weak)와 같은 모양을 서버 컴포넌트에서도 쓰려고 CSS 로 ── */
+html body .tag-ga { display: inline-flex; align-items: center; height: 20px; padding: 0 var(--opk-dimension-x1_5); border: 0; border-radius: var(--opk-radius); background: var(--opk-color-bg-neutral-weak); color: var(--opk-color-fg-neutral-subtle); font-size: var(--opk-text-label); font-weight: var(--opk-font-weight-semibold); vertical-align: middle; }
+
+/* ── 맞춤 옵션 패널 (SEED ResponsiveSidePanel) ── 직각 · 헤더(z 80)보다 위 · 안쪽 구성은 예전 .czp 그대로 */
+/* 층: layerIndex={93} → z 95 (헤더 80 · 메뉴 위) — CustomizePanel.tsx */
+.opk-czp { border-radius: var(--opk-radius) !important; }
+.opk-czp .cz { display: flex; flex-direction: column-reverse; align-items: stretch; gap: 0; }
+.opk-czp .cz-sum { position: sticky; top: 0; z-index: 3; margin: 0 calc(var(--opk-dimension-x5) * -1); padding: var(--opk-dimension-x3) var(--opk-dimension-x5) var(--opk-dimension-x3_5); background: var(--opk-color-bg-neutral-weak); }
+.opk-czp .cz-sum .dp { margin: 0 0 var(--opk-dimension-x3); }
+.opk-czp .cz-sum .dp svg { max-height: 18vh; }
+.opk-czp .cz-sum h3, .opk-czp .cz-sum dl, .opk-czp .cz-sum p { display: none; }
+.opk-czp .cz-group:first-child { border-top: 0; }
+/* 패널 틀이 본문(.sub) 안에 그려져 「마지막 요소 아래 여백」 규칙을 받으면 높이가 깎임 → 틀은 여백 0 */
+html body :is(.seed-side-panel__positioner, .seed-bottom-sheet__positioner, .seed-side-panel__backdrop, .seed-bottom-sheet__backdrop) { margin: 0 !important; }
+.opk-czp .cz-opts { margin-top: var(--opk-dimension-x3); }
+.opk-czp .seed-chip__root .cz-sw { width: 16px; height: 16px; margin-right: var(--opk-dimension-x1_5); border-radius: var(--opk-radius-full); box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .12); flex: none; }
+.opk-czp .cz-cta { display: flex; width: 100%; }
+.opk-czp .cz-cta .btn2-t { flex: 1; }
+/* 닫기 버튼 — SEED 둥근 회색 → OPK 직각 1px 선 */
+.opk-czp :is(.seed-side-panel__closeButton, .seed-bottom-sheet__closeButton) { border-radius: var(--opk-radius); background: var(--opk-color-bg-layer); box-shadow: inset 0 0 0 1px var(--opk-color-stroke-neutral-weak); }
+/* 패널 제목 · 설명 — OPK 글 단계 */
+.opk-czp :is(.seed-side-panel__title, .seed-bottom-sheet__title) { font-size: var(--opk-text-group-title); font-weight: var(--opk-font-weight-bold); }
+.opk-czp :is(.seed-side-panel__description, .seed-bottom-sheet__description) { font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral-subtle); }
+.opk-czp .dp, .opk-czp .dp * { border-radius: var(--opk-radius) !important; }
+
+/* ── 보기 탭 (SEED Tabs) ── 큰 글 · 고른 탭 잉크 + 2px 잉크 밑줄 */
+.dl-tabs-seed .seed-tabs__list { box-shadow: none; gap: var(--opk-dimension-x6); }
+.dl-tabs-seed .seed-tabs__trigger { flex: none; padding-inline: 0; font-size: var(--opk-text-group-title); font-weight: var(--opk-font-weight-bold); color: var(--opk-color-fg-placeholder); }
+.dl-tabs-seed .seed-tabs__trigger[data-selected], .dl-tabs-seed .seed-tabs__trigger[aria-selected="true"] { color: var(--opk-color-fg-neutral); }
+.dl-tabs-seed .seed-tabs__trigger small { margin-left: 2px; font-size: var(--opk-text-caption); vertical-align: super; }
+.dl-tabs-seed .seed-tabs__indicator { background: var(--opk-color-stroke-neutral-strong); height: 2px; }
+/* ── 거르기 칩 탭 (SEED ChipTabs) ── 직각 44 · 1px 선 · 고르면 잉크 */
+.dl-chiptabs .seed-chip-tabs__list { flex-wrap: wrap; gap: var(--opk-dimension-x1_5); }
+.dl-chiptabs .seed-chip-tabs__trigger { min-height: var(--opk-size-control); padding-inline: var(--opk-dimension-x4); border-radius: var(--opk-radius) !important; box-shadow: inset 0 0 0 1px var(--opk-color-stroke-neutral-weak); background: var(--opk-color-bg-layer); color: var(--opk-color-fg-neutral-subtle); font-size: var(--opk-text-sub); font-weight: var(--opk-font-weight-medium); }
+.dl-chiptabs .seed-chip-tabs__trigger:is([data-selected], [aria-selected="true"]) { background: var(--opk-color-bg-neutral-solid); box-shadow: none; color: var(--opk-color-fg-inverted); }
+/* 탭 · 칩 줄 안쪽 여백 0 (격자 왼쪽 선에 맞춤), 고른 탭 = 2px 잉크 밑줄(트리거 자체) */
+.dl-tabs-seed .seed-tabs__list, .dl-chiptabs .seed-chip-tabs__list { padding-inline: 0 !important; margin: 0; }
+.dl-tabs-seed .seed-tabs__indicator { display: none; }
+.dl-tabs-seed .seed-tabs__trigger[aria-selected="true"] { box-shadow: inset 0 -2px 0 var(--opk-color-stroke-neutral-strong); }
+.dl-chiptabs { margin-top: var(--opk-dimension-x3); }
+
+/* ── 정보 줄 SubBox (SEED Accordion) ── 예전 <details> 모양 그대로: 위 1px 잉크 선 · 제목 + 오른쪽 +/− · 열면 본문 / dt|dd */
+.sg-box .seed-accordion__item { padding-inline: 0 !important; }
+.sg-box .seed-accordion__item::after { display: none; }
+.sg-box .seed-accordion__trigger { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: var(--opk-dimension-x5); padding: var(--opk-dimension-x5) var(--gp) !important; min-height: var(--opk-size-tap); background: none; border-radius: var(--opk-radius) !important; text-align: left; cursor: pointer; }
+.sg-box .seed-accordion__trigger::before { display: none; }
+html body .sub .sg-box .seed-accordion__title { margin: 0; font-size: clamp(16px, 1.15vw, 19px); font-weight: var(--opk-font-weight-bold); line-height: 1.4; letter-spacing: -0.025em; color: var(--opk-color-fg-neutral); }
+.sg-box .seed-accordion__trigger:hover .seed-accordion__title { color: var(--opk-color-fg-brand); }
+.sg-box .seed-accordion__suffixIcon { transform: none !important; width: 14px; height: 14px; flex: none; }
+.sg-box-pm { position: relative; display: block; width: 14px; height: 14px; }
+.sg-box-pm::before, .sg-box-pm::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--opk-color-fg-neutral); transition: transform .35s; }
+.sg-box-pm::after { transform: rotate(90deg); }
+.sg-box .seed-accordion__trigger:is([data-state="open"], [data-open], [aria-expanded="true"]) .sg-box-pm::after { transform: rotate(0deg); }
+.sg-box .seed-accordion__content { padding: 0 !important; }
+
+/* ── 선택 목록 (SEED Select) · 파일 첨부 (SEED AttachmentField) · 2주 달력 (SEED DatePicker) ── 직각 · OPK 선 */
+html body .opk-form .cf-label { margin-bottom: var(--opk-dimension-x2); font-size: var(--opk-text-body); font-weight: var(--opk-font-weight-semibold); color: var(--opk-color-fg-neutral); }
+.seed-select-trigger__root, .seed-select__content, .seed-select-item__root, .seed-attachment-input-trigger__root, .seed-date-picker__dateButton, .seed-date-picker__navigationButton { border-radius: var(--opk-radius) !important; }
+.opk-form .seed-select-trigger__root { min-height: var(--opk-size-field); padding-inline: var(--opk-dimension-x4); box-shadow: inset 0 0 0 1px var(--opk-color-stroke-field); font-size: var(--opk-text-body); }
+.seed-select__content { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-neutral-strong), 0 8px 24px rgba(0, 0, 0, .08); }
+.seed-select__positioner { z-index: 96; }
+.opk-form .seed-date-picker__root { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-field); padding: var(--opk-dimension-x3); }
+
+/* ── 404 · 접수 번호 ── */
+.nf { min-height: 100svh; display: flex; flex-direction: column; justify-content: center; gap: var(--opk-dimension-x3); padding: var(--opk-dimension-x16) var(--opk-space-gutter); max-width: 720px; margin: 0 auto; color: var(--opk-color-fg-neutral); }
+.nf-logo { position: absolute; top: var(--opk-dimension-x5); left: var(--opk-space-gutter); }
+.nf-code { font-size: var(--opk-font-size-t13); font-weight: var(--opk-font-weight-regular); color: var(--opk-color-fg-brand); letter-spacing: -0.03em; }
+.nf h1 { font-size: var(--opk-text-section-title); font-weight: var(--opk-font-weight-bold); }
+.nf-desc { font-size: var(--opk-text-body); color: var(--opk-color-fg-neutral-subtle); }
+.nf-links { display: flex; flex-direction: column; margin-top: var(--opk-dimension-x6); border-top: 1px solid var(--opk-color-stroke-neutral-strong); }
+.nf-links a { display: flex; align-items: center; min-height: 56px; border-bottom: 1px solid var(--opk-color-stroke-neutral-weak); font-size: var(--opk-text-body); font-weight: var(--opk-font-weight-semibold); }
+.nf-links a:hover { color: var(--opk-color-fg-brand); }
+.cf-ticket { display: block; margin-bottom: var(--opk-dimension-x2); font-size: var(--opk-text-group-title); color: var(--opk-color-fg-neutral); letter-spacing: 0; }
+
+/* ── 드롭다운 (components/g/Dropdown — 엔터프라이즈 시스템 유리 두께) ── T20
+   11-10 c.css 에 있던 모양이 v3 로 합칠 때 빠져 글자만 세로로 늘어서던 것 → 같은 모양을 OPK 토큰으로 되살림.
+   밑줄 칸 + 오른쪽 꺾쇠, 누르면 아래로 흰 목록(옅은 선), 고른 것은 진하게 + 초록 체크 */
+html body .opk-dd:not(#a1):not(#a2) { position: relative; width: 100%; }
+html body .opk-dd:not(#a1):not(#a2) .opk-dd-btn { display: flex; align-items: center; justify-content: space-between; gap: var(--opk-dimension-x3); width: 100%; height: 52px; margin: 0; padding: 0 2px 0 0; border: 0; border-bottom: 1px solid var(--opk-color-stroke-field); border-radius: var(--opk-radius); background: none; font: inherit; font-size: var(--opk-text-body); font-weight: var(--opk-font-weight-regular); line-height: 1.4; color: var(--opk-color-fg-placeholder); text-align: left; cursor: pointer; transition: border-color .2s ease; }
+html body .opk-dd.has-value:not(#a1):not(#a2) .opk-dd-btn, html body .opk-dd.open:not(#a1):not(#a2) .opk-dd-btn { color: var(--opk-color-fg-neutral); }
+html body .opk-dd:not(#a1):not(#a2) .opk-dd-btn:is(:hover, .ds-hover), html body .opk-dd.open:not(#a1):not(#a2) .opk-dd-btn { border-bottom-color: var(--opk-color-stroke-neutral-strong); }
+html body .opk-dd:not(#a1):not(#a2) .opk-dd-btn:focus { outline: 0; }
+html body .opk-dd:not(#a1):not(#a2) .opk-dd-btn:is(:focus-visible, .ds-focus) { border-bottom-color: var(--opk-color-stroke-neutral-strong); box-shadow: 0 1px 0 var(--opk-color-stroke-neutral-strong); }
+html body .opk-dd:not(#a1):not(#a2) .opk-dd-v { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+html body .opk-dd:not(#a1):not(#a2) .opk-dd-btn svg { flex: none; color: var(--opk-color-fg-neutral); transition: transform .25s ease; }
+html body .opk-dd.open:not(#a1):not(#a2) .opk-dd-btn svg { transform: rotate(180deg); }
+html body .opk-dd:not(#a1):not(#a2) .opk-dd-list { position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 40; max-height: min(420px, 55vh); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; margin: 0; padding: 6px 0; list-style: none; background: var(--opk-color-bg-layer); border: 1px solid var(--opk-color-stroke-neutral-weak); border-radius: var(--opk-radius); box-shadow: none; animation: opk-dd-in .18s ease both; }
+@keyframes opk-dd-in { from { opacity: 0; transform: translateY(-4px); } }
+html body .opk-dd:not(#a1):not(#a2) .opk-dd-list li { margin: 0; padding: 0; }
+html body .opk-dd:not(#a1):not(#a2) .opk-dd-list button { display: flex; align-items: center; justify-content: space-between; gap: var(--opk-dimension-x4); width: 100%; min-height: var(--opk-size-tap); margin: 0; padding: 0 var(--opk-dimension-x4); border: 0; border-radius: var(--opk-radius); background: none; font: inherit; font-size: var(--opk-text-sub); font-weight: var(--opk-font-weight-regular); color: var(--opk-color-fg-neutral-subtle); text-align: left; cursor: pointer; }
+html body .opk-dd:not(#a1):not(#a2) .opk-dd-list button.hi, html body .opk-dd:not(#a1):not(#a2) .opk-dd-list button:hover { background: var(--opk-color-bg-neutral-weak); color: var(--opk-color-fg-neutral); }
+html body .opk-dd:not(#a1):not(#a2) .opk-dd-list button.on { font-weight: var(--opk-font-weight-semibold); color: var(--opk-color-fg-neutral); }
+html body .opk-dd:not(#a1):not(#a2) .opk-dd-list button.on::after { content: ""; flex: none; width: 14px; height: 14px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3.5 8.2 3 3 6-6.2' fill='none' stroke='%234a8a1a' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 14px no-repeat; }
+html body .opk-dd.opk-dd-sm:not(#a1):not(#a2) { width: auto; min-width: 72px; }
+html body .opk-dd.opk-dd-sm:not(#a1):not(#a2) .opk-dd-btn { height: 40px; font-size: var(--opk-text-sub); color: var(--opk-color-fg-neutral); }
+html body .opk-dd.opk-dd-sm:not(#a1):not(#a2) .opk-dd-list { right: auto; min-width: 100%; width: max-content; max-width: min(320px, 90vw); }
+/* 11-25: 작은 드롭다운 목록이 버튼 폭에 묶여 「공간 전체 (32)」가 세 줄로 꺾이던 것 — 목록은 글 길이만큼, 줄바꿈 없이 */
+html body .opk-dd.opk-dd-sm:not(#a1):not(#a2) .opk-dd-list button { white-space: nowrap; }
+/* 계산기 칸(.sy-fields) 안에서는 옆 입력칸(52px 회색 칸 + 1px 선 + 굵은 18px)과 같은 모양 — 꺾쇠는 「mm」 왼쪽 */
+html body .sy-fields .opk-dd.opk-dd-sm:not(#a1):not(#a2) { width: 100%; }
+html body .sy-fields .opk-dd.opk-dd-sm:not(#a1):not(#a2) .opk-dd-btn { height: 52px; padding: 0 40px 0 14px; border-bottom: 0; background: var(--opk-color-bg-neutral-weak); box-shadow: inset 0 0 0 1px var(--opk-color-stroke-neutral-weak); font-size: 18px; font-weight: var(--opk-font-weight-bold); letter-spacing: -.02em; }
+html body .sy-fields .opk-dd.opk-dd-sm:not(#a1):not(#a2) .opk-dd-btn:is(:hover, .ds-hover), html body .sy-fields .opk-dd.open:not(#a1):not(#a2) .opk-dd-btn { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-neutral-strong); }
+html body .sy-fields .opk-dd.opk-dd-sm:not(#a1):not(#a2) .opk-dd-btn:is(:focus-visible, .ds-focus) { box-shadow: inset 0 0 0 2px var(--opk-color-palette-green-600); background: var(--opk-color-bg-layer); }
+html body .sy-fields .opk-dd.opk-dd-sm:not(#a1):not(#a2) .opk-dd-list { right: 0; }
+
+/* ── 11-24 부품 상세 4묶음 발견 고침 ── */
+/* T21 날짜 고르기: 오늘 / 고른 날 표시가 SEED 기본 동그라미(radius-full)라 다른 부품의 직각과 어긋나던 것 */
+html body .seed-date-picker__dateButton::before, html body .seed-date-picker__dateButton::after { border-radius: var(--opk-radius); }
+/* T22 선택 칩: 좌우 여백 16px 이 SEED 크기 규칙(10px)에 지던 것 — 규칙 무게를 올림 */
+html body .seed-chip__root.seed-chip__root--size_large { padding-inline: var(--opk-dimension-x4); }
+
+/* ── 맞춤 옵션 3D 문 미리보기(DoorPreview3D, 11-24) ── 도식(18vh)이 작아 고른 것이 잘 안 보이던 것 → 3D, 화면 높이 32%(240 ~ 380px) */
+.dp3 { margin: 0; }
+.dp3-stage { position: relative; height: clamp(240px, 32vh, 380px); background: #e2ded6; overflow: hidden; cursor: grab; touch-action: pan-y; }
+.dp3-stage:active { cursor: grabbing; }
+.dp3-stage canvas { display: block; width: 100% !important; height: 100% !important; }
+.dp3-load { position: absolute; inset: 0; display: grid; place-items: center; font-size: var(--opk-text-caption); color: var(--opk-color-fg-neutral-subtle); }
+.dp3-open { position: absolute; right: var(--opk-dimension-x3); bottom: var(--opk-dimension-x3); min-height: 36px; padding: 0 var(--opk-dimension-x3); border: 0; border-radius: var(--opk-radius); background: var(--opk-color-bg-layer); box-shadow: inset 0 0 0 1px var(--opk-color-stroke-neutral-weak); font: inherit; font-size: var(--opk-text-caption); font-weight: var(--opk-font-weight-semibold); color: var(--opk-color-fg-neutral); cursor: pointer; }
+.dp3-open:hover { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-neutral-strong); }
+.dp3-open:focus-visible { outline: 2px solid var(--opk-color-stroke-neutral-strong); outline-offset: 2px; }
+.dp3-open[aria-pressed="true"] { background: var(--opk-color-bg-neutral-solid); color: var(--opk-color-fg-inverted); box-shadow: none; }
+.dp3-hint { position: absolute; left: var(--opk-dimension-x3); bottom: var(--opk-dimension-x3); font-size: 12px; color: var(--opk-color-fg-neutral-subtle); pointer-events: none; }
+.dp3 figcaption { padding: var(--opk-dimension-x2_5) var(--opk-dimension-x3_5); background: var(--opk-color-bg-layer); font-size: var(--opk-text-caption); color: var(--opk-color-fg-neutral-subtle); }
+html body .opk-czp .cz-sum .dp3-stage { max-height: none; }
+.dp.dp3 { border-radius: var(--opk-radius); }
+
+/* ══ 11-27 /ds 상세 쪽 상태 검수에서 나온 사이트 문제 고침 — custom-registry T31 ══ */
+/* 1) 고른 칩 / 칩 탭에 올리면 SEED 규칙(neutral-weak-pressed)이 연한 회색 바탕을 깔아 흰 글이 사라지던 것 → 잉크보다 한 단계 밝은 회색 900 */
+.opk-chips .seed-chip__root.seed-chip__root--variant_outlineWeak[data-checked]:is(:hover, [data-hover]) { background: var(--opk-color-palette-gray-900); }
+.dl-chiptabs .seed-chip-tabs__trigger.seed-chip-tabs__trigger--variant_neutralSolid:is([data-selected], [aria-selected="true"]):is(:hover, [data-hover]) { background: var(--opk-color-palette-gray-900); color: var(--opk-color-fg-inverted); }
+/* 2) 푸터 — 검정 바탕 위 초점 테두리를 흰색으로(잉크 1.04:1 → 흰 19:1), 파트너 문의 올림 초록이 .gf a:hover 에 덮이던 것 */
+.gf :focus-visible { outline-color: var(--opk-color-palette-gray-00, #fff); }
+.gf .gf-fam:hover { color: var(--g); }
+/* 3) 비교함 「비교하기」 올림 — 흰 바탕 고정 규칙(!important, id 8개)에 덮여 바뀌지 않던 것. 초록 위 글은 잉크(7.8:1, 흰 글은 2.4:1) */
+html body .ctray:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9) .ctray-go:not(.is-off):hover { background: var(--opk-color-bg-brand-solid) !important; color: var(--opk-color-fg-on-brand) !important; }
+/* 4) 자주 묻는 질문 폰 — 옮겨 온 18px 규칙(ent-port-1123)이 폰에서도 걸리던 것 → 방식 페이지의 폰 값(질문 16px, 줄 56px, 답 14px) */
+@media (max-width: 900px) {
+  html body :is(.srx-faq, .pp-faq, .cfq-list, .mg-faq > div, .mg-faq-list):not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9) > details > summary { font-size: 16px !important; padding: 16px 0 !important; }
+  html body :is(.srx-faq, .pp-faq, .cfq-list, .mg-faq > div, .mg-faq-list):not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9) > details > :not(summary) { font-size: 14px !important; }
+}
+/* 5) 홈 슬라이드 — 어두운 사진 위 초점 테두리를 흰색으로 */
+:is(.gs, .gs-txt, .gs-dots) :focus-visible { outline-color: var(--opk-color-palette-gray-00, #fff); }
+
+/* ══ 11-27 대비 / 누르는 영역 — custom-registry T33 ══ */
+/* 1) 누르는 칸의 경계 3:1 — 고르기 전 칩 / 칩 탭 / 파일 첨부 칸 / 계산기 밑줄이 1.35 ~ 1.5:1 이던 것 → stroke-control(3.42:1) */
+.seed-chip__root.seed-chip__root--variant_outlineWeak:not([data-checked]) { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-control); }
+.dl-chiptabs .seed-chip-tabs__trigger.seed-chip-tabs__trigger:not([data-selected]):not([aria-selected="true"]) { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-control); }
+.seed-attachment-input-trigger__root.seed-attachment-input-trigger__root { box-shadow: inset 0 0 0 1px var(--opk-color-stroke-control); }
+html body .sy-calc :is(input, select):not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9) { border-bottom-color: var(--opk-color-stroke-control) !important; }
+html body .sy-calc .opk-dd.opk-dd-sm:not(#a1):not(#a2):not(#a3) .opk-dd-btn { border-bottom-color: var(--opk-color-stroke-control); }
+
+/* 2) 누르는 영역 — 보이는 모양은 그대로, 보이지 않는 덮개나 「안쪽 여백 + 같은 만큼 바깥 당김」으로만 넓힘 */
+.dl-tabs-seed [role="tab"] { position: relative; }
+.dl-tabs-seed [role="tab"]::after { content: ""; position: absolute; inset: -2px 0; } /* 40 → 44 */
+.dl-tabs-seed .seed-tabs__list { padding-block: 2px; margin-block: -2px; } /* 목록이 가로 스크롤 상자라 덮개 위아래가 잘리던 것 — 2px 여백 + 같은 만큼 당김 */
+html body .gh .gh-g { padding-top: calc(var(--opk-dimension-x1_5) + 3px); padding-bottom: calc(var(--opk-dimension-x1_5) + 3px); margin-block: -3px; } /* 38 → 44 */
+html body .gh .gh-g::after { bottom: 3px; } /* 밑줄은 글 아래 그 자리 */
+html body .gf .gf-row ul a { display: inline-block; padding-block: 4px; margin-block: -4px; } /* 16 → 24 (글 링크 24px 기준) */
+html body .gf .gf-legal a { display: inline-block; padding-block: 2px; margin-block: -2px; } /* 20 → 24 */
+.opk-dd.opk-dd-sm .opk-dd-btn { position: relative; }
+.opk-dd.opk-dd-sm .opk-dd-btn::after { content: ""; position: absolute; inset: -3px 0; } /* 40 → 44 이상 */
+.seed-date-picker__navigationButton.seed-date-picker__navigationButton { position: relative; overflow: visible; }
+.seed-date-picker__navigationButton.seed-date-picker__navigationButton::after { content: ""; position: absolute; inset: -2px; } /* 40 → 44 */
+html body .gs-dots button::before { inset: -10px -15px; } /* 31 → 34 × 44 (점 사이 34px 라 위아래는 겹치지 않게 34) */
+html body .ctray .ctray-items button::after { content: ""; position: absolute; inset: -4px; } /* 16 → 24 */
+html body .ctray .ctray-clear { position: relative; }
+html body .ctray .ctray-clear::after { content: ""; position: absolute; inset: -11px -4px; } /* 23 → 45 */
+html body .czp-fixed::after { content: ""; position: absolute; inset: -3px 0; } /* 40 → 44 이상 */

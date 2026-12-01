@@ -1,0 +1,71 @@
+{
+ "Btn": {
+  "file": "components/r/Btn.tsx",
+  "props": [
+   {
+    "name": "href",
+    "type": "string",
+    "required": true,
+    "default": null
+   },
+   {
+    "name": "children",
+    "type": "React.ReactNode",
+    "required": true,
+    "default": null
+   },
+   {
+    "name": "look",
+    "type": "\"line\" | \"fill\" | \"light\"",
+    "required": false,
+    "default": "\"line\""
+   },
+   {
+    "name": "external",
+    "type": "boolean",
+    "required": false,
+    "default": null
+   },
+   {
+    "name": "className",
+    "type": "string",
+    "required": false,
+    "default": null
+   }
+  ]
+ },
+ "SubBox": {
+  "file": "components/site/sub.tsx",
+  "props": [
+   {
+    "name": "title",
+    "type": "string",
+    "required": true,
+    "default": null
+   },
+   {
+    "name": "rows",
+    "type": "{ k: string; v: React.ReactNode }[]",
+    "required": false,
+    "default": null
+   },
+   {
+    "name": "children",
+    "type": "React.ReactNode",
+    "required": false,
+    "default": null
+   }
+  ]
+ },
+ "MethodFaq": {
+  "file": "components/c/MethodGuide.tsx",
+  "props": [
+   {
+    "name": "g",
+    "type": "MethodGuide",
+    "required": true,
+    "default": null
+   }
+  ]
+ }
+}

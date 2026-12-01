@@ -1,0 +1,31 @@
+{
+ "component": "day-eve",
+ "scene": "dayeve-states",
+ "generated": "2026-11-25",
+ "rows": [
+  {
+   "group": "base",
+   "state": "아침",
+   "part": "day",
+   "prop": "opacity",
+   "value": "1",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "저녁",
+   "part": "day",
+   "prop": "opacity",
+   "value": "1",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "저녁",
+   "part": "eve",
+   "prop": "opacity",
+   "value": "1",
+   "token": null
+  }
+ ]
+}

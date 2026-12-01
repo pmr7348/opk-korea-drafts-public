@@ -1,0 +1,175 @@
+{
+ "component": "footer",
+ "scene": "footer-anatomy",
+ "generated": "2026-11-24",
+ "rows": [
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "foot",
+   "prop": "paddingTop",
+   "value": "72.5px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "foot",
+   "prop": "paddingBottom",
+   "value": "32.2px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "foot",
+   "prop": "backgroundColor",
+   "value": "#0b0b0b",
+   "token": "color-bg-footer"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "foot",
+   "prop": "color",
+   "value": "#ffffff",
+   "token": "color-fg-inverted"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "logo",
+   "prop": "height",
+   "value": "30px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "fam",
+   "prop": "width",
+   "value": "230px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "fam",
+   "prop": "paddingBottom",
+   "value": "12px",
+   "token": "dimension-x3"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "fam",
+   "prop": "borderBottomWidth",
+   "value": "1px",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "fam",
+   "prop": "borderBottomColor",
+   "value": "#ffffff 45%",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "fam",
+   "prop": "fontSize",
+   "value": "12px",
+   "token": "font-size-t2"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "fam",
+   "prop": "fontWeight",
+   "value": "700",
+   "token": "font-weight-bold"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "group",
+   "prop": "fontSize",
+   "value": "13px",
+   "token": "font-size-t3"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "group",
+   "prop": "fontWeight",
+   "value": "700",
+   "token": "font-weight-bold"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "group",
+   "prop": "color",
+   "value": "#ffffff",
+   "token": "color-fg-inverted"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "link",
+   "prop": "fontSize",
+   "value": "13px",
+   "token": "font-size-t3"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "link",
+   "prop": "color",
+   "value": "#ffffff 70%",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "info",
+   "prop": "fontSize",
+   "value": "12px",
+   "token": "font-size-t2"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "info",
+   "prop": "color",
+   "value": "#ffffff 60%",
+   "token": null
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "legal",
+   "prop": "fontSize",
+   "value": "12px",
+   "token": "font-size-t2"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "legal",
+   "prop": "fontWeight",
+   "value": "700",
+   "token": "font-weight-bold"
+  },
+  {
+   "group": "base",
+   "state": "기본",
+   "part": "legal",
+   "prop": "color",
+   "value": "#6eb92b",
+   "token": "color-palette-green-600"
+  }
+ ]
+}

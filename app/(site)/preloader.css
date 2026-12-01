@@ -1,0 +1,15 @@
+/* 첫 방문 프리로더 v3 (components/r/Preloader, nice.co.kr 참고) — 격자 6칸 검은 판, 1칸 아래 00% → 100% + 초록 막대, 다 차면 칸마다 늦게 위로 걷힌다
+ * v2(1px 상자) CSS: _assets/legacy-pages/v3/preloader-v2.css.txt */
+.pl { --pl: 0; position: fixed; inset: 0; z-index: 200; display: grid; grid-template-columns: var(--gm) repeat(4, minmax(0, 1fr)) var(--gm); }
+.pl > i { background: var(--opk-color-palette-gray-1000); border-left: 1px solid var(--opk-color-palette-gray-1000); transition: transform 1s cubic-bezier(.76, 0, .24, 1) calc(var(--i) * .07s); }
+.pl.out { pointer-events: none; }
+.pl.out > i { transform: translateY(-101%); }
+html.pl-lock { overflow: hidden; }
+.pl-in { position: absolute; left: var(--gm); right: var(--gm); bottom: clamp(32px, 7vh, 72px); display: flex; justify-content: space-between; align-items: flex-end; color: var(--opk-color-palette-gray-00); transition: opacity .35s; }
+.pl.out .pl-in { opacity: 0; }
+.pl-in img { height: 30px; width: auto; margin-bottom: .9em; }
+.pl-n { font-size: clamp(56px, 7vw, 132px); font-weight: 300; line-height: .9; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.pl-bar { position: absolute; left: 0; right: 0; top: -28px; height: 1px; background: rgba(255, 255, 255, .18); }
+.pl-bar::after { content: ""; position: absolute; inset: 0; background: var(--g); transform: scaleX(var(--pl)); transform-origin: left; }
+@media (max-width: 900px) { .pl { grid-template-columns: var(--gm) repeat(2, minmax(0, 1fr)) var(--gm); } .pl > i:nth-child(n + 5) { display: none; } }
+@media (prefers-reduced-motion: reduce) { .pl > i { transition-duration: .3s; transition-delay: 0s; } }
